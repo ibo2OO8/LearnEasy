@@ -20,12 +20,10 @@ class WordTranslationViewModel(
     private val _uiState = MutableStateFlow(GameUiState())
     val uiState = _uiState.asStateFlow()
 
-    private val _list =
-        MutableStateFlow<List<VocabularyModel>>(emptyList())
+    private val _list = MutableStateFlow<List<VocabularyModel>>(emptyList())
     val list = _list.asStateFlow()
 
-    private val _russianList =
-        MutableStateFlow<List<String>>(emptyList())
+    private val _russianList = MutableStateFlow<List<String>>(emptyList())
     val russianList = _russianList.asStateFlow()
 
     private val _answer = MutableStateFlow("")
@@ -85,9 +83,8 @@ class WordTranslationViewModel(
 
         val correct = selected == _russianList.value.firstOrNull()
 
-        val newCorrectAnswers =
-            if (correct) state.correctAnswers + 1
-            else state.correctAnswers
+        val newCorrectAnswers = if (correct) state.correctAnswers + 1
+        else state.correctAnswers
 
         val nextQuestion = state.currentQuestion + 1
 
@@ -107,8 +104,7 @@ class WordTranslationViewModel(
 
     fun restartGame() {
         _uiState.value = GameUiState(
-            totalQuestions = 10,
-            isLoading = false
+            totalQuestions = 10, isLoading = false
         )
 
         getItem()

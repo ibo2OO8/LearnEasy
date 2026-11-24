@@ -11,9 +11,11 @@ import com.ibrohimapk3.learneasy.presentation.screen.game.view.GameScreen
 import com.ibrohimapk3.learneasy.presentation.screen.game.view.word_translation.WordTranslationScreen
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.GrammarItemScreen
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.GrammarScreen
-import com.ibrohimapk3.learneasy.presentation.screen.main.view.HomeScreen
+import com.ibrohimapk3.learneasy.presentation.screen.home.view.HomeScreen
 import com.ibrohimapk3.learneasy.presentation.screen.onboarding.view.OnBoardingScreen
-import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.view.WordListScreen
+import com.ibrohimapk3.learneasy.presentation.screen.story.view.StoryItemScreen
+import com.ibrohimapk3.learneasy.presentation.screen.story.view.StoryScreen
+import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.view.VocabularyListScreen
 
 private fun NavHostController.navigateReplacing(route: String) {
     val current = currentBackStackEntry?.destination?.route
@@ -30,8 +32,7 @@ private fun NavHostController.navigateReplacing(route: String) {
 
 @Composable
 fun AppNavGraph(
-    modifier: Modifier = Modifier,
-    isCompleted: Boolean
+    modifier: Modifier = Modifier, isCompleted: Boolean
 ) {
     val navController = rememberNavController()
 
@@ -42,82 +43,83 @@ fun AppNavGraph(
     }
 
     NavHost(
-        navController = navController,
-        startDestination = startDestination
+        navController = navController, startDestination = startDestination
     ) {
 
         composable("onBoarding") {
             OnBoardingScreen(
-                modifier = modifier,
-                toScreen = {
+                modifier = modifier, toScreen = {
                     navController.navigateReplacing("main")
-                }
-            )
+                })
         }
 
         composable("main") {
             HomeScreen(
-                userName = "name",
-                onAlphabetClick = {
+                userName = "name", onAlphabetClick = {
                     navController.navigateReplacing("alphabet")
-                },
-                onVocabularyClick = {
+                }, onVocabularyClick = {
                     navController.navigateReplacing("vocabulary")
-                },
-                onGrammarClick = {
+                }, onGrammarClick = {
                     navController.navigateReplacing("grammar")
-                },
-                onGamesClick = {
+                }, onGamesClick = {
                     navController.navigateReplacing("word_translation")
-                },
-                modifier = modifier
+                }, onStoriesClick = {
+                    navController.navigateReplacing("stories")
+                }, modifier = modifier
             )
+        }
+
+        composable("stories") {
+            StoryScreen(modifier = modifier, onBack = {
+                navController.navigateReplacing("main")
+            }, onItemClick = { id ->
+                navController.navigateReplacing("story_item/$id")
+            })
+        }
+
+        composable("story_item/{id}") { backStackEntry ->
+            val id = backStackEntry.arguments?.getString("id")?.toIntOrNull()
+
+            if (id != null) {
+                StoryItemScreen(
+                    modifier = modifier, id = id, onBack = {
+                        navController.navigateReplacing("stories")
+                    })
+            }
         }
 
         composable("alphabet") {
             AlphabetScreen(
-                modifier = modifier,
-                onBack = {
+                modifier = modifier, onBack = {
                     navController.navigateReplacing("main")
-                }
-            )
+                })
         }
 
         composable("vocabulary") {
-            WordListScreen(
+            VocabularyListScreen(
                 modifier = modifier,
-                unitTitle = "200 Слов на Уровень a1",
+
                 onBack = {
                     navController.navigateReplacing("main")
-                }
-            )
+                })
         }
 
         composable("grammar") {
-            GrammarScreen(
-                modifier = modifier,
-                onBack = {
-                    navController.navigateReplacing("main")
-                },
-                onTopicClick = { id ->
-                    navController.navigateReplacing("grammar_item/$id")
-                }
-            )
+            GrammarScreen(modifier = modifier, onBack = {
+                navController.navigateReplacing("main")
+            }, onTopicClick = { id ->
+                navController.navigateReplacing("grammar_item/$id")
+            })
         }
 
         composable("grammar_item/{id}") { backStackEntry ->
-            val id = backStackEntry.arguments
-                ?.getString("id")
-                ?.toIntOrNull()
+            val id = backStackEntry.arguments?.getString("id")?.toIntOrNull()
 
             if (id != null) {
                 GrammarItemScreen(
-                    modifier = modifier,
-                    id = id,
-                    onBack = {
+                    modifier = modifier, id = id, onBack = {
                         navController.navigateReplacing("grammar")
-                    }
-                )
+                    })
             }
         }
 
@@ -127,11 +129,9 @@ fun AppNavGraph(
 
         composable("word_translation") {
             WordTranslationScreen(
-                modifier = modifier,
-                onBack = {
+                modifier = modifier, onBack = {
                     navController.navigateReplacing("main")
-                }
-            )
+                })
         }
     }
 }

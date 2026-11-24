@@ -1,7 +1,9 @@
 package com.ibrohimapk3.learneasy.domain.repository
 
-interface StoryRepository {
-    fun getStory(id: Int): List<String>
+import com.ibrohimapk3.learneasy.domain.entity.StoryModel
 
-    fun addStory(story: String)
+interface StoryRepository {
+    fun getStory(id: Int, level: String): StoryModel
+
+    fun getStoryList(level: String): List<StoryModel>
 }

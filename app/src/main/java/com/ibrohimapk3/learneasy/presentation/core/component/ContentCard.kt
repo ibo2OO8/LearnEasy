@@ -1,4 +1,4 @@
-package com.ibrohimapk3.learneasy.presentation.screen.grammar.view.component
+package com.ibrohimapk3.learneasy.presentation.core.component
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -17,24 +17,21 @@ import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.ibrohimapk3.learneasy.domain.entity.GrammarModel
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.TextH4
 
 @Composable
-fun GrammarTopicCard(
-    topic: GrammarModel,
+fun ContentCard(
+    title: String,
+    description: String,
     onClick: () -> Unit
 ) {
     Card(
@@ -62,7 +59,7 @@ fun GrammarTopicCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = topic.title,
+                    text = title,
                     fontSize = 20.sp,
                     fontWeight = FontWeight.Bold,
                     color = SecondaryBlue,
@@ -71,9 +68,11 @@ fun GrammarTopicCard(
             }
 
             Text(
-                text = topic.examples[0],
+                text = description,
                 fontSize = 14.sp,
-                color = TextH4
+                color = TextH4,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
             )
 
             Spacer(modifier = Modifier.height(12.dp))

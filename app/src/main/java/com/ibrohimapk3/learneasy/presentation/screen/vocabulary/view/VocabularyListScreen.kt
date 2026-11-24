@@ -27,13 +27,13 @@ import org.koin.androidx.compose.koinViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun WordListScreen(
+fun VocabularyListScreen(
     modifier: Modifier = Modifier,
-    unitTitle: String,
     onBack: () -> Unit,
     viewModel: VocabularyViewModel = koinViewModel(),
 ) {
     val vmList = viewModel.vocabularyList.collectAsState()
+    val level = viewModel.level.collectAsState().value
     val list = vmList.value
     val speak = rememberTextToSpeech()
     Column(modifier = modifier.fillMaxSize()) {
@@ -55,7 +55,7 @@ fun WordListScreen(
                         modifier = Modifier
                             .padding(start = 15.dp)
                             .align(alignment = Alignment.CenterStart),
-                        text = unitTitle,
+                        text = "200 Слов на Уровень $level",
                         fontSize = 22.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color.Black,

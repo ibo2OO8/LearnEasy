@@ -1,24 +1,28 @@
-package com.ibrohimapk3.learneasy.presentation.screen.main.view
+package com.ibrohimapk3.learneasy.presentation.screen.home.view
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.Rule
 import androidx.compose.material.icons.filled.SortByAlpha
 import androidx.compose.material.icons.filled.SportsEsports
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import com.ibrohimapk3.learneasy.presentation.screen.main.view.component.GreetingHeader
-import com.ibrohimapk3.learneasy.presentation.screen.main.view.component.MenuButtonCard
-import com.ibrohimapk3.learneasy.presentation.screen.main.viewmodel.HomeScreenViewModel
+import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.GreetingHeader
+import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.MenuButtonCard
+import com.ibrohimapk3.learneasy.presentation.screen.home.viewmodel.HomeScreenViewModel
 import com.ibrohimapk3.learneasy.presentation.ui.theme.GrammarFon
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PlaysFon
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
@@ -29,12 +33,14 @@ import org.koin.androidx.compose.koinViewModel
 fun HomeScreen(
     userName: String,
     onAlphabetClick: () -> Unit,
+    onStoriesClick: () -> Unit,
     onVocabularyClick: () -> Unit,
     onGrammarClick: () -> Unit,
     onGamesClick: () -> Unit,
     modifier: Modifier = Modifier,
     vm: HomeScreenViewModel = koinViewModel(),
 ) {
+    val level by vm.level.collectAsState()
 
     Column(
         modifier = modifier
@@ -46,19 +52,33 @@ fun HomeScreen(
 
         GreetingHeader(userName = userName)
 
-        //  DailyGoalCard()
+        // DailyGoalCard()
 
         Row(
-            modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(16.dp)
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            MenuButtonCard(
-                label = "Алфавит",
-                icon = Icons.Default.SortByAlpha,
-                backgroundColor = SecondaryBlue,
-                contentColor = Color.White,
-                onClick = onAlphabetClick,
-                modifier = Modifier.weight(1f)
-            )
+            when (level) {
+                null -> Spacer(modifier = Modifier.weight(1f))
+
+                "A1" -> MenuButtonCard(
+                    label = "Алфавит",
+                    icon = Icons.Default.SortByAlpha,
+                    backgroundColor = SecondaryBlue,
+                    contentColor = Color.White,
+                    onClick = onAlphabetClick,
+                    modifier = Modifier.weight(1f)
+                )
+
+                else -> MenuButtonCard(
+                    label = "Истории",
+                    icon = Icons.Default.AutoStories,
+                    backgroundColor = SecondaryBlue,
+                    contentColor = Color.White,
+                    onClick = onStoriesClick,
+                    modifier = Modifier.weight(1f)
+                )
+            }
             MenuButtonCard(
                 label = "Словарь",
                 icon = Icons.AutoMirrored.Filled.MenuBook,
@@ -70,7 +90,8 @@ fun HomeScreen(
         }
 
         Row(
-            modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(16.dp)
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             MenuButtonCard(
                 label = "Грамматика",

@@ -11,7 +11,6 @@ import kotlinx.serialization.json.Json
 class GrammarRepositoryImpl(private val context: Context) : GrammarRepository {
     fun loadItem(context: Context, level: String): List<GrammarJsonModel> {
         val id = when (level) {
-
             "A1" -> R.raw.grammar_a1
             "A2" -> R.raw.grammar_a2
             "B1" -> R.raw.grammar_b1

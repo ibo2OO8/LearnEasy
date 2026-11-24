@@ -25,7 +25,7 @@ class GrammarViewModel(
 
     private fun loadData() {
         viewModelScope.launch(Dispatchers.IO) {
-            var level: String? = "B1"
+            var level: String? = "A1"
             try {
                 level = getLevelUseCase.getLevel()
             } catch (e: Exception) {

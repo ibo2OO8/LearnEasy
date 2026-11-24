@@ -10,13 +10,18 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlin.coroutines.cancellation.CancellationException
 
 class VocabularyViewModel(
     private val getAllIVocabularyUseCase: GetAllIVocabularyUseCase,
-    private var getLevelUseCase: GetLevelUseCase
+    private val getLevelUseCase: GetLevelUseCase
 ) : ViewModel() {
+
     private val _vocabularyList = MutableStateFlow<List<VocabularyModel>>(emptyList())
     val vocabularyList: StateFlow<List<VocabularyModel>> = _vocabularyList.asStateFlow()
+
+    private val _level = MutableStateFlow("A1")
+    val level: StateFlow<String> = _level.asStateFlow()
 
     init {
         loadData()
@@ -24,12 +29,15 @@ class VocabularyViewModel(
 
     private fun loadData() {
         viewModelScope.launch(Dispatchers.IO) {
-            var level: String? = "b1"
-            try {
-                level = getLevelUseCase.getLevel()
+            val loadedLevel = try {
+                getLevelUseCase.getLevel() ?: "A1"
+            } catch (e: CancellationException) {
+                throw e
             } catch (e: Exception) {
+                "A1"
             }
-            _vocabularyList.value = getAllIVocabularyUseCase.invoke(level.toString())
+            _level.value = loadedLevel
+            _vocabularyList.value = getAllIVocabularyUseCase(loadedLevel)
         }
     }
 }

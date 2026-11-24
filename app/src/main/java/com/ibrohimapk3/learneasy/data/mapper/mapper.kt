@@ -2,17 +2,15 @@ package com.ibrohimapk3.learneasy.data.mapper
 
 import com.ibrohimapk3.learneasy.data.entity.GrammarJsonModel
 import com.ibrohimapk3.learneasy.data.entity.LevelQuizJsonModel
+import com.ibrohimapk3.learneasy.data.entity.StoryJsonModel
 import com.ibrohimapk3.learneasy.data.entity.VocabularyJsonModel
 import com.ibrohimapk3.learneasy.domain.entity.GrammarModel
 import com.ibrohimapk3.learneasy.domain.entity.LevelQuizModel
+import com.ibrohimapk3.learneasy.domain.entity.StoryModel
 import com.ibrohimapk3.learneasy.domain.entity.VocabularyModel
 
 fun VocabularyJsonModel.toDomain() = VocabularyModel(
-    id = id,
-    english = english,
-    russian = russian,
-    level = level,
-    example = example
+    id = id, english = english, russian = russian, level = level, example = example
 )
 
 fun GrammarJsonModel.toDomain() = GrammarModel(
@@ -23,10 +21,11 @@ fun GrammarJsonModel.toDomain() = GrammarModel(
     formula = formula,
     examples = examples,
 )
-fun LevelQuizJsonModel.toDomain()= LevelQuizModel(
-    id = id,
-    level = level,
-    question = question,
-    options = options,
-    answer = answer
+
+fun LevelQuizJsonModel.toDomain() = LevelQuizModel(
+    id = id, level = level, question = question, options = options, answer = answer
+)
+
+fun StoryJsonModel.toDomain() = StoryModel(
+    id = id, title = title, level = level, text = text
 )

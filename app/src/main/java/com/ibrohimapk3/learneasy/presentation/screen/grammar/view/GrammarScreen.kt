@@ -17,8 +17,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
+import com.ibrohimapk3.learneasy.presentation.core.component.ContentCard
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
-import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.component.GrammarTopicCard
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.component.HeaderSection
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.viewmodel.GrammarViewModel
 import org.koin.androidx.compose.koinViewModel
@@ -51,13 +51,16 @@ fun GrammarScreen(
                     HeaderSection()
                 }
                 items(vmList.value, key = { it.id }) { topic ->
-                    GrammarTopicCard(
-                        topic = topic, onClick = {
+                    ContentCard(
+                        description = topic.examples[0],
+                        title = topic.title,
+                        onClick = {
                             if (isEnabled) {
                                 isEnabled = false
                                 onTopicClick(topic.id)
                             }
-                        })
+                        }
+                    )
                 }
             }
         }

@@ -1,5 +1,6 @@
 package com.ibrohimapk3.learneasy.presentation.screen.grammar.viewmodel
 
+import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ibrohimapk3.learneasy.domain.entity.GrammarModel
@@ -17,12 +18,15 @@ class GrammarItemViewModel(
     private val _item = MutableStateFlow<GrammarModel?>(null)
     var item = _item.asStateFlow()
 
+
+
     fun loadItem(id: Int) {
         viewModelScope.launch {
             var level: String? = "b1"
             try {
                 level = getLevelUseCase.getLevel()
-            } catch (e: Exception) { }
+            } catch (e: Exception) {
+            }
             _item.value = grammarItemByIdUseCase(id, level.toString())
         }
     }
