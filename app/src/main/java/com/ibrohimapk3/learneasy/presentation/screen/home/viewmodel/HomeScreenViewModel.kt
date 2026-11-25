@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ibrohimapk3.learneasy.domain.usecase.onboarding.CompleteUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.saveLevel.GetLevelUseCase
+import com.ibrohimapk3.learneasy.domain.usecase.saveName.GetNameUseCase
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -14,7 +15,12 @@ import kotlin.coroutines.cancellation.CancellationException
 class HomeScreenViewModel(
     private val completedUseCase: CompleteUseCase,
     private val getLevelUseCase: GetLevelUseCase,
+    private val getNameUseCase: GetNameUseCase,
 ) : ViewModel() {
+
+    // Имя читается сразу (SharedPreferences уже в памяти), чтобы не мигало приветствие
+    private val _userName = MutableStateFlow(getNameUseCase.getName().orEmpty().ifBlank { DEFAULT_NAME })
+    val userName: StateFlow<String> = _userName.asStateFlow()
 
     // null = уровень ещё не загружен
     private val _level = MutableStateFlow<String?>(null)
@@ -39,5 +45,9 @@ class HomeScreenViewModel(
                 "A1"
             }
         }
+    }
+
+    private companion object {
+        const val DEFAULT_NAME = "друг"
     }
 }

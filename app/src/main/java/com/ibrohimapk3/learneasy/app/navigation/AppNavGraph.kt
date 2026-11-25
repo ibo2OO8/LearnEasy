@@ -55,7 +55,7 @@ fun AppNavGraph(
 
         composable("main") {
             HomeScreen(
-                userName = "name", onAlphabetClick = {
+                onAlphabetClick = {
                     navController.navigateReplacing("alphabet")
                 }, onVocabularyClick = {
                     navController.navigateReplacing("vocabulary")

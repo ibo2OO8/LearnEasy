@@ -24,4 +24,14 @@ class AppPreferences(context: Context) {
     fun getLevel(): String? {
         return prefs.getString("level", "a1")
     }
+
+    fun saveName(name: String) {
+        prefs.edit {
+            putString("user_name", name)
+        }
+    }
+
+    fun getName(): String? {
+        return prefs.getString("user_name", null)
+    }
 }

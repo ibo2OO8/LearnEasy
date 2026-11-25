@@ -4,12 +4,14 @@ import com.ibrohimapk3.learneasy.data.preferences.AppPreferences
 import com.ibrohimapk3.learneasy.data.repository.GrammarRepositoryImpl
 import com.ibrohimapk3.learneasy.data.repository.LevelQuizRepositoryImpl
 import com.ibrohimapk3.learneasy.data.repository.LevelRepositoryImpl
+import com.ibrohimapk3.learneasy.data.repository.NameRepositoryImpl
 import com.ibrohimapk3.learneasy.data.repository.OnBoardingRepositoryImpl
 import com.ibrohimapk3.learneasy.data.repository.StoryRepositoryImpl
 import com.ibrohimapk3.learneasy.data.repository.VocabularyRepositoryImpl
 import com.ibrohimapk3.learneasy.domain.repository.GrammarRepository
 import com.ibrohimapk3.learneasy.domain.repository.LevelQuizRepository
 import com.ibrohimapk3.learneasy.domain.repository.LevelRepository
+import com.ibrohimapk3.learneasy.domain.repository.NameRepository
 import com.ibrohimapk3.learneasy.domain.repository.OnBoardingRepository
 import com.ibrohimapk3.learneasy.domain.repository.StoryRepository
 import com.ibrohimapk3.learneasy.domain.repository.VocabularyRepository
@@ -20,6 +22,8 @@ import com.ibrohimapk3.learneasy.domain.usecase.onboarding.IsCompletedUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.quiz.LevelQuizUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.saveLevel.GetLevelUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.saveLevel.SaveLevelUseCase
+import com.ibrohimapk3.learneasy.domain.usecase.saveName.GetNameUseCase
+import com.ibrohimapk3.learneasy.domain.usecase.saveName.SaveNameUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.story.GetStoryListUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.story.GetStoryUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.vocabulary.GetAllIVocabularyUseCase
@@ -29,6 +33,7 @@ import com.ibrohimapk3.learneasy.presentation.screen.grammar.viewmodel.GrammarIt
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.viewmodel.GrammarViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.home.viewmodel.HomeScreenViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.onboarding.viewmodel.ChooseLevelViewModel
+import com.ibrohimapk3.learneasy.presentation.screen.onboarding.viewmodel.GetNameViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.onboarding.viewmodel.LevelQuizViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.story.viewmodel.StoryItemViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.story.viewmodel.StoryViewModel
@@ -45,7 +50,7 @@ val appModule = module {
     factory { IsCompletedUseCase(get()) }
     viewModel { MainActivityViewModel(get()) }
 
-    viewModel { HomeScreenViewModel(get(), get()) }
+    viewModel { HomeScreenViewModel(get(), get(), get()) }
     single<VocabularyRepository> { VocabularyRepositoryImpl(androidContext()) }
     factory { GetAllIVocabularyUseCase(get()) }
     viewModel { VocabularyViewModel(get(), get()) }
@@ -65,6 +70,11 @@ val appModule = module {
     factory { GetLevelUseCase(get()) }
     factory { SaveLevelUseCase(get()) }
     viewModel { ChooseLevelViewModel(get()) }
+
+    single<NameRepository> { NameRepositoryImpl(get()) }
+    factory { GetNameUseCase(get()) }
+    factory { SaveNameUseCase(get()) }
+    viewModel { GetNameViewModel(get()) }
 
     viewModel { WordTranslationViewModel(get(), get()) }
 

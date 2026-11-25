@@ -31,7 +31,6 @@ import org.koin.androidx.compose.koinViewModel
 
 @Composable
 fun HomeScreen(
-    userName: String,
     onAlphabetClick: () -> Unit,
     onStoriesClick: () -> Unit,
     onVocabularyClick: () -> Unit,
@@ -41,6 +40,7 @@ fun HomeScreen(
     vm: HomeScreenViewModel = koinViewModel(),
 ) {
     val level by vm.level.collectAsState()
+    val userName by vm.userName.collectAsState()
 
     Column(
         modifier = modifier

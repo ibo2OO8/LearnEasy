@@ -34,9 +34,15 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.presentation.core.component.NavigationBtn
+import com.ibrohimapk3.learneasy.presentation.screen.onboarding.viewmodel.GetNameViewModel
+import org.koin.androidx.compose.koinViewModel
 
 @Composable
-fun GetNameComponent(modifier: Modifier, nextScreen: () -> Unit) {
+fun GetNameComponent(
+    modifier: Modifier,
+    nextScreen: () -> Unit,
+    vm: GetNameViewModel = koinViewModel(),
+) {
     val context = LocalContext.current
     val name = remember { mutableStateOf("") }
     val checkName = remember { mutableStateOf("") }
@@ -120,10 +126,13 @@ fun GetNameComponent(modifier: Modifier, nextScreen: () -> Unit) {
             if (name.value.isBlank()) {
                 Toast.makeText(
                     context,
-                    "Выберите уровень",
+                    "Введите имя",
                     Toast.LENGTH_SHORT
                 ).show()
-            } else nextScreen()
+            } else {
+                vm.saveName(name.value)
+                nextScreen()
+            }
         })
     }
 }
