@@ -13,10 +13,10 @@ import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.GrammarItemScr
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.GrammarScreen
 import com.ibrohimapk3.learneasy.presentation.screen.home.view.HomeScreen
 import com.ibrohimapk3.learneasy.presentation.screen.onboarding.view.OnBoardingScreen
+import com.ibrohimapk3.learneasy.presentation.screen.settings.view.SettingsScreen
 import com.ibrohimapk3.learneasy.presentation.screen.story.view.StoryItemScreen
 import com.ibrohimapk3.learneasy.presentation.screen.story.view.StoryScreen
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.view.VocabularyListScreen
-import com.ibrohimapk3.learneasy.presentation.screen.settings.view.SettingsScreen
 
 private fun NavHostController.navigateReplacing(route: String) {
     val current = currentBackStackEntry?.destination?.route
