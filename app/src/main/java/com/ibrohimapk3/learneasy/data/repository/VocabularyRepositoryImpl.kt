@@ -7,8 +7,12 @@ import com.ibrohimapk3.learneasy.data.mapper.toDomain
 import com.ibrohimapk3.learneasy.domain.entity.VocabularyModel
 import com.ibrohimapk3.learneasy.domain.repository.VocabularyRepository
 import kotlinx.serialization.json.Json
+import com.ibrohimapk3.learneasy.domain.repository.LanguageRepository
 
-class VocabularyRepositoryImpl(private val context: Context) : VocabularyRepository {
+class VocabularyRepositoryImpl(
+    private val context: Context,
+    private val languageRepository: LanguageRepository,
+) : VocabularyRepository {
     fun loadItems(context: Context , level:String): List<VocabularyJsonModel> {
         val id = when (level) {
             "A1" -> R.raw.english_a1_vocabulary
@@ -26,7 +30,8 @@ class VocabularyRepositoryImpl(private val context: Context) : VocabularyReposit
 
 
     override fun getAllItem(level : String): List<VocabularyModel> {
-        val list = loadItems(context , level).map { it.toDomain() }
+        val language = languageRepository.getLanguage()
+        val list = loadItems(context, level).map { it.toDomain(language) }
         return list
     }
 

@@ -41,6 +41,11 @@ import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.viewmodel.Vocabu
 import org.koin.android.ext.koin.androidContext
 import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
+import com.ibrohimapk3.learneasy.data.repository.LanguageRepositoryImpl
+import com.ibrohimapk3.learneasy.domain.repository.LanguageRepository
+import com.ibrohimapk3.learneasy.domain.usecase.saveLanguage.GetLanguageUseCase
+import com.ibrohimapk3.learneasy.domain.usecase.saveLanguage.SaveLanguageUseCase
+import com.ibrohimapk3.learneasy.presentation.screen.language.viewmodel.LanguageViewModel
 
 val appModule = module {
     single { AppPreferences(androidContext()) }
@@ -48,10 +53,10 @@ val appModule = module {
     single<OnBoardingRepository> { OnBoardingRepositoryImpl(get()) }
     factory { CompleteUseCase(get()) }
     factory { IsCompletedUseCase(get()) }
-    viewModel { MainActivityViewModel(get()) }
+    viewModel { MainActivityViewModel(get(), get()) }
 
     viewModel { HomeScreenViewModel(get(), get(), get()) }
-    single<VocabularyRepository> { VocabularyRepositoryImpl(androidContext()) }
+    single<VocabularyRepository> { VocabularyRepositoryImpl(androidContext(), get()) }
     factory { GetAllIVocabularyUseCase(get()) }
     viewModel { VocabularyViewModel(get(), get()) }
 
@@ -75,6 +80,11 @@ val appModule = module {
     factory { GetNameUseCase(get()) }
     factory { SaveNameUseCase(get()) }
     viewModel { GetNameViewModel(get()) }
+
+    single<LanguageRepository> { LanguageRepositoryImpl(get()) }
+    factory { GetLanguageUseCase(get()) }
+    factory { SaveLanguageUseCase(get()) }
+    viewModel { LanguageViewModel(get()) }
 
     viewModel { WordTranslationViewModel(get(), get()) }
 

@@ -16,6 +16,7 @@ import com.ibrohimapk3.learneasy.presentation.screen.onboarding.view.OnBoardingS
 import com.ibrohimapk3.learneasy.presentation.screen.story.view.StoryItemScreen
 import com.ibrohimapk3.learneasy.presentation.screen.story.view.StoryScreen
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.view.VocabularyListScreen
+import com.ibrohimapk3.learneasy.presentation.screen.settings.view.SettingsScreen
 
 private fun NavHostController.navigateReplacing(route: String) {
     val current = currentBackStackEntry?.destination?.route
@@ -32,7 +33,7 @@ private fun NavHostController.navigateReplacing(route: String) {
 
 @Composable
 fun AppNavGraph(
-    modifier: Modifier = Modifier, isCompleted: Boolean
+    modifier: Modifier = Modifier, isCompleted: Boolean, onLanguageChanged: () -> Unit
 ) {
     val navController = rememberNavController()
 
@@ -55,7 +56,9 @@ fun AppNavGraph(
 
         composable("main") {
             HomeScreen(
-                onAlphabetClick = {
+                onSettingsClick = {
+                    navController.navigateReplacing("settings")
+                }, onAlphabetClick = {
                     navController.navigateReplacing("alphabet")
                 }, onVocabularyClick = {
                     navController.navigateReplacing("vocabulary")
@@ -125,6 +128,14 @@ fun AppNavGraph(
 
         composable("games") {
             GameScreen(modifier)
+        }
+
+        composable("settings") {
+            SettingsScreen(
+                modifier = modifier, onBack = {
+                    navController.navigateReplacing("main")
+                }, onLanguageChanged = onLanguageChanged
+            )
         }
 
         composable("word_translation") {

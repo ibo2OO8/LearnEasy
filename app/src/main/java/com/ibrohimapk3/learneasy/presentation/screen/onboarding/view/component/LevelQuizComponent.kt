@@ -29,6 +29,8 @@ import com.ibrohimapk3.learneasy.presentation.screen.onboarding.view.OnBoardingC
 import com.ibrohimapk3.learneasy.presentation.screen.onboarding.viewmodel.LevelQuizViewModel
 import com.ibrohimapk3.learneasy.presentation.ui.theme.BgCardBlue
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun LevelQuizComponent(
@@ -62,7 +64,7 @@ fun LevelQuizComponent(
     ) {
         Spacer(modifier = Modifier.height(25.dp))
         Text(
-            text = "Проверка уровня ${level.uppercase()}",
+            text = stringResource(R.string.quiz_title, level.uppercase()),
             fontSize = 22.sp,
             fontWeight = FontWeight.Bold
         )
@@ -89,34 +91,34 @@ fun LevelQuizComponent(
                 if (showResult) {
                     Text(
                         text = if (isPassed) {
-                            "Отличный результат! 🎉"
+                            stringResource(R.string.quiz_result_passed)
                         } else {
-                            "Есть над чем поработать 💪"
+                            stringResource(R.string.quiz_result_failed)
                         }, fontSize = 23.sp, fontWeight = FontWeight.Bold
                     )
 
                     Spacer(modifier = Modifier.height(16.dp))
 
                     Text(
-                        text = "Правильных ответов: $trueAnswer из ${list.size}", fontSize = 18.sp
+                        text = stringResource(R.string.quiz_correct_count, trueAnswer, list.size), fontSize = 18.sp
                     )
 
                     Text(
-                        text = "Ошибок: $errors", fontSize = 18.sp
+                        text = stringResource(R.string.quiz_errors, errors), fontSize = 18.sp
                     )
 
                     Spacer(modifier = Modifier.height(12.dp))
 
                     Text(
                         text = if (isPassed) {
-                            "Вы можете перейти на следующий уровень!"
+                            stringResource(R.string.quiz_passed_message)
                         } else {
-                            "Пока рано переходить дальше. Попробуйте ещё раз!"
+                            stringResource(R.string.quiz_failed_message)
                         }, fontSize = 16.sp
                     )
                 } else {
                     Text(
-                        text = question?.question ?: "Загрузка вопросов...",
+                        text = question?.question ?: stringResource(R.string.quiz_loading),
                         fontSize = 25.sp,
                         fontWeight = FontWeight.Bold
                     )
@@ -154,9 +156,9 @@ fun LevelQuizComponent(
                     selected = null
                 }
             }, text = when {
-                !showResult -> "Проверить"
-                isPassed -> "Перейти дальше"
-                else -> "Начать изучение"
+                !showResult -> stringResource(R.string.action_check)
+                isPassed -> stringResource(R.string.quiz_next_level)
+                else -> stringResource(R.string.quiz_start_learning)
             }
         )
     }

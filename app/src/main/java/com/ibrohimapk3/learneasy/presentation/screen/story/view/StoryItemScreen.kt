@@ -37,6 +37,8 @@ import com.ibrohimapk3.learneasy.presentation.ui.theme.BgCardBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.TextH4
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun StoryItemScreen(
@@ -67,7 +69,7 @@ fun StoryItemScreen(
             IconButton(onClick = onBack) {
                 Icon(
                     imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                    contentDescription = "Назад",
+                    contentDescription = stringResource(R.string.cd_back),
                     tint = TextH4
                 )
             }

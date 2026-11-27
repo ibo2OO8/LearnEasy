@@ -22,6 +22,8 @@ import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.component.HeaderSection
 import com.ibrohimapk3.learneasy.presentation.screen.story.viewmodel.StoryViewModel
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun StoryScreen(
@@ -34,7 +36,7 @@ fun StoryScreen(
     val list = vm.storyList.collectAsState()
     Column(modifier = modifier) {
         TopBar(
-            onClick = onBack, text = "Cписок рассказов"
+            onClick = onBack, text = stringResource(R.string.stories_title)
         )
 
         Surface(

@@ -8,9 +8,19 @@ import com.ibrohimapk3.learneasy.domain.entity.GrammarModel
 import com.ibrohimapk3.learneasy.domain.entity.LevelQuizModel
 import com.ibrohimapk3.learneasy.domain.entity.StoryModel
 import com.ibrohimapk3.learneasy.domain.entity.VocabularyModel
+import com.ibrohimapk3.learneasy.domain.entity.AppLanguage
 
-fun VocabularyJsonModel.toDomain() = VocabularyModel(
-    id = id, english = english, russian = russian, level = level, example = example
+fun VocabularyJsonModel.toDomain(languageCode: String?) = VocabularyModel(
+    id = id,
+    english = english,
+    // Для таджикского берём tajik, а если перевода нет — русский как запасной вариант
+    translation = if (languageCode == AppLanguage.TAJIK.code) {
+        tajik?.takeIf { it.isNotBlank() } ?: russian
+    } else {
+        russian
+    },
+    level = level,
+    example = example,
 )
 
 fun GrammarJsonModel.toDomain() = GrammarModel(

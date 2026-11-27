@@ -33,6 +33,8 @@ import com.ibrohimapk3.learneasy.presentation.screen.onboarding.view.OnBoardingC
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.TextH4
 import com.ibrohimapk3.learneasy.presentation.ui.theme.ThirdlyBlue
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun WhichLevelUserHasComponent(modifier: Modifier, nextScreen: (OnBoardingComponents) -> Unit) {
@@ -48,7 +50,7 @@ fun WhichLevelUserHasComponent(modifier: Modifier, nextScreen: (OnBoardingCompon
     ) {
         Text(
             modifier = modifier.fillMaxWidth(),
-            text = "Какой у вас уровень английского?",
+            text = stringResource(R.string.onboarding_which_level_title),
             fontSize = 28.sp,
             fontWeight = FontWeight.Bold,
             lineHeight = 35.sp,
@@ -57,7 +59,7 @@ fun WhichLevelUserHasComponent(modifier: Modifier, nextScreen: (OnBoardingCompon
         Spacer(modifier = Modifier.height(20.dp))
 
         Text(
-            text = "Как определить уровень?",
+            text = stringResource(R.string.onboarding_how_determine),
             fontSize = 21.sp,
             fontWeight = FontWeight.Bold,
             color = Color(0xFF212121)
@@ -66,8 +68,8 @@ fun WhichLevelUserHasComponent(modifier: Modifier, nextScreen: (OnBoardingCompon
         Spacer(modifier = Modifier.height(14.dp))
 
         LevelSelectionCard(
-            title = "Самостоятельно",
-            description = "Выберите уровень из четырёх вариантов ниже.",
+            title = stringResource(R.string.onboarding_self_title),
+            description = stringResource(R.string.onboarding_self_desc),
             selected = isSelfStudySelected,
             onClick = {
                 isSelfStudySelected = true
@@ -78,8 +80,8 @@ fun WhichLevelUserHasComponent(modifier: Modifier, nextScreen: (OnBoardingCompon
         Spacer(modifier = Modifier.height(12.dp))
 
         LevelSelectionCard(
-            title = "Пройти тест",
-            description = "Ответьте на короткие вопросы, чтобы понять свой уровень.",
+            title = stringResource(R.string.onboarding_test_title),
+            description = stringResource(R.string.onboarding_test_desc),
             selected = isTestSelected,
             onClick = {
                 isSelfStudySelected = false
@@ -89,7 +91,7 @@ fun WhichLevelUserHasComponent(modifier: Modifier, nextScreen: (OnBoardingCompon
         Spacer(modifier = Modifier.weight(1f))
 
         NavigationBtn(
-            text = "Далее",
+            text = stringResource(R.string.action_next),
             click = {
                 if (isTestSelected) nextScreen(OnBoardingComponents.LevelQuiz)
                 else nextScreen(OnBoardingComponents.ChooseLevel)

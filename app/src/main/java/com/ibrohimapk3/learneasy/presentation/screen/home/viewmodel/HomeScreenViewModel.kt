@@ -18,9 +18,10 @@ class HomeScreenViewModel(
     private val getNameUseCase: GetNameUseCase,
 ) : ViewModel() {
 
-    // Имя читается сразу (SharedPreferences уже в памяти), чтобы не мигало приветствие
-    private val _userName = MutableStateFlow(getNameUseCase.getName().orEmpty().ifBlank { DEFAULT_NAME })
-    val userName: StateFlow<String> = _userName.asStateFlow()
+    // Имя читается сразу (SharedPreferences уже в памяти), чтобы не мигало приветствие.
+    // null = имя не сохранено, экран подставит текст по умолчанию из ресурсов (зависит от языка)
+    private val _userName = MutableStateFlow(getNameUseCase.getName()?.takeIf { it.isNotBlank() })
+    val userName: StateFlow<String?> = _userName.asStateFlow()
 
     // null = уровень ещё не загружен
     private val _level = MutableStateFlow<String?>(null)
@@ -45,9 +46,5 @@ class HomeScreenViewModel(
                 "A1"
             }
         }
-    }
-
-    private companion object {
-        const val DEFAULT_NAME = "друг"
     }
 }

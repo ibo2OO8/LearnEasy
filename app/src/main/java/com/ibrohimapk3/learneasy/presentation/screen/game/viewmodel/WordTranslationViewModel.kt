@@ -23,8 +23,8 @@ class WordTranslationViewModel(
     private val _list = MutableStateFlow<List<VocabularyModel>>(emptyList())
     val list = _list.asStateFlow()
 
-    private val _russianList = MutableStateFlow<List<String>>(emptyList())
-    val russianList = _russianList.asStateFlow()
+    private val _translationList = MutableStateFlow<List<String>>(emptyList())
+    val translationList = _translationList.asStateFlow()
 
     private val _answer = MutableStateFlow("")
     val answer = _answer.asStateFlow()
@@ -63,7 +63,7 @@ class WordTranslationViewModel(
 
         val questions = vocabulary.shuffled().take(4)
 
-        _russianList.value = questions.map { it.russian }
+        _translationList.value = questions.map { it.translation }
         _answer.value = questions.first().english
     }
 
@@ -81,7 +81,7 @@ class WordTranslationViewModel(
 
         if (selected.isBlank() || state.isFinished) return
 
-        val correct = selected == _russianList.value.firstOrNull()
+        val correct = selected == _translationList.value.firstOrNull()
 
         val newCorrectAnswers = if (correct) state.correctAnswers + 1
         else state.correctAnswers

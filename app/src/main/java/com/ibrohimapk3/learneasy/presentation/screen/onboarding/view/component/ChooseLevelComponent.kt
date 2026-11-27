@@ -32,6 +32,9 @@ import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.TextH4
 import com.ibrohimapk3.learneasy.presentation.ui.theme.ThirdlyBlue
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
+import androidx.annotation.StringRes
 
 @Composable
 fun ChooseLevelComponent(
@@ -66,14 +69,14 @@ private fun ChooseLevelContent(
             .padding(top = 40.dp, bottom = 20.dp),
     ) {
         Text(
-            text = "Какой у вас уровень английского?",
+            text = stringResource(R.string.onboarding_which_level_title),
             fontSize = 28.sp,
             fontWeight = FontWeight.Bold,
             lineHeight = 35.sp,
         )
         Text(
             modifier = Modifier.padding(top = 18.dp, bottom = 32.dp),
-            text = "Выберите вариант, который лучше всего описывает ваши навыки.",
+            text = stringResource(R.string.onboarding_choose_level_subtitle),
             fontSize = 18.sp,
             color = TextH4,
             // textAlign не нужен: по умолчанию текст и так выравнивается по началу.
@@ -102,7 +105,7 @@ private fun ChooseLevelContent(
         Spacer(modifier = Modifier.weight(1f))
 
         NavigationBtn(
-            text = "Далее",
+            text = stringResource(R.string.action_next),
             click = onNextClick,
         )
     }
@@ -138,12 +141,12 @@ private fun RowScope.LevelCard(
             )
             Text(
                 modifier = Modifier.padding(bottom = 2.5.dp),
-                text = level.title,
+                text = stringResource(level.title),
                 fontSize = 15.sp,
                 fontWeight = FontWeight.Bold,
             )
             Text(
-                text = level.description,
+                text = stringResource(level.description),
                 fontSize = 16.sp,
                 lineHeight = 18.sp,
             )
@@ -153,13 +156,13 @@ private fun RowScope.LevelCard(
 
 
 enum class EnglishLevel(
-    val title: String,        // «Начинающий», «Средний»...
-    val description: String,  // подпись под названием
-    val color: Color,         // цвет кода уровня (A1, A2...)
+    @StringRes val title: Int,        // «Начинающий», «Средний»...
+    @StringRes val description: Int,  // подпись под названием
+    val color: Color,                 // цвет кода уровня (A1, A2...)
 ) {
 
-    A1("Начинающий", "Знаю только базовые слова", Color(0xFF2F6BFF)),
-    A2("Элементарный", "Могу сказать пару фраз", Color(0xFFF59E0B)),
-    B1("Средний", "Могу общаться в поездках", Color(0xFF22A25A)),
-    B2("Выше среднего", "Свободно говорю на разные темы", Color(0xFFE5484D)),
+    A1(R.string.level_a1_title, R.string.level_a1_description, Color(0xFF2F6BFF)),
+    A2(R.string.level_a2_title, R.string.level_a2_description, Color(0xFFF59E0B)),
+    B1(R.string.level_b1_title, R.string.level_b1_description, Color(0xFF22A25A)),
+    B2(R.string.level_b2_title, R.string.level_b2_description, Color(0xFFE5484D)),
 }

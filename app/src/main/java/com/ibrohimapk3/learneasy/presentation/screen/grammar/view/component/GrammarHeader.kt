@@ -13,6 +13,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun HeaderSection() {
@@ -26,7 +28,7 @@ fun HeaderSection() {
         Spacer(modifier = Modifier.height(4.dp))
         Text(
             modifier = Modifier.padding(top = 10.dp),
-            text = "Выберите тему чтобы отточить свои навыки",
+            text = stringResource(R.string.grammar_choose_topic),
             fontSize = 20.sp,
             fontWeight = FontWeight.Bold,
             color = Color.Black,

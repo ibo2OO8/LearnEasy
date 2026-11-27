@@ -27,6 +27,8 @@ import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.TextH4
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun ContentCard(
@@ -83,7 +85,7 @@ fun ContentCard(
             ) {
                 Icon(
                     imageVector = Icons.Default.ArrowForward,
-                    contentDescription = "Go to topic",
+                    contentDescription = stringResource(R.string.cd_go_to_topic),
                     tint = PrimaryBlue
                 )
             }

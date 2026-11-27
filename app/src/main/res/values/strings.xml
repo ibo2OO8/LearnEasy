@@ -1,3 +1,90 @@
 <resources>
-    <string name="app_name">LearnEasy</string>
+    <string name="app_name" translatable="false">LearnEasy</string>
+
+    <!-- Выбор языка (показывается сразу на двух языках) -->
+    <string name="language_select_title" translatable="false">Выберите язык\nЗабонро интихоб кунед</string>
+    <string name="language_name_ru" translatable="false">Русский</string>
+    <string name="language_name_tg" translatable="false">Тоҷикӣ</string>
+
+    <!-- Общие -->
+    <string name="action_next">Далее</string>
+    <string name="action_check">Проверить</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_play_sound">Воспроизвести звук</string>
+    <string name="cd_go_to_topic">Перейти к теме</string>
+
+    <!-- Главный экран -->
+    <string name="home_greeting">Привет, %1$s! 👋</string>
+    <string name="home_subtitle">Готова к новым открытиям сегодня?</string>
+    <string name="home_default_name">друг</string>
+    <string name="menu_alphabet">Алфавит</string>
+    <string name="menu_stories">Истории</string>
+    <string name="menu_vocabulary">Словарь</string>
+    <string name="menu_grammar">Грамматика</string>
+    <string name="menu_games">Игры</string>
+    <string name="daily_goal_title">Ежедневная цель</string>
+    <string name="daily_goal_lessons">%1$d/%2$d уроков</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_language">Язык приложения</string>
+
+    <!-- Алфавит, словарь, грамматика, истории -->
+    <string name="alphabet_header">Давайте выучим английский алфавит!</string>
+    <string name="vocabulary_level_header">200 Слов на Уровень %1$s</string>
+    <string name="grammar_choose_topic">Выберите тему чтобы отточить свои навыки</string>
+    <string name="grammar_examples">Примеры:</string>
+    <string name="stories_title">Список рассказов</string>
+
+    <!-- Игры -->
+    <string name="game_not_enough_words">Недостаточно слов для игры</string>
+    <string name="game_translate_word">Переводите слово</string>
+    <string name="game_result_excellent">Отличный результат!</string>
+    <string name="game_result_very_good">Очень хорошо!</string>
+    <string name="game_result_good">Хорошая работа!</string>
+    <string name="game_result_keep_training">Продолжай тренироваться!</string>
+    <string name="game_finished">Игра завершена!</string>
+    <string name="game_correct_answers">Правильных ответов</string>
+    <string name="game_your_result">Твой результат</string>
+    <string name="game_play_again">Играть снова</string>
+    <string name="game_back_home">Вернуться на главную</string>
+
+    <!-- Онбординг -->
+    <string name="onboarding_welcome_title">Добро пожаловать в мир английского!</string>
+    <string name="onboarding_welcome_subtitle">Учись играя, шаг за шагом.</string>
+    <string name="onboarding_start">Начать</string>
+    <string name="onboarding_which_level_title">Какой у вас уровень английского?</string>
+    <string name="onboarding_how_determine">Как определить уровень?</string>
+    <string name="onboarding_self_title">Самостоятельно</string>
+    <string name="onboarding_self_desc">Выберите уровень из четырёх вариантов ниже.</string>
+    <string name="onboarding_test_title">Пройти тест</string>
+    <string name="onboarding_test_desc">Ответьте на короткие вопросы, чтобы понять свой уровень.</string>
+    <string name="onboarding_choose_level_subtitle">Выберите вариант, который лучше всего описывает ваши навыки.</string>
+    <string name="level_a1_title">Начинающий</string>
+    <string name="level_a1_description">Знаю только базовые слова</string>
+    <string name="level_a2_title">Элементарный</string>
+    <string name="level_a2_description">Могу сказать пару фраз</string>
+    <string name="level_b1_title">Средний</string>
+    <string name="level_b1_description">Могу общаться в поездках</string>
+    <string name="level_b2_title">Выше среднего</string>
+    <string name="level_b2_description">Свободно говорю на разные темы</string>
+
+    <!-- Тест уровня -->
+    <string name="quiz_title">Проверка уровня %1$s</string>
+    <string name="quiz_result_passed">Отличный результат! 🎉</string>
+    <string name="quiz_result_failed">Есть над чем поработать 💪</string>
+    <string name="quiz_correct_count">Правильных ответов: %1$d из %2$d</string>
+    <string name="quiz_errors">Ошибок: %1$d</string>
+    <string name="quiz_passed_message">Вы можете перейти на следующий уровень!</string>
+    <string name="quiz_failed_message">Пока рано переходить дальше. Попробуйте ещё раз!</string>
+    <string name="quiz_loading">Загрузка вопросов...</string>
+    <string name="quiz_next_level">Перейти дальше</string>
+    <string name="quiz_start_learning">Начать изучение</string>
+
+    <!-- Имя -->
+    <string name="name_title">Как вас зовут?</string>
+    <string name="name_subtitle">Давайте познакомимся!</string>
+    <string name="name_label">Ваше имя</string>
+    <string name="name_placeholder">Например, Саша</string>
+    <string name="name_error">Введите имя</string>
 </resources>

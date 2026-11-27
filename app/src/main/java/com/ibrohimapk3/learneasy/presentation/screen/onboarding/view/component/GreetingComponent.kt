@@ -22,13 +22,14 @@ import com.ibrohimapk3.learneasy.presentation.core.component.NavigationBtn
 import com.ibrohimapk3.learneasy.presentation.screen.onboarding.view.OnBoardingComponents
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.TextH4
+import androidx.compose.ui.res.stringResource
 
 @Composable
 fun GreetingComponent(
     modifier: Modifier = Modifier,
     icon: Int = R.drawable.icon1_onb,
-    text1: String = "Добро пожаловать в мир английского!",
-    text2: String = "Учись играя, шаг за шагом.",
+    text1: String = stringResource(R.string.onboarding_welcome_title),
+    text2: String = stringResource(R.string.onboarding_welcome_subtitle),
     nextScreen: (OnBoardingComponents) -> Unit,
 ) {
     Column(
@@ -72,7 +73,7 @@ fun GreetingComponent(
                 textAlign = TextAlign.Center,
                 color = TextH4
             )
-            NavigationBtn(text = "Начать", click = { nextScreen(OnBoardingComponents.WhichLevel) })
+            NavigationBtn(text = stringResource(R.string.onboarding_start), click = { nextScreen(OnBoardingComponents.WhichLevel) })
         }
     }
 }

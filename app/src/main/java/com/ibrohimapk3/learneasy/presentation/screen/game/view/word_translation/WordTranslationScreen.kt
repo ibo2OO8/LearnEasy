@@ -34,6 +34,8 @@ import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.game.viewmodel.WordTranslationViewModel
 import com.ibrohimapk3.learneasy.presentation.tts.rememberTextToSpeech
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun WordTranslationScreen(
@@ -43,7 +45,7 @@ fun WordTranslationScreen(
 ) {
     val speak = rememberTextToSpeech()
     val uiState by viewModel.uiState.collectAsState()
-    val list by viewModel.russianList.collectAsState()
+    val list by viewModel.translationList.collectAsState()
     val answer by viewModel.answer.collectAsState()
 
     when {
@@ -72,7 +74,7 @@ fun WordTranslationScreen(
                 modifier = Modifier.fillMaxSize(),
                 contentAlignment = Alignment.Center
             ) {
-                Text("Недостаточно слов для игры")
+                Text(stringResource(R.string.game_not_enough_words))
             }
         }
 
@@ -84,7 +86,7 @@ fun WordTranslationScreen(
             ) {
                 TopBar(
                     onClick = onBack,
-                    text = "Игры"
+                    text = stringResource(R.string.menu_games)
                 )
 
                 Column(
@@ -100,7 +102,7 @@ fun WordTranslationScreen(
                     Spacer(Modifier.height(20.dp))
 
                     Text(
-                        text = "Переводите слово",
+                        text = stringResource(R.string.game_translate_word),
                         fontSize = 24.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color(0xFF172554)
@@ -164,7 +166,7 @@ fun WordTranslationScreen(
                     Spacer(Modifier.weight(1f))
 
                     NavigationBtn(
-                        text = "Проверить",
+                        text = stringResource(R.string.action_check),
                         click = viewModel::checkAnswer
                     )
                 }

@@ -24,6 +24,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryGrey
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun TopBar(onClick: () -> Unit, text: String) {
@@ -46,7 +48,7 @@ fun TopBar(onClick: () -> Unit, text: String) {
         ) {
             Icon(
                 imageVector = Icons.Default.ArrowBack,
-                contentDescription = "back"
+                contentDescription = stringResource(R.string.cd_back)
             )
         }
         Text(

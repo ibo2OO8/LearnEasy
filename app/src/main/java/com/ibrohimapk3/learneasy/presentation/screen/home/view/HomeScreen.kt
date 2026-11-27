@@ -28,6 +28,13 @@ import com.ibrohimapk3.learneasy.presentation.ui.theme.PlaysFon
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.VocabularyFon
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
+import androidx.compose.foundation.layout.Box
+import androidx.compose.ui.Alignment
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material.icons.filled.Settings
 
 @Composable
 fun HomeScreen(
@@ -36,6 +43,7 @@ fun HomeScreen(
     onVocabularyClick: () -> Unit,
     onGrammarClick: () -> Unit,
     onGamesClick: () -> Unit,
+    onSettingsClick: () -> Unit,
     modifier: Modifier = Modifier,
     vm: HomeScreenViewModel = koinViewModel(),
 ) {
@@ -50,7 +58,19 @@ fun HomeScreen(
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
 
-        GreetingHeader(userName = userName)
+        Box(modifier = Modifier.fillMaxWidth()) {
+            GreetingHeader(userName = userName ?: stringResource(R.string.home_default_name))
+            IconButton(
+                onClick = onSettingsClick,
+                modifier = Modifier.align(Alignment.TopEnd),
+            ) {
+                Icon(
+                    imageVector = Icons.Default.Settings,
+                    contentDescription = stringResource(R.string.settings_title),
+                    tint = Color(0xFF6B6B6B),
+                )
+            }
+        }
 
         // DailyGoalCard()
 
@@ -62,7 +82,7 @@ fun HomeScreen(
                 null -> Spacer(modifier = Modifier.weight(1f))
 
                 "A1" -> MenuButtonCard(
-                    label = "Алфавит",
+                    label = stringResource(R.string.menu_alphabet),
                     icon = Icons.Default.SortByAlpha,
                     backgroundColor = SecondaryBlue,
                     contentColor = Color.White,
@@ -71,7 +91,7 @@ fun HomeScreen(
                 )
 
                 else -> MenuButtonCard(
-                    label = "Истории",
+                    label = stringResource(R.string.menu_stories),
                     icon = Icons.Default.AutoStories,
                     backgroundColor = SecondaryBlue,
                     contentColor = Color.White,
@@ -80,7 +100,7 @@ fun HomeScreen(
                 )
             }
             MenuButtonCard(
-                label = "Словарь",
+                label = stringResource(R.string.menu_vocabulary),
                 icon = Icons.AutoMirrored.Filled.MenuBook,
                 backgroundColor = VocabularyFon,
                 contentColor = Color(0xFF3D2600),
@@ -94,7 +114,7 @@ fun HomeScreen(
             horizontalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             MenuButtonCard(
-                label = "Грамматика",
+                label = stringResource(R.string.menu_grammar),
                 icon = Icons.Default.Rule,
                 backgroundColor = GrammarFon,
                 contentColor = Color.White,
@@ -102,7 +122,7 @@ fun HomeScreen(
                 modifier = Modifier.weight(1f)
             )
             MenuButtonCard(
-                label = "Игры",
+                label = stringResource(R.string.menu_games),
                 icon = Icons.Default.SportsEsports,
                 backgroundColor = PlaysFon,
                 contentColor = Color(0xFFB03A48),

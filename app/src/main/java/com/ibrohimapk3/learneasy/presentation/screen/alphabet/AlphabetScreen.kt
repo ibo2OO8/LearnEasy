@@ -20,6 +20,8 @@ import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.alphabet.component.LetterCell
 import com.ibrohimapk3.learneasy.presentation.screen.alphabet.component.alphabet
 import com.ibrohimapk3.learneasy.presentation.tts.rememberTextToSpeech
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun AlphabetScreen(modifier: Modifier = Modifier, onBack: () -> Unit) {
@@ -29,7 +31,7 @@ fun AlphabetScreen(modifier: Modifier = Modifier, onBack: () -> Unit) {
             .fillMaxSize()
     ) {
 
-        TopBar(onClick = { onBack() }, text = "Алфавит")
+        TopBar(onClick = { onBack() }, text = stringResource(R.string.menu_alphabet))
 
         LazyVerticalGrid(
             columns = GridCells.Fixed(3),
@@ -40,7 +42,7 @@ fun AlphabetScreen(modifier: Modifier = Modifier, onBack: () -> Unit) {
         ) {
             item(span = { GridItemSpan(maxLineSpan) }) { // Растягиваем на всю ширину сетки (3 колонки)
                 Text(
-                    text = "Давайте выучим английский алфавит!",
+                    text = stringResource(R.string.alphabet_header),
                     modifier = Modifier.padding(top = 5.dp),
                     fontSize = 20.sp,
                     fontWeight = FontWeight.Bold,

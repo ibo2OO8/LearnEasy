@@ -27,6 +27,8 @@ import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.component.spli
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.viewmodel.GrammarItemViewModel
 import com.ibrohimapk3.learneasy.presentation.ui.theme.TextH4
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun GrammarItemScreen(
@@ -44,7 +46,7 @@ fun GrammarItemScreen(
     val examplesList = item?.examples
 
     Column(modifier = modifier.fillMaxSize()) {
-        TopBar(onClick = onBack, text = "Грамматика")
+        TopBar(onClick = onBack, text = stringResource(R.string.menu_grammar))
 
         Column(
             modifier = Modifier
@@ -71,7 +73,7 @@ fun GrammarItemScreen(
             }
             Text(
                 modifier = Modifier.padding(top = 10.dp),
-                text = "Примеры:",
+                text = stringResource(R.string.grammar_examples),
                 fontSize = 22.sp,
                 fontWeight = FontWeight.Bold,
                 color = Color.Black,

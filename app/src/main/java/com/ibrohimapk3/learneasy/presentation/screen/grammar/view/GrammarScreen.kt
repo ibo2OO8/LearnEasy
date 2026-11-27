@@ -22,6 +22,8 @@ import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.component.HeaderSection
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.viewmodel.GrammarViewModel
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun GrammarScreen(
@@ -34,7 +36,7 @@ fun GrammarScreen(
     val vmList = viewModel.grammarList.collectAsState()
     Column(modifier = modifier) {
         TopBar(
-            onClick = onBack, text = "Грамматика"
+            onClick = onBack, text = stringResource(R.string.menu_grammar)
         )
 
         Surface(

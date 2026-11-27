@@ -24,6 +24,8 @@ import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.view.component.W
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.viewmodel.VocabularyViewModel
 import com.ibrohimapk3.learneasy.presentation.tts.rememberTextToSpeech
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -39,7 +41,7 @@ fun VocabularyListScreen(
     Column(modifier = modifier.fillMaxSize()) {
         TopBar(onClick = {
             onBack()
-        }, text = "Словарь")
+        }, text = stringResource(R.string.menu_vocabulary))
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
@@ -55,7 +57,7 @@ fun VocabularyListScreen(
                         modifier = Modifier
                             .padding(start = 15.dp)
                             .align(alignment = Alignment.CenterStart),
-                        text = "200 Слов на Уровень $level",
+                        text = stringResource(R.string.vocabulary_level_header, level),
                         fontSize = 22.sp,
                         fontWeight = FontWeight.Bold,
                         color = Color.Black,

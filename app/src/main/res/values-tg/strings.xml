@@ -1,0 +1,83 @@
+<resources>
+    <!-- Умумӣ -->
+    <string name="action_next">Идома</string>
+    <string name="action_check">Санҷидан</string>
+    <string name="cd_back">Бозгашт</string>
+    <string name="cd_play_sound">Пахши овоз</string>
+    <string name="cd_go_to_topic">Ба мавзӯъ гузаштан</string>
+
+    <!-- Саҳифаи асосӣ -->
+    <string name="home_greeting">Салом, %1$s! 👋</string>
+    <string name="home_subtitle">Имрӯз барои кашфиётҳои нав омодаед?</string>
+    <string name="home_default_name">дӯст</string>
+    <string name="menu_alphabet">Алифбо</string>
+    <string name="menu_stories">Ҳикояҳо</string>
+    <string name="menu_vocabulary">Луғат</string>
+    <string name="menu_grammar">Грамматика</string>
+    <string name="menu_games">Бозиҳо</string>
+    <string name="daily_goal_title">Ҳадафи рӯзона</string>
+    <string name="daily_goal_lessons">%1$d/%2$d дарс</string>
+
+    <!-- Танзимот -->
+    <string name="settings_title">Танзимот</string>
+    <string name="settings_language">Забони барнома</string>
+
+    <!-- Алифбо, луғат, грамматика, ҳикояҳо -->
+    <string name="alphabet_header">Биёед алифбои англисиро ёд гирем!</string>
+    <string name="vocabulary_level_header">200 калима барои сатҳи %1$s</string>
+    <string name="grammar_choose_topic">Мавзӯъро интихоб кунед, то малакаҳои худро такмил диҳед</string>
+    <string name="grammar_examples">Мисолҳо:</string>
+    <string name="stories_title">Рӯйхати ҳикояҳо</string>
+
+    <!-- Бозиҳо -->
+    <string name="game_not_enough_words">Барои бозӣ калимаҳо кифоя нестанд</string>
+    <string name="game_translate_word">Калимаро тарҷума кунед</string>
+    <string name="game_result_excellent">Натиҷаи аъло!</string>
+    <string name="game_result_very_good">Хеле хуб!</string>
+    <string name="game_result_good">Кори хуб!</string>
+    <string name="game_result_keep_training">Машқро идома деҳ!</string>
+    <string name="game_finished">Бозӣ ба охир расид!</string>
+    <string name="game_correct_answers">Ҷавобҳои дуруст</string>
+    <string name="game_your_result">Натиҷаи ту</string>
+    <string name="game_play_again">Боз бозӣ кардан</string>
+    <string name="game_back_home">Бозгашт ба саҳифаи асосӣ</string>
+
+    <!-- Оғози кор -->
+    <string name="onboarding_welcome_title">Хуш омадед ба ҷаҳони забони англисӣ!</string>
+    <string name="onboarding_welcome_subtitle">Бозӣ карда омӯз, қадам ба қадам.</string>
+    <string name="onboarding_start">Оғоз кардан</string>
+    <string name="onboarding_which_level_title">Забони англисиро дар кадом сатҳ медонед?</string>
+    <string name="onboarding_how_determine">Сатҳро чӣ тавр муайян кардан мумкин аст?</string>
+    <string name="onboarding_self_title">Мустақилона</string>
+    <string name="onboarding_self_desc">Аз чаҳор варианти зерин сатҳро интихоб кунед.</string>
+    <string name="onboarding_test_title">Супоридани тест</string>
+    <string name="onboarding_test_desc">Ба саволҳои кӯтоҳ ҷавоб диҳед, то сатҳи худро фаҳмед.</string>
+    <string name="onboarding_choose_level_subtitle">Вариантеро интихоб кунед, ки малакаҳои шуморо беҳтар тасвир мекунад.</string>
+    <string name="level_a1_title">Навомӯз</string>
+    <string name="level_a1_description">Танҳо калимаҳои асосиро медонам</string>
+    <string name="level_a2_title">Ибтидоӣ</string>
+    <string name="level_a2_description">Якчанд ибораро гуфта метавонам</string>
+    <string name="level_b1_title">Миёна</string>
+    <string name="level_b1_description">Дар сафар муошират карда метавонам</string>
+    <string name="level_b2_title">Болотар аз миёна</string>
+    <string name="level_b2_description">Дар мавзӯъҳои гуногун озодона гап мезанам</string>
+
+    <!-- Санҷиши сатҳ -->
+    <string name="quiz_title">Санҷиши сатҳи %1$s</string>
+    <string name="quiz_result_passed">Натиҷаи аъло! 🎉</string>
+    <string name="quiz_result_failed">Бояд боз машқ кард 💪</string>
+    <string name="quiz_correct_count">Ҷавобҳои дуруст: %1$d аз %2$d</string>
+    <string name="quiz_errors">Хатогиҳо: %1$d</string>
+    <string name="quiz_passed_message">Шумо метавонед ба сатҳи навбатӣ гузаред!</string>
+    <string name="quiz_failed_message">Ҳоло барвақт аст, ки идома диҳед. Боз кӯшиш кунед!</string>
+    <string name="quiz_loading">Саволҳо бор карда мешаванд...</string>
+    <string name="quiz_next_level">Идома додан</string>
+    <string name="quiz_start_learning">Оғози омӯзиш</string>
+
+    <!-- Ном -->
+    <string name="name_title">Номи шумо чист?</string>
+    <string name="name_subtitle">Биёед шинос шавем!</string>
+    <string name="name_label">Номи шумо</string>
+    <string name="name_placeholder">Масалан, Рустам</string>
+    <string name="name_error">Номро ворид кунед</string>
+</resources>

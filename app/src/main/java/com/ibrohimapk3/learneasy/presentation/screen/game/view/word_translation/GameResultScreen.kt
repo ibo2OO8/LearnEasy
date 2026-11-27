@@ -27,6 +27,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun GameResultScreen(
@@ -37,10 +39,10 @@ fun GameResultScreen(
     } else 0
 
     val resultText = when {
-        percentage >= 90 -> "Отличный результат!"
-        percentage >= 70 -> "Очень хорошо!"
-        percentage >= 50 -> "Хорошая работа!"
-        else -> "Продолжай тренироваться!"
+        percentage >= 90 -> stringResource(R.string.game_result_excellent)
+        percentage >= 70 -> stringResource(R.string.game_result_very_good)
+        percentage >= 50 -> stringResource(R.string.game_result_good)
+        else -> stringResource(R.string.game_result_keep_training)
     }
 
     Column(
@@ -61,7 +63,7 @@ fun GameResultScreen(
         Spacer(Modifier.height(25.dp))
 
         Text(
-            text = "Игра завершена!",
+            text = stringResource(R.string.game_finished),
             fontSize = 28.sp,
             fontWeight = FontWeight.Bold,
             color = Color(0xFF172554)
@@ -96,7 +98,7 @@ fun GameResultScreen(
                 )
 
                 Text(
-                    text = "Правильных ответов", color = Color(0xFF334155)
+                    text = stringResource(R.string.game_correct_answers), color = Color(0xFF334155)
                 )
 
                 Spacer(Modifier.height(20.dp))
@@ -109,7 +111,7 @@ fun GameResultScreen(
                 )
 
                 Text(
-                    text = "Твой результат", color = Color.Gray
+                    text = stringResource(R.string.game_your_result), color = Color.Gray
                 )
             }
         }
@@ -126,14 +128,14 @@ fun GameResultScreen(
                 containerColor = PrimaryBlue
             )
         ) {
-            Text("Играть снова", fontSize = 17.sp)
+            Text(stringResource(R.string.game_play_again), fontSize = 17.sp)
         }
 
         Spacer(Modifier.height(12.dp))
 
         TextButton(onClick = onBack) {
             Text(
-                "Вернуться на главную", color = PrimaryBlue, fontSize = 16.sp
+                stringResource(R.string.game_back_home), color = PrimaryBlue, fontSize = 16.sp
             )
         }
     }

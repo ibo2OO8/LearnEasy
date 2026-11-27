@@ -36,6 +36,7 @@ import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.presentation.core.component.NavigationBtn
 import com.ibrohimapk3.learneasy.presentation.screen.onboarding.viewmodel.GetNameViewModel
 import org.koin.androidx.compose.koinViewModel
+import androidx.compose.ui.res.stringResource
 
 @Composable
 fun GetNameComponent(
@@ -44,6 +45,7 @@ fun GetNameComponent(
     vm: GetNameViewModel = koinViewModel(),
 ) {
     val context = LocalContext.current
+    val nameErrorText = stringResource(R.string.name_error)
     val name = remember { mutableStateOf("") }
     val checkName = remember { mutableStateOf("") }
     var isFocused by remember { mutableStateOf(false) }
@@ -71,7 +73,7 @@ fun GetNameComponent(
             elevation = CardDefaults.cardElevation(4.dp),
         ) {
             Text(
-                text = "Как вас зовут?",
+                text = stringResource(R.string.name_title),
                 fontSize = 28.sp,
                 fontWeight = FontWeight.Bold,
                 modifier = Modifier
@@ -82,11 +84,11 @@ fun GetNameComponent(
                 modifier = Modifier
                     .padding(bottom = 12.dp)
                     .align(Alignment.CenterHorizontally),
-                text = "Давайте познакомимся!",
+                text = stringResource(R.string.name_subtitle),
                 fontSize = 16.sp
             )
             Text(
-                text = "Ваше имя",
+                text = stringResource(R.string.name_label),
                 modifier = Modifier
                     .padding(start = 24.dp)
                     .align(Alignment.Start),
@@ -118,15 +120,15 @@ fun GetNameComponent(
                     unfocusedContainerColor = Color.White,
 
                     ),
-                placeholder = { Text(text = "Например, Саша") },
+                placeholder = { Text(text = stringResource(R.string.name_placeholder)) },
             )
         }
         Spacer(Modifier.weight(1F))
-        NavigationBtn(text = "Далее", click = {
+        NavigationBtn(text = stringResource(R.string.action_next), click = {
             if (name.value.isBlank()) {
                 Toast.makeText(
                     context,
-                    "Введите имя",
+                    nameErrorText,
                     Toast.LENGTH_SHORT
                 ).show()
             } else {

@@ -34,4 +34,14 @@ class AppPreferences(context: Context) {
     fun getName(): String? {
         return prefs.getString("user_name", null)
     }
+
+    fun saveLanguage(code: String) {
+        prefs.edit {
+            putString("app_language", code)
+        }
+    }
+
+    fun getLanguage(): String? {
+        return prefs.getString("app_language", null)
+    }
 }

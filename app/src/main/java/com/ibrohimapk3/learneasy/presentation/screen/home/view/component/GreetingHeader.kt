@@ -32,6 +32,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 /**
  * Приветственный блок. Имя приходит извне (например, из другого экрана/вьюмодели),
@@ -41,7 +43,7 @@ import androidx.compose.ui.unit.sp
 fun GreetingHeader(
     userName: String,
     modifier: Modifier = Modifier,
-    subtitle: String = "Готова к новым открытиям сегодня?"
+    subtitle: String = stringResource(R.string.home_subtitle)
 ) {
     Column(
         modifier = modifier.fillMaxWidth(),
@@ -52,7 +54,7 @@ fun GreetingHeader(
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Text(
-                text = "Привет, $userName! \uD83D\uDC4B",
+                text = stringResource(R.string.home_greeting, userName),
                 fontSize = 24.sp,
                 fontWeight = FontWeight.Bold,
                 color = Color(0xFF1A1A1A)
@@ -77,7 +79,7 @@ fun DailyGoalCard(
     modifier: Modifier = Modifier,
     completedLessons: Int = 2,
     totalLessons: Int = 5,
-    title: String = "Ежедневная цель"
+    title: String = stringResource(R.string.daily_goal_title)
 ) {
     Card(
         modifier = modifier.fillMaxWidth(),
@@ -119,7 +121,7 @@ fun DailyGoalCard(
                         color = Color(0xFF1A1A1A)
                     )
                     Text(
-                        text = "$completedLessons/$totalLessons уроков",
+                        text = stringResource(R.string.daily_goal_lessons, completedLessons, totalLessons),
                         fontSize = 13.sp,
                         color = Color(0xFF6B6B6B)
                     )

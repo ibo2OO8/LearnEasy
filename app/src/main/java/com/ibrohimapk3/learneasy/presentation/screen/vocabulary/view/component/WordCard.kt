@@ -25,6 +25,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.domain.entity.VocabularyModel
+import androidx.compose.ui.res.stringResource
+import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun WordCard(
@@ -54,7 +56,7 @@ fun WordCard(
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
-                    text = "${word.russian} (${word.example})",
+                    text = "${word.translation} (${word.example})",
                     fontSize = 15.sp,
                     color = Color(0xFF64748B)
                 )
@@ -69,7 +71,7 @@ fun WordCard(
             ) {
                 Icon(
                     imageVector = Icons.AutoMirrored.Filled.VolumeUp,
-                    contentDescription = "Play sound",
+                    contentDescription = stringResource(R.string.cd_play_sound),
                     tint = Color(0xFF0284C7)
                 )
             }
