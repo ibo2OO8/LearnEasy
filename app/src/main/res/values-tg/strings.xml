@@ -20,6 +20,8 @@
 
     <!-- Танзимот -->
     <string name="settings_title">Танзимот</string>
+    <string name="settings_name">Номи корбар</string>
+    <string name="action_save">Сабт кардан</string>
     <string name="settings_language">Забони барнома</string>
 
     <!-- Алифбо, луғат, грамматика, ҳикояҳо -->
