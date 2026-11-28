@@ -118,23 +118,33 @@ fun SettingsScreen(
                 }
             }
 
-            Column(
+            Card(
                 modifier = Modifier.fillMaxWidth(),
-                verticalArrangement = Arrangement.spacedBy(14.dp),
+                shape = RoundedCornerShape(20.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                border = BorderStroke(1.dp, BgCardBlue),
+                elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
             ) {
-                SectionTitle(
-                    icon = Icons.Default.Language,
-                    title = stringResource(R.string.settings_language),
-                )
-
-                AppLanguage.entries.forEach { language ->
-                    LanguageCard(
-                        language = language,
-                        isSelected = language == currentLanguage,
-                        onClick = {
-                            if (language != currentLanguage) onLanguageChanged(language)
-                        },
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(18.dp),
+                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    SectionTitle(
+                        icon = Icons.Default.Language,
+                        title = stringResource(R.string.settings_language),
                     )
+
+                    AppLanguage.entries.forEach { language ->
+                        LanguageCard(
+                            language = language,
+                            isSelected = language == currentLanguage,
+                            onClick = {
+                                if (language != currentLanguage) onLanguageChanged(language)
+                            },
+                        )
+                    }
                 }
             }
 
