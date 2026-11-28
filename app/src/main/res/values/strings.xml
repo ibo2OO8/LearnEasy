@@ -87,4 +87,16 @@
     <string name="name_label">Ваше имя</string>
     <string name="name_placeholder">Например, Саша</string>
     <string name="name_error">Введите имя</string>
+
+    <!-- Серия (streak) -->
+    <plurals name="streak_days">
+        <item quantity="one">%d день подряд</item>
+        <item quantity="few">%d дня подряд</item>
+        <item quantity="many">%d дней подряд</item>
+        <item quantity="other">%d дня подряд</item>
+    </plurals>
+    <string name="streak_none">Серия не начата</string>
+    <string name="streak_done_today">Сегодняшний день засчитан!</string>
+    <string name="streak_keep_going">Сыграй сегодня, чтобы продлить серию</string>
+    <string name="streak_start">Сыграй в игру, чтобы начать серию</string>
 </resources>

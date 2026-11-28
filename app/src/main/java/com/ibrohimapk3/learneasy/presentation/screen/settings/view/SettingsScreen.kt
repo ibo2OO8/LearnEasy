@@ -17,15 +17,12 @@ import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.domain.entity.AppLanguage
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.language.view.component.LanguageCard
-import com.ibrohimapk3.learneasy.presentation.screen.language.viewmodel.LanguageViewModel
-import org.koin.androidx.compose.koinViewModel
 
 @Composable
 fun SettingsScreen(
     onBack: () -> Unit,
-    onLanguageChanged: () -> Unit,
+    onLanguageChanged: (AppLanguage) -> Unit,
     modifier: Modifier = Modifier,
-    vm: LanguageViewModel = koinViewModel(),
 ) {
     // Текущий язык берём из того, что реально показано на экране прямо сейчас
     val currentCode = LocalConfiguration.current.locales[0].language
@@ -50,10 +47,7 @@ fun SettingsScreen(
                     language = language,
                     isSelected = language == currentLanguage,
                     onClick = {
-                        if (language != currentLanguage) {
-                            vm.saveLanguage(language)
-                            onLanguageChanged()
-                        }
+                        if (language != currentLanguage) onLanguageChanged(language)
                     },
                 )
             }

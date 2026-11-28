@@ -80,4 +80,14 @@
     <string name="name_label">Номи шумо</string>
     <string name="name_placeholder">Масалан, Рустам</string>
     <string name="name_error">Номро ворид кунед</string>
+
+    <!-- Силсила (streak) -->
+    <plurals name="streak_days">
+        <item quantity="one">%d рӯз пай дар пай</item>
+        <item quantity="other">%d рӯз пай дар пай</item>
+    </plurals>
+    <string name="streak_none">Силсила оғоз нашудааст</string>
+    <string name="streak_done_today">Имрӯз ба силсила ҳисоб шуд!</string>
+    <string name="streak_keep_going">Имрӯз бозӣ кун, то силсиларо давом диҳӣ</string>
+    <string name="streak_start">Бозӣ кун, то силсиларо оғоз кунӣ</string>
 </resources>

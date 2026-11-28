@@ -22,19 +22,16 @@ import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.domain.entity.AppLanguage
 import com.ibrohimapk3.learneasy.presentation.screen.language.view.component.LanguageCard
-import com.ibrohimapk3.learneasy.presentation.screen.language.viewmodel.LanguageViewModel
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
-import org.koin.androidx.compose.koinViewModel
 
 /**
  * Первый экран при самом первом запуске (до онбординга).
- * Язык сохраняется в SharedPreferences, после чего activity пересоздаётся (onLanguageSelected).
+ * onLanguageSelected сохраняет язык и применяет его (см. MainActivityViewModel.changeLanguage).
  */
 @Composable
 fun LanguageSelectScreen(
-    onLanguageSelected: () -> Unit,
+    onLanguageSelected: (AppLanguage) -> Unit,
     modifier: Modifier = Modifier,
-    vm: LanguageViewModel = koinViewModel(),
 ) {
     Column(
         modifier = modifier
@@ -68,10 +65,7 @@ fun LanguageSelectScreen(
                 LanguageCard(
                     language = language,
                     isSelected = false,
-                    onClick = {
-                        vm.saveLanguage(language)
-                        onLanguageSelected()
-                    },
+                    onClick = { onLanguageSelected(language) },
                 )
             }
         }
