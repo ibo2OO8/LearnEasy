@@ -10,11 +10,12 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import com.ibrohimapk3.learneasy.domain.usecase.streak.UpdateStreakUseCase
 
 class WordTranslationViewModel(
     private val getAllVocabularyUseCase: GetAllIVocabularyUseCase,
-    private var getLevelUseCase: GetLevelUseCase
-
+    private var getLevelUseCase: GetLevelUseCase,
+    private val updateStreakUseCase: UpdateStreakUseCase,
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(GameUiState())
@@ -99,6 +100,9 @@ class WordTranslationViewModel(
 
         if (nextQuestion < state.totalQuestions) {
             getItem()
+        } else {
+            // Игра закончилась: засчитываем сегодняшний день в серию
+            updateStreakUseCase()
         }
     }
 

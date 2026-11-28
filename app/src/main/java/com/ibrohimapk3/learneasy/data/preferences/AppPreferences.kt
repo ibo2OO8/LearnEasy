@@ -44,4 +44,19 @@ class AppPreferences(context: Context) {
     fun getLanguage(): String? {
         return prefs.getString("app_language", null)
     }
+
+    fun saveStreak(count: Int, lastDate: String) {
+        prefs.edit {
+            putInt("streak_count", count)
+            putString("streak_last_date", lastDate)
+        }
+    }
+
+    fun getStreakCount(): Int {
+        return prefs.getInt("streak_count", 0)
+    }
+
+    fun getStreakLastDate(): String? {
+        return prefs.getString("streak_last_date", null)
+    }
 }

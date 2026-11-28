@@ -45,7 +45,10 @@ import com.ibrohimapk3.learneasy.data.repository.LanguageRepositoryImpl
 import com.ibrohimapk3.learneasy.domain.repository.LanguageRepository
 import com.ibrohimapk3.learneasy.domain.usecase.saveLanguage.GetLanguageUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.saveLanguage.SaveLanguageUseCase
-import com.ibrohimapk3.learneasy.presentation.screen.language.viewmodel.LanguageViewModel
+import com.ibrohimapk3.learneasy.data.repository.StreakRepositoryImpl
+import com.ibrohimapk3.learneasy.domain.repository.StreakRepository
+import com.ibrohimapk3.learneasy.domain.usecase.streak.GetStreakUseCase
+import com.ibrohimapk3.learneasy.domain.usecase.streak.UpdateStreakUseCase
 
 val appModule = module {
     single { AppPreferences(androidContext()) }
@@ -53,9 +56,9 @@ val appModule = module {
     single<OnBoardingRepository> { OnBoardingRepositoryImpl(get()) }
     factory { CompleteUseCase(get()) }
     factory { IsCompletedUseCase(get()) }
-    viewModel { MainActivityViewModel(get(), get()) }
+    viewModel { MainActivityViewModel(get(), get(), get()) }
 
-    viewModel { HomeScreenViewModel(get(), get(), get()) }
+    viewModel { HomeScreenViewModel(get(), get(), get(), get()) }
     single<VocabularyRepository> { VocabularyRepositoryImpl(androidContext(), get()) }
     factory { GetAllIVocabularyUseCase(get()) }
     viewModel { VocabularyViewModel(get(), get()) }
@@ -84,9 +87,12 @@ val appModule = module {
     single<LanguageRepository> { LanguageRepositoryImpl(get()) }
     factory { GetLanguageUseCase(get()) }
     factory { SaveLanguageUseCase(get()) }
-    viewModel { LanguageViewModel(get()) }
 
-    viewModel { WordTranslationViewModel(get(), get()) }
+    single<StreakRepository> { StreakRepositoryImpl(get()) }
+    factory { GetStreakUseCase(get()) }
+    factory { UpdateStreakUseCase(get()) }
+
+    viewModel { WordTranslationViewModel(get(), get(), get()) }
 
     single<StoryRepository> { StoryRepositoryImpl(androidContext()) }
     factory { GetStoryListUseCase(get()) }

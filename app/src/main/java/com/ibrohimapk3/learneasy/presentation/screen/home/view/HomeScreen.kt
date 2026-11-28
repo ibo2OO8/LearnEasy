@@ -35,6 +35,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.rememberScrollState
+import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.StreakCard
 
 @Composable
 fun HomeScreen(
@@ -49,11 +52,13 @@ fun HomeScreen(
 ) {
     val level by vm.level.collectAsState()
     val userName by vm.userName.collectAsState()
+    val streak by vm.streak.collectAsState()
 
     Column(
         modifier = modifier
             .fillMaxSize()
             .background(Color.White)
+            .verticalScroll(rememberScrollState())
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
@@ -72,7 +77,7 @@ fun HomeScreen(
             }
         }
 
-        // DailyGoalCard()
+        StreakCard(streak = streak)
 
         Row(
             modifier = Modifier.fillMaxWidth(),
