@@ -1,18 +1,33 @@
 package com.ibrohimapk3.learneasy.presentation.screen.settings.view
 
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Button
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Language
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
@@ -23,8 +38,13 @@ import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.domain.entity.AppLanguage
 import com.ibrohimapk3.learneasy.domain.usecase.saveName.GetNameUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.saveName.SaveNameUseCase
+import com.ibrohimapk3.learneasy.presentation.core.component.NavigationBtn
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.language.view.component.LanguageCard
+import com.ibrohimapk3.learneasy.presentation.ui.theme.BgCardBlue
+import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
+import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
+import com.ibrohimapk3.learneasy.presentation.ui.theme.ThirdlyBlue
 import org.koin.compose.koinInject
 
 @Composable
@@ -39,56 +59,109 @@ fun SettingsScreen(
     val saveNameUseCase: SaveNameUseCase = koinInject()
     var name by remember { mutableStateOf(getNameUseCase.getName().orEmpty()) }
 
-    Column(modifier = modifier.fillMaxSize()) {
-        TopBar(onClick = onBack, text = stringResource(R.string.settings_title))
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(ThirdlyBlue),
+    ) {
+        Column(modifier = Modifier.background(Color.White)) {
+            TopBar(onClick = onBack, text = stringResource(R.string.settings_title))
+        }
 
         Column(
             modifier = Modifier
-                .padding(horizontal = 16.dp, vertical = 20.dp)
-                .verticalScroll(rememberScrollState()),
-            verticalArrangement = Arrangement.spacedBy(15.dp),
+                .fillMaxSize()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 20.dp, vertical = 22.dp),
+            verticalArrangement = Arrangement.spacedBy(20.dp),
         ) {
-            Text(
-                text = stringResource(R.string.settings_name),
-                fontSize = 20.sp,
-                fontWeight = FontWeight.Bold,
-                color = Color.Black,
-            )
-
-            OutlinedTextField(
-                value = name,
-                onValueChange = { name = it },
+            Card(
                 modifier = Modifier.fillMaxWidth(),
-                label = { Text(stringResource(R.string.name_label)) },
-                placeholder = { Text(stringResource(R.string.name_placeholder)) },
-                singleLine = true,
-            )
-
-            Button(
-                onClick = { saveNameUseCase.saveName(name) },
-                enabled = name.isNotBlank(),
-                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(20.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                border = BorderStroke(1.dp, BgCardBlue),
+                elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
             ) {
-                Text(stringResource(R.string.action_save))
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(18.dp),
+                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    SectionTitle(
+                        icon = Icons.Default.Person,
+                        title = stringResource(R.string.settings_name),
+                    )
+
+                    OutlinedTextField(
+                        value = name,
+                        onValueChange = { name = it },
+                        modifier = Modifier.fillMaxWidth(),
+                        label = { Text(stringResource(R.string.name_label)) },
+                        placeholder = { Text(stringResource(R.string.name_placeholder)) },
+                        singleLine = true,
+                        shape = RoundedCornerShape(14.dp),
+                        colors = OutlinedTextFieldDefaults.colors(
+                            focusedBorderColor = PrimaryBlue,
+                            focusedLabelColor = PrimaryBlue,
+                            cursorColor = PrimaryBlue,
+                            unfocusedBorderColor = BgCardBlue,
+                        ),
+                    )
+
+                    NavigationBtn(
+                        text = stringResource(R.string.action_save),
+                        click = {
+                            if (name.isNotBlank()) saveNameUseCase.saveName(name)
+                        },
+                    )
+                }
             }
 
-            Text(
-                text = stringResource(R.string.settings_language),
-                fontSize = 20.sp,
-                fontWeight = FontWeight.Bold,
-                color = Color.Black,
-                modifier = Modifier.padding(top = 8.dp),
-            )
-
-            AppLanguage.entries.forEach { language ->
-                LanguageCard(
-                    language = language,
-                    isSelected = language == currentLanguage,
-                    onClick = {
-                        if (language != currentLanguage) onLanguageChanged(language)
-                    },
+            Column(
+                modifier = Modifier.fillMaxWidth(),
+                verticalArrangement = Arrangement.spacedBy(14.dp),
+            ) {
+                SectionTitle(
+                    icon = Icons.Default.Language,
+                    title = stringResource(R.string.settings_language),
                 )
+
+                AppLanguage.entries.forEach { language ->
+                    LanguageCard(
+                        language = language,
+                        isSelected = language == currentLanguage,
+                        onClick = {
+                            if (language != currentLanguage) onLanguageChanged(language)
+                        },
+                    )
+                }
             }
+
+            Spacer(modifier = Modifier.height(4.dp))
         }
+    }
+}
+
+@Composable
+private fun SectionTitle(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    title: String,
+) {
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            tint = SecondaryBlue,
+        )
+        Text(
+            text = title,
+            fontSize = 20.sp,
+            fontWeight = FontWeight.Bold,
+            color = SecondaryBlue,
+        )
     }
 }
