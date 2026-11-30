@@ -3,6 +3,7 @@ package com.ibrohimapk3.learneasy.presentation.screen.vocabulary.viewmodel
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ibrohimapk3.learneasy.domain.entity.VocabularyModel
+import com.ibrohimapk3.learneasy.domain.entity.favoriteKey
 import com.ibrohimapk3.learneasy.domain.usecase.saveLevel.GetLevelUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.vocabulary.GetAllIVocabularyUseCase
 import com.ibrohimapk3.learneasy.domain.repository.FavoritesRepository
@@ -53,11 +54,7 @@ class VocabularyViewModel(
 
     fun toggleFavorite(word: VocabularyModel) {
         viewModelScope.launch {
-            favoritesRepository.toggleFavorite(word.favoriteKey())
+            favoritesRepository.toggleFavorite(word.favoriteKey)
         }
     }
-
-    fun isFavorite(word: VocabularyModel): Boolean = word.favoriteKey() in favoriteWordKeys.value
-
-    private fun VocabularyModel.favoriteKey(): String = "${level.uppercase()}:$id"
 }

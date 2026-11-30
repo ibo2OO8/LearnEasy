@@ -25,6 +25,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.ibrohimapk3.learneasy.domain.entity.favoriteKey
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.view.component.WordCard
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.viewmodel.VocabularyViewModel
@@ -45,7 +46,7 @@ fun VocabularyListScreen(
     val favoriteKeys = viewModel.favoriteWordKeys.collectAsState().value
     var showFavoritesOnly by remember { mutableStateOf(false) }
     val list = vmList.value.filter { word ->
-        !showFavoritesOnly || "${word.level.uppercase()}:${word.id}" in favoriteKeys
+        !showFavoritesOnly || word.favoriteKey in favoriteKeys
     }
     val speak = rememberTextToSpeech()
     Column(modifier = modifier.fillMaxSize()) {
@@ -92,7 +93,7 @@ fun VocabularyListScreen(
                 WordCard(
                     word = word,
                     onAudioClick = { speak(word.english) },
-                    isFavorite = "${word.level.uppercase()}:${word.id}" in favoriteKeys,
+                    isFavorite = word.favoriteKey in favoriteKeys,
                     onFavoriteClick = viewModel::toggleFavorite,
                 )
             }

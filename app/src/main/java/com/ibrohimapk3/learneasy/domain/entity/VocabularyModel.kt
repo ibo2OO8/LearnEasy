@@ -7,3 +7,7 @@ data class VocabularyModel(
     var level: String,
     val example: String,
 )
+
+/** Stable key for favorites: level + id, e.g. "A2:17". */
+val VocabularyModel.favoriteKey: String
+    get() = "${level.uppercase()}:$id"
