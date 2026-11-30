@@ -17,7 +17,7 @@
 
     <!-- Главный экран -->
     <string name="home_greeting">Привет, %1$s! </string>
-    <string name="home_subtitle">Готова к новым открытиям сегодня?</string>
+    <string name="home_subtitle">Готовы к новым открытиям сегодня?</string>
     <string name="home_default_name">друг</string>
     <string name="menu_alphabet">Алфавит</string>
     <string name="menu_stories">Истории</string>

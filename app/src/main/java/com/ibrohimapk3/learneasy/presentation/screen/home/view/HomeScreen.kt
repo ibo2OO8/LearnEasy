@@ -2,42 +2,42 @@ package com.ibrohimapk3.learneasy.presentation.screen.home.view
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.Rule
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.SortByAlpha
 import androidx.compose.material.icons.filled.SportsEsports
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.GreetingHeader
 import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.MenuButtonCard
+import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.StreakCard
 import com.ibrohimapk3.learneasy.presentation.screen.home.viewmodel.HomeScreenViewModel
 import com.ibrohimapk3.learneasy.presentation.ui.theme.GrammarFon
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PlaysFon
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.VocabularyFon
 import org.koin.androidx.compose.koinViewModel
-import androidx.compose.ui.res.stringResource
-import com.ibrohimapk3.learneasy.R
-import androidx.compose.foundation.layout.Box
-import androidx.compose.ui.Alignment
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.material.icons.filled.Settings
-import androidx.compose.foundation.verticalScroll
-import androidx.compose.foundation.rememberScrollState
-import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.StreakCard
 
 @Composable
 fun HomeScreen(
@@ -62,9 +62,9 @@ fun HomeScreen(
             .padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
-
         Box(modifier = Modifier.fillMaxWidth()) {
             GreetingHeader(userName = userName ?: stringResource(R.string.home_default_name))
+
             IconButton(
                 onClick = onSettingsClick,
                 modifier = Modifier.align(Alignment.TopEnd),

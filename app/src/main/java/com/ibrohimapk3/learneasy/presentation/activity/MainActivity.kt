@@ -3,12 +3,12 @@ package com.ibrohimapk3.learneasy.presentation.activity
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.WindowCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.ibrohimapk3.learneasy.app.navigation.AppNavGraph
@@ -40,7 +40,6 @@ class MainActivity : ComponentActivity() {
                     val isCompleted by vm.isCompleted.collectAsStateWithLifecycle()
                     val isReady by vm.isReady.collectAsStateWithLifecycle()
 
-                    // Выбор языка показываем только при первом запуске, до онбординга
                     val needsLanguage = !isCompleted && language == null
 
                     Scaffold(
