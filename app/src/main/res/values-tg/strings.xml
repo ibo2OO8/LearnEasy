@@ -99,4 +99,6 @@
     <string name="vocabulary_filter_all">Ҳама</string>
     <string name="vocabulary_filter_favorites">Интихобшуда</string>
     <string name="vocabulary_favorites_empty">Ҳоло калимаҳои интихобшуда нестанд</string>
+    <string name="vocabulary_search_placeholder">Ҷустуҷӯи калима</string>
+    <string name="vocabulary_search_empty">Чизе ёфт нашуд</string>
 </resources>

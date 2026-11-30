@@ -12,6 +12,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -45,8 +46,13 @@ fun VocabularyListScreen(
     val level = viewModel.level.collectAsState().value
     val favoriteKeys = viewModel.favoriteWordKeys.collectAsState().value
     var showFavoritesOnly by remember { mutableStateOf(false) }
+    var query by remember { mutableStateOf("") }
+    val searchText = query.trim()
     val list = vmList.value.filter { word ->
-        !showFavoritesOnly || word.favoriteKey in favoriteKeys
+        (!showFavoritesOnly || word.favoriteKey in favoriteKeys) &&
+            (searchText.isEmpty() ||
+                word.english.contains(searchText, ignoreCase = true) ||
+                word.translation.contains(searchText, ignoreCase = true))
     }
     val speak = rememberTextToSpeech()
     Column(modifier = modifier.fillMaxSize()) {
@@ -84,6 +90,13 @@ fun VocabularyListScreen(
                             label = { Text(stringResource(R.string.vocabulary_filter_favorites)) },
                         )
                     }
+                    OutlinedTextField(
+                        value = query,
+                        onValueChange = { query = it },
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 8.dp),
+                        singleLine = true,
+                        placeholder = { Text(stringResource(R.string.vocabulary_search_placeholder)) },
+                    )
                 }
             }
             items(
@@ -97,11 +110,14 @@ fun VocabularyListScreen(
                     onFavoriteClick = viewModel::toggleFavorite,
                 )
             }
-            if (showFavoritesOnly && list.isEmpty()) {
+            if (list.isEmpty() && (searchText.isNotEmpty() || showFavoritesOnly)) {
                 item {
                     Text(
                         modifier = Modifier.fillMaxWidth().padding(24.dp),
-                        text = stringResource(R.string.vocabulary_favorites_empty),
+                        text = stringResource(
+                            if (searchText.isNotEmpty()) R.string.vocabulary_search_empty
+                            else R.string.vocabulary_favorites_empty
+                        ),
                         color = Color.Gray,
                     )
                 }

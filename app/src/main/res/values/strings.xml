@@ -39,6 +39,8 @@
     <string name="vocabulary_filter_all">Все</string>
     <string name="vocabulary_filter_favorites">Избранное</string>
     <string name="vocabulary_favorites_empty">Пока нет избранных слов</string>
+    <string name="vocabulary_search_placeholder">Поиск слов</string>
+    <string name="vocabulary_search_empty">Ничего не найдено</string>
     <string name="grammar_choose_topic">Выберите тему чтобы отточить свои навыки</string>
     <string name="grammar_examples">Примеры:</string>
     <string name="stories_title">Список рассказов</string>
