@@ -39,7 +39,6 @@ import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.view.component.WordCard
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.viewmodel.VocabularyViewModel
 import com.ibrohimapk3.learneasy.presentation.tts.rememberTextToSpeech
-import com.ibrohimapk3.learneasy.presentation.ui.theme.VocabularyFon
 import org.koin.androidx.compose.koinViewModel
 import androidx.compose.ui.res.stringResource
 import com.ibrohimapk3.learneasy.R
@@ -48,6 +47,7 @@ private val TextDark = Color(0xFF1E293B)
 private val TextMuted = Color(0xFF64748B)
 private val TextHint = Color(0xFF94A3B8)
 private val BorderLight = Color(0xFFE2E8F0)
+private val AccentBlue = Color(0xFF0284C7)
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -113,7 +113,7 @@ fun VocabularyListScreen(
                         colors = OutlinedTextFieldDefaults.colors(
                             focusedContainerColor = Color.White,
                             unfocusedContainerColor = Color.White,
-                            focusedBorderColor = VocabularyFon,
+                            focusedBorderColor = AccentBlue,
                             unfocusedBorderColor = BorderLight,
                             focusedTextColor = TextDark,
                             unfocusedTextColor = TextDark,
@@ -176,8 +176,8 @@ private fun FilterPill(
     Box(
         modifier = Modifier
             .clip(shape)
-            .background(if (selected) VocabularyFon else Color.White)
-            .border(1.dp, if (selected) VocabularyFon else BorderLight, shape)
+            .background(if (selected) AccentBlue else Color.White)
+            .border(1.dp, if (selected) AccentBlue else BorderLight, shape)
             .clickable(onClick = onClick)
             .padding(horizontal = 18.dp, vertical = 8.dp),
     ) {
@@ -185,7 +185,7 @@ private fun FilterPill(
             text = text,
             fontSize = 14.sp,
             fontWeight = FontWeight.SemiBold,
-            color = if (selected) TextDark else TextMuted,
+            color = if (selected) Color.White else TextMuted,
         )
     }
 }
