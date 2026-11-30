@@ -1,7 +1,6 @@
 package com.ibrohimapk3.learneasy.presentation.activity
 
 import android.os.Bundle
-import android.util.Log
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.padding
@@ -35,6 +34,7 @@ class MainActivity : ComponentActivity() {
                 LearnEasyTheme {
 
                     val isCompleted by vm.isCompleted.collectAsStateWithLifecycle()
+                    val isReady by vm.isReady.collectAsStateWithLifecycle()
 
                     // Выбор языка показываем только при первом запуске, до онбординга
                     val needsLanguage = !isCompleted && language == null
@@ -42,7 +42,10 @@ class MainActivity : ComponentActivity() {
                     Scaffold(
                         containerColor = Color.White
                     ) { innerPadding ->
-                        Log.d("isCompleted1", isCompleted.toString())
+                        if (!isReady) {
+                            // Настройки ещё читаются: показываем пустой белый экран
+                            return@Scaffold
+                        }
                         if (needsLanguage) {
                             LanguageSelectScreen(
                                 modifier = Modifier.padding(innerPadding),

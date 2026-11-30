@@ -17,16 +17,22 @@ class MainActivityViewModel(
     private val saveLanguageUseCase: SaveLanguageUseCase,
 ) : ViewModel() {
     private val _isCompleted = MutableStateFlow(false)
-    var isCompleted = _isCompleted.asStateFlow()
+    val isCompleted: StateFlow<Boolean> = _isCompleted.asStateFlow()
 
     // Язык интерфейса. null = пользователь ещё не выбирал.
     private val _language = MutableStateFlow<AppLanguage?>(null)
     val language: StateFlow<AppLanguage?> = _language.asStateFlow()
 
+    // false, пока не прочитаны сохранённые настройки: до этого экраны не показываем,
+    // иначе на долю секунды мелькает выбор языка.
+    private val _isReady = MutableStateFlow(false)
+    val isReady: StateFlow<Boolean> = _isReady.asStateFlow()
+
     init {
         viewModelScope.launch {
             _isCompleted.value = isCompletedUseCase()
             _language.value = AppLanguage.fromCode(getLanguageUseCase.getLanguage())
+            _isReady.value = true
         }
     }
 
