@@ -5,7 +5,9 @@
     "russian": "приезжать, прибывать",
     "level": "A2",
     "category": "verbs",
-    "example": "We arrive in Paris at noon."
+    "example": "We arrive in Paris at noon.",
+    "tajik": "расидан, омадан",
+    "tajikExample": "Мо нисфирӯзӣ ба Париж мерасем."
   },
   {
     "id": 2,
@@ -13,7 +15,9 @@
     "russian": "уезжать, покидать",
     "level": "A2",
     "category": "verbs",
-    "example": "I leave home at eight."
+    "example": "I leave home at eight.",
+    "tajik": "рафтан, тарк кардан",
+    "tajikExample": "Ман соати ҳашт аз хона мебароям."
   },
   {
     "id": 3,
@@ -21,7 +25,9 @@
     "russian": "приносить",
     "level": "A2",
     "category": "verbs",
-    "example": "Please bring your passport."
+    "example": "Please bring your passport.",
+    "tajik": "овардан",
+    "tajikExample": "Лутфан, шиносномаи худро биёред."
   },
   {
     "id": 4,
@@ -29,7 +35,9 @@
     "russian": "нести",
     "level": "A2",
     "category": "verbs",
-    "example": "He carries a heavy box."
+    "example": "He carries a heavy box.",
+    "tajik": "бурдан, бардошта бурдан",
+    "tajikExample": "Ӯ қуттии вазнинро мебарад."
   },
   {
     "id": 5,
@@ -37,7 +45,9 @@
     "russian": "начинать",
     "level": "A2",
     "category": "verbs",
-    "example": "The film begins at seven."
+    "example": "The film begins at seven.",
+    "tajik": "оғоз кардан, сар кардан",
+    "tajikExample": "Филм соати ҳафт оғоз мешавад."
   },
   {
     "id": 6,
@@ -45,7 +55,9 @@
     "russian": "продолжать",
     "level": "A2",
     "category": "verbs",
-    "example": "Please continue reading."
+    "example": "Please continue reading.",
+    "tajik": "идома додан",
+    "tajikExample": "Лутфан, хонданро идома диҳед."
   },
   {
     "id": 7,
@@ -53,7 +65,9 @@
     "russian": "менять",
     "level": "A2",
     "category": "verbs",
-    "example": "I want to change my job."
+    "example": "I want to change my job.",
+    "tajik": "иваз кардан, тағйир додан",
+    "tajikExample": "Ман мехоҳам корамро иваз кунам."
   },
   {
     "id": 8,
@@ -61,7 +75,9 @@
     "russian": "выбирать",
     "level": "A2",
     "category": "verbs",
-    "example": "Choose a color you like."
+    "example": "Choose a color you like.",
+    "tajik": "интихоб кардан",
+    "tajikExample": "Рангеро интихоб кунед, ки ба шумо маъқул аст."
   },
   {
     "id": 9,
@@ -69,7 +85,9 @@
     "russian": "решать",
     "level": "A2",
     "category": "verbs",
-    "example": "We decide to stay at home."
+    "example": "We decide to stay at home.",
+    "tajik": "қарор қабул кардан",
+    "tajikExample": "Мо қарор мекунем, ки дар хона монем."
   },
   {
     "id": 10,
@@ -77,7 +95,9 @@
     "russian": "забывать",
     "level": "A2",
     "category": "verbs",
-    "example": "Don't forget your keys."
+    "example": "Don't forget your keys.",
+    "tajik": "фаромӯш кардан",
+    "tajikExample": "Калидҳоятонро фаромӯш накунед."
   },
   {
     "id": 11,
@@ -85,7 +105,9 @@
     "russian": "помнить",
     "level": "A2",
     "category": "verbs",
-    "example": "I remember this song."
+    "example": "I remember this song.",
+    "tajik": "дар ёд доштан",
+    "tajikExample": "Ман ин сурудро дар ёд дорам."
   },
   {
     "id": 12,
@@ -93,7 +115,9 @@
     "russian": "объяснять",
     "level": "A2",
     "category": "verbs",
-    "example": "Can you explain this word?"
+    "example": "Can you explain this word?",
+    "tajik": "фаҳмондан, шарҳ додан",
+    "tajikExample": "Метавонед ин калимаро фаҳмонед?"
   },
   {
     "id": 13,
@@ -101,7 +125,9 @@
     "russian": "повторять",
     "level": "A2",
     "category": "verbs",
-    "example": "Please repeat the question."
+    "example": "Please repeat the question.",
+    "tajik": "такрор кардан",
+    "tajikExample": "Лутфан, саволро такрор кунед."
   },
   {
     "id": 14,
@@ -109,7 +135,9 @@
     "russian": "слушать",
     "level": "A2",
     "category": "verbs",
-    "example": "Listen to the teacher."
+    "example": "Listen to the teacher.",
+    "tajik": "гӯш кардан",
+    "tajikExample": "Ба муаллим гӯш диҳед."
   },
   {
     "id": 15,
@@ -117,7 +145,9 @@
     "russian": "смотреть, наблюдать",
     "level": "A2",
     "category": "verbs",
-    "example": "We watch TV after dinner."
+    "example": "We watch TV after dinner.",
+    "tajik": "тамошо кардан, мушоҳида кардан",
+    "tajikExample": "Мо баъд аз хӯроки шом телевизор тамошо мекунем."
   },
   {
     "id": 16,
@@ -125,7 +155,9 @@
     "russian": "посещать",
     "level": "A2",
     "category": "verbs",
-    "example": "I visit my grandmother on Sundays."
+    "example": "I visit my grandmother on Sundays.",
+    "tajik": "аёдат кардан, хабар гирифтан",
+    "tajikExample": "Ман рӯзҳои якшанбе ба аёдати бибиам меравам."
   },
   {
     "id": 17,
@@ -133,7 +165,9 @@
     "russian": "приглашать",
     "level": "A2",
     "category": "verbs",
-    "example": "I invite you to my party."
+    "example": "I invite you to my party.",
+    "tajik": "даъват кардан",
+    "tajikExample": "Ман шуморо ба базми худ даъват мекунам."
   },
   {
     "id": 18,
@@ -141,7 +175,9 @@
     "russian": "отправлять",
     "level": "A2",
     "category": "verbs",
-    "example": "She sends me a message every day."
+    "example": "She sends me a message every day.",
+    "tajik": "фиристодан",
+    "tajikExample": "Ӯ ҳар рӯз ба ман паём мефиристад."
   },
   {
     "id": 19,
@@ -149,7 +185,9 @@
     "russian": "получать",
     "level": "A2",
     "category": "verbs",
-    "example": "I receive a letter today."
+    "example": "I receive a letter today.",
+    "tajik": "гирифтан",
+    "tajikExample": "Ман имрӯз нома мегирам."
   },
   {
     "id": 20,
@@ -157,7 +195,9 @@
     "russian": "платить",
     "level": "A2",
     "category": "verbs",
-    "example": "I pay by card."
+    "example": "I pay by card.",
+    "tajik": "пул додан, пардохт кардан",
+    "tajikExample": "Ман бо корт пардохт мекунам."
   },
   {
     "id": 21,
@@ -165,7 +205,9 @@
     "russian": "стоить",
     "level": "A2",
     "category": "verbs",
-    "example": "How much does it cost?"
+    "example": "How much does it cost?",
+    "tajik": "арзиш доштан, нарх доштан",
+    "tajikExample": "Ин чанд пул аст?"
   },
   {
     "id": 22,
@@ -173,7 +215,9 @@
     "russian": "тратить, проводить",
     "level": "A2",
     "category": "verbs",
-    "example": "I spend a lot of time online."
+    "example": "I spend a lot of time online.",
+    "tajik": "сарф кардан, вақт гузарондан",
+    "tajikExample": "Ман вақти зиёдеро дар интернет мегузаронам."
   },
   {
     "id": 23,
@@ -181,7 +225,9 @@
     "russian": "экономить, сохранять",
     "level": "A2",
     "category": "verbs",
-    "example": "He saves money for a trip."
+    "example": "He saves money for a trip.",
+    "tajik": "пасандоз кардан, нигоҳ доштан",
+    "tajikExample": "Ӯ барои сафар пул пасандоз мекунад."
   },
   {
     "id": 24,
@@ -189,7 +235,9 @@
     "russian": "брать взаймы",
     "level": "A2",
     "category": "verbs",
-    "example": "Can I borrow your pen?"
+    "example": "Can I borrow your pen?",
+    "tajik": "қарз гирифтан",
+    "tajikExample": "Метавонам қаламатонро муваққатан гирам?"
   },
   {
     "id": 25,
@@ -197,7 +245,9 @@
     "russian": "ловить",
     "level": "A2",
     "category": "verbs",
-    "example": "The dog catches the ball."
+    "example": "The dog catches the ball.",
+    "tajik": "гирифтан, доштан",
+    "tajikExample": "Саг тӯбро медорад."
   },
   {
     "id": 26,
@@ -205,7 +255,9 @@
     "russian": "бросать",
     "level": "A2",
     "category": "verbs",
-    "example": "Don't throw paper on the floor."
+    "example": "Don't throw paper on the floor.",
+    "tajik": "партофтан",
+    "tajikExample": "Коғазро ба фарш напартоед."
   },
   {
     "id": 27,
@@ -213,7 +265,9 @@
     "russian": "прыгать",
     "level": "A2",
     "category": "verbs",
-    "example": "The children jump in the water."
+    "example": "The children jump in the water.",
+    "tajik": "ҷаҳидан",
+    "tajikExample": "Кӯдакон ба об меҷаҳанд."
   },
   {
     "id": 28,
@@ -221,7 +275,9 @@
     "russian": "падать",
     "level": "A2",
     "category": "verbs",
-    "example": "Leaves fall in autumn."
+    "example": "Leaves fall in autumn.",
+    "tajik": "афтидан, рехтан",
+    "tajikExample": "Баргҳо дар тирамоҳ мерезанд."
   },
   {
     "id": 29,
@@ -229,7 +285,9 @@
     "russian": "летать",
     "level": "A2",
     "category": "verbs",
-    "example": "Birds fly in the sky."
+    "example": "Birds fly in the sky.",
+    "tajik": "парвоз кардан",
+    "tajikExample": "Паррандаҳо дар осмон парвоз мекунанд."
   },
   {
     "id": 30,
@@ -237,7 +295,9 @@
     "russian": "водить машину",
     "level": "A2",
     "category": "verbs",
-    "example": "My father drives to work."
+    "example": "My father drives to work.",
+    "tajik": "мошин рондан",
+    "tajikExample": "Падари ман бо мошин ба кор меравад."
   },
   {
     "id": 31,
@@ -245,7 +305,9 @@
     "russian": "ездить верхом",
     "level": "A2",
     "category": "verbs",
-    "example": "She rides a horse."
+    "example": "She rides a horse.",
+    "tajik": "савор шудан, аспсаворӣ кардан",
+    "tajikExample": "Ӯ ба асп савор мешавад."
   },
   {
     "id": 32,
@@ -253,7 +315,9 @@
     "russian": "поворачивать",
     "level": "A2",
     "category": "verbs",
-    "example": "Turn left at the corner."
+    "example": "Turn left at the corner.",
+    "tajik": "гардидан, тоб хӯрдан",
+    "tajikExample": "Дар кунҷи роҳ ба чап гардед."
   },
   {
     "id": 33,
@@ -261,7 +325,9 @@
     "russian": "следовать",
     "level": "A2",
     "category": "verbs",
-    "example": "Follow me, please."
+    "example": "Follow me, please.",
+    "tajik": "пайравӣ кардан",
+    "tajikExample": "Лутфан, аз паси ман биёед."
   },
   {
     "id": 34,
@@ -269,7 +335,9 @@
     "russian": "терять, проигрывать",
     "level": "A2",
     "category": "verbs",
-    "example": "I lose my keys every week."
+    "example": "I lose my keys every week.",
+    "tajik": "гум кардан, бохтан",
+    "tajikExample": "Ман ҳар ҳафта калидҳоямро гум мекунам."
   },
   {
     "id": 35,
@@ -277,7 +345,9 @@
     "russian": "выигрывать",
     "level": "A2",
     "category": "verbs",
-    "example": "Our team wins the game."
+    "example": "Our team wins the game.",
+    "tajik": "ғолиб шудан, бурдан",
+    "tajikExample": "Дастаи мо дар бозӣ ғолиб мешавад."
   },
   {
     "id": 36,
@@ -285,7 +355,9 @@
     "russian": "скучать, пропускать",
     "level": "A2",
     "category": "verbs",
-    "example": "I miss my family."
+    "example": "I miss my family.",
+    "tajik": "пазмон шудан, аз даст додан",
+    "tajikExample": "Ман оилаамро пазмон шудаам."
   },
   {
     "id": 37,
@@ -293,7 +365,9 @@
     "russian": "наслаждаться",
     "level": "A2",
     "category": "verbs",
-    "example": "I enjoy walking in the rain."
+    "example": "I enjoy walking in the rain.",
+    "tajik": "лаззат бурдан",
+    "tajikExample": "Ман аз сайругашт дар зери борон лаззат мебарам."
   },
   {
     "id": 38,
@@ -301,7 +375,9 @@
     "russian": "надеяться",
     "level": "A2",
     "category": "verbs",
-    "example": "I hope you are well."
+    "example": "I hope you are well.",
+    "tajik": "умедвор будан",
+    "tajikExample": "Умедворам, ки шумо хуб ҳастед."
   },
   {
     "id": 39,
@@ -309,7 +385,9 @@
     "russian": "желать",
     "level": "A2",
     "category": "verbs",
-    "example": "I wish you good luck."
+    "example": "I wish you good luck.",
+    "tajik": "орзу кардан, таманно кардан",
+    "tajikExample": "Ба шумо барори кор орзу мекунам."
   },
   {
     "id": 40,
@@ -317,7 +395,9 @@
     "russian": "верить",
     "level": "A2",
     "category": "verbs",
-    "example": "I believe you."
+    "example": "I believe you.",
+    "tajik": "бовар кардан",
+    "tajikExample": "Ман ба шумо бовар мекунам."
   },
   {
     "id": 41,
@@ -325,7 +405,9 @@
     "russian": "соглашаться",
     "level": "A2",
     "category": "verbs",
-    "example": "I agree with you."
+    "example": "I agree with you.",
+    "tajik": "розӣ шудан",
+    "tajikExample": "Ман бо шумо розӣ ҳастам."
   },
   {
     "id": 42,
@@ -333,7 +415,9 @@
     "russian": "смеяться",
     "level": "A2",
     "category": "verbs",
-    "example": "We laugh at the joke."
+    "example": "We laugh at the joke.",
+    "tajik": "хандидан",
+    "tajikExample": "Мо ба шӯхӣ механдем."
   },
   {
     "id": 43,
@@ -341,7 +425,9 @@
     "russian": "плакать",
     "level": "A2",
     "category": "verbs",
-    "example": "The baby cries at night."
+    "example": "The baby cries at night.",
+    "tajik": "гиря кардан",
+    "tajikExample": "Кӯдак шабона гиря мекунад."
   },
   {
     "id": 44,
@@ -349,7 +435,9 @@
     "russian": "улыбаться",
     "level": "A2",
     "category": "verbs",
-    "example": "She smiles at everyone."
+    "example": "She smiles at everyone.",
+    "tajik": "табассум кардан",
+    "tajikExample": "Ӯ ба ҳама табассум мекунад."
   },
   {
     "id": 45,
@@ -357,7 +445,9 @@
     "russian": "кричать",
     "level": "A2",
     "category": "verbs",
-    "example": "Don't shout in the library."
+    "example": "Don't shout in the library.",
+    "tajik": "фарёд задан, дод задан",
+    "tajikExample": "Дар китобхона дод назанед."
   },
   {
     "id": 46,
@@ -365,7 +455,9 @@
     "russian": "рассказывать",
     "level": "A2",
     "category": "verbs",
-    "example": "Tell me a story."
+    "example": "Tell me a story.",
+    "tajik": "нақл кардан, гуфтан",
+    "tajikExample": "Ба ман як ҳикоя нақл кунед."
   },
   {
     "id": 47,
@@ -373,7 +465,9 @@
     "russian": "разговаривать",
     "level": "A2",
     "category": "verbs",
-    "example": "We talk on the phone."
+    "example": "We talk on the phone.",
+    "tajik": "суҳбат кардан",
+    "tajikExample": "Мо бо телефон суҳбат мекунем."
   },
   {
     "id": 48,
@@ -381,7 +475,9 @@
     "russian": "обсуждать",
     "level": "A2",
     "category": "verbs",
-    "example": "They discuss the plan."
+    "example": "They discuss the plan.",
+    "tajik": "муҳокима кардан",
+    "tajikExample": "Онҳо нақшаро муҳокима мекунанд."
   },
   {
     "id": 49,
@@ -389,7 +485,9 @@
     "russian": "описывать",
     "level": "A2",
     "category": "verbs",
-    "example": "Describe your room."
+    "example": "Describe your room.",
+    "tajik": "тасвир кардан, тавсиф кардан",
+    "tajikExample": "Ҳуҷраи худро тасвир кунед."
   },
   {
     "id": 50,
@@ -397,7 +495,9 @@
     "russian": "показывать",
     "level": "A2",
     "category": "verbs",
-    "example": "Show me your photos."
+    "example": "Show me your photos.",
+    "tajik": "нишон додан",
+    "tajikExample": "Суратҳоятонро ба ман нишон диҳед."
   },
   {
     "id": 51,
@@ -405,7 +505,9 @@
     "russian": "рисовать",
     "level": "A2",
     "category": "verbs",
-    "example": "She draws a house."
+    "example": "She draws a house.",
+    "tajik": "расм кашидан",
+    "tajikExample": "Ӯ расми хона мекашад."
   },
   {
     "id": 52,
@@ -413,7 +515,9 @@
     "russian": "строить",
     "level": "A2",
     "category": "verbs",
-    "example": "They build a new school."
+    "example": "They build a new school.",
+    "tajik": "сохтан",
+    "tajikExample": "Онҳо мактаби нав месозанд."
   },
   {
     "id": 53,
@@ -421,7 +525,9 @@
     "russian": "ломать",
     "level": "A2",
     "category": "verbs",
-    "example": "Be careful, you can break it."
+    "example": "Be careful, you can break it.",
+    "tajik": "шикастан, вайрон кардан",
+    "tajikExample": "Эҳтиёт бошед, метавонед онро шиканед."
   },
   {
     "id": 54,
@@ -429,7 +535,9 @@
     "russian": "чинить",
     "level": "A2",
     "category": "verbs",
-    "example": "He fixes the car."
+    "example": "He fixes the car.",
+    "tajik": "таъмир кардан",
+    "tajikExample": "Ӯ мошинро таъмир мекунад."
   },
   {
     "id": 55,
@@ -437,7 +545,9 @@
     "russian": "резать",
     "level": "A2",
     "category": "verbs",
-    "example": "Cut the bread, please."
+    "example": "Cut the bread, please.",
+    "tajik": "буридан",
+    "tajikExample": "Лутфан, нонро буред."
   },
   {
     "id": 56,
@@ -445,7 +555,9 @@
     "russian": "толкать",
     "level": "A2",
     "category": "verbs",
-    "example": "Push the door."
+    "example": "Push the door.",
+    "tajik": "тела додан",
+    "tajikExample": "Дарро тела диҳед."
   },
   {
     "id": 57,
@@ -453,7 +565,9 @@
     "russian": "тянуть",
     "level": "A2",
     "category": "verbs",
-    "example": "Pull the rope."
+    "example": "Pull the rope.",
+    "tajik": "кашидан",
+    "tajikExample": "Ресмонро кашед."
   },
   {
     "id": 58,
@@ -461,7 +575,9 @@
     "russian": "держать",
     "level": "A2",
     "category": "verbs",
-    "example": "Hold my bag, please."
+    "example": "Hold my bag, please.",
+    "tajik": "дар даст нигоҳ доштан",
+    "tajikExample": "Лутфан, сумкаи маро нигоҳ доред."
   },
   {
     "id": 59,
@@ -469,7 +585,9 @@
     "russian": "расти",
     "level": "A2",
     "category": "verbs",
-    "example": "Tomatoes grow in the garden."
+    "example": "Tomatoes grow in the garden.",
+    "tajik": "сабзидан, калон шудан",
+    "tajikExample": "Помидорҳо дар боғ мерӯянд."
   },
   {
     "id": 60,
@@ -477,7 +595,9 @@
     "russian": "пахнуть",
     "level": "A2",
     "category": "verbs",
-    "example": "The soup smells good."
+    "example": "The soup smells good.",
+    "tajik": "бӯй додан",
+    "tajikExample": "Шӯрбо бӯи хуш дорад."
   },
   {
     "id": 61,
@@ -485,7 +605,9 @@
     "russian": "пробовать на вкус",
     "level": "A2",
     "category": "verbs",
-    "example": "Taste this sauce."
+    "example": "Taste this sauce.",
+    "tajik": "чашидан",
+    "tajikExample": "Ин соусро бичашед."
   },
   {
     "id": 62,
@@ -493,7 +615,9 @@
     "russian": "смешивать",
     "level": "A2",
     "category": "verbs",
-    "example": "Mix the flour and milk."
+    "example": "Mix the flour and milk.",
+    "tajik": "омехта кардан",
+    "tajikExample": "Орд ва ширро омехта кунед."
   },
   {
     "id": 63,
@@ -501,7 +625,9 @@
     "russian": "наливать",
     "level": "A2",
     "category": "verbs",
-    "example": "Pour some tea into my cup."
+    "example": "Pour some tea into my cup.",
+    "tajik": "рехтан",
+    "tajikExample": "Ба пиёлаи ман каме чой резед."
   },
   {
     "id": 64,
@@ -509,7 +635,9 @@
     "russian": "наполнять",
     "level": "A2",
     "category": "verbs",
-    "example": "Fill the glass with water."
+    "example": "Fill the glass with water.",
+    "tajik": "пур кардан",
+    "tajikExample": "Истаконро бо об пур кунед."
   },
   {
     "id": 65,
@@ -517,7 +645,9 @@
     "russian": "добавлять",
     "level": "A2",
     "category": "verbs",
-    "example": "Add some salt."
+    "example": "Add some salt.",
+    "tajik": "илова кардан",
+    "tajikExample": "Каме намак илова кунед."
   },
   {
     "id": 66,
@@ -525,7 +655,9 @@
     "russian": "считать",
     "level": "A2",
     "category": "verbs",
-    "example": "Count from one to ten."
+    "example": "Count from one to ten.",
+    "tajik": "шумурдан, ҳисоб кардан",
+    "tajikExample": "Аз як то даҳ шуморед."
   },
   {
     "id": 67,
@@ -533,7 +665,9 @@
     "russian": "проверять",
     "level": "A2",
     "category": "verbs",
-    "example": "Check your answers."
+    "example": "Check your answers.",
+    "tajik": "санҷидан, тафтиш кардан",
+    "tajikExample": "Ҷавобҳои худро санҷед."
   },
   {
     "id": 68,
@@ -541,7 +675,9 @@
     "russian": "практиковаться",
     "level": "A2",
     "category": "verbs",
-    "example": "I practice English every day."
+    "example": "I practice English every day.",
+    "tajik": "машқ кардан",
+    "tajikExample": "Ман ҳар рӯз забони англисиро машқ мекунам."
   },
   {
     "id": 69,
@@ -549,7 +685,9 @@
     "russian": "готовить, подготавливать",
     "level": "A2",
     "category": "verbs",
-    "example": "She prepares dinner."
+    "example": "She prepares dinner.",
+    "tajik": "тайёр кардан, омода кардан",
+    "tajikExample": "Ӯ хӯроки шом тайёр мекунад."
   },
   {
     "id": 70,
@@ -557,7 +695,9 @@
     "russian": "планировать",
     "level": "A2",
     "category": "verbs",
-    "example": "We plan a trip to Italy."
+    "example": "We plan a trip to Italy.",
+    "tajik": "нақша кашидан, ба нақша гирифтан",
+    "tajikExample": "Мо ба Италия сафар карданро ба нақша мегирем."
   },
   {
     "id": 71,
@@ -565,7 +705,9 @@
     "russian": "присоединяться",
     "level": "A2",
     "category": "verbs",
-    "example": "Join us for lunch."
+    "example": "Join us for lunch.",
+    "tajik": "ҳамроҳ шудан",
+    "tajikExample": "Барои хӯроки нисфирӯзӣ ба мо ҳамроҳ шавед."
   },
   {
     "id": 72,
@@ -573,7 +715,9 @@
     "russian": "делиться",
     "level": "A2",
     "category": "verbs",
-    "example": "We share a room."
+    "example": "We share a room.",
+    "tajik": "якҷоя истифода бурдан, тақсим кардан",
+    "tajikExample": "Мо як ҳуҷраро якҷоя истифода мебарем."
   },
   {
     "id": 73,
@@ -581,7 +725,9 @@
     "russian": "снимать, арендовать",
     "level": "A2",
     "category": "verbs",
-    "example": "They rent a small flat."
+    "example": "They rent a small flat.",
+    "tajik": "ба иҷора гирифтан",
+    "tajikExample": "Онҳо як хонаи хурдро ба иҷора мегиранд."
   },
   {
     "id": 74,
@@ -589,7 +735,9 @@
     "russian": "бронировать",
     "level": "A2",
     "category": "verbs",
-    "example": "I reserve a table for two."
+    "example": "I reserve a table for two.",
+    "tajik": "қаблан банд кардан",
+    "tajikExample": "Ман барои ду нафар миз банд мекунам."
   },
   {
     "id": 75,
@@ -597,7 +745,9 @@
     "russian": "возвращаться",
     "level": "A2",
     "category": "verbs",
-    "example": "He returns home late."
+    "example": "He returns home late.",
+    "tajik": "баргаштан",
+    "tajikExample": "Ӯ дер ба хона бармегардад."
   },
   {
     "id": 76,
@@ -605,7 +755,9 @@
     "russian": "двигаться, переезжать",
     "level": "A2",
     "category": "verbs",
-    "example": "They move to a new city."
+    "example": "They move to a new city.",
+    "tajik": "ҳаракат кардан, кӯчидан",
+    "tajikExample": "Онҳо ба шаҳри нав кӯч мебанданд."
   },
   {
     "id": 77,
@@ -613,7 +765,9 @@
     "russian": "оставаться",
     "level": "A2",
     "category": "verbs",
-    "example": "Stay here, please."
+    "example": "Stay here, please.",
+    "tajik": "мондан",
+    "tajikExample": "Лутфан, дар ин ҷо монед."
   },
   {
     "id": 78,
@@ -621,7 +775,9 @@
     "russian": "просыпаться",
     "level": "A2",
     "category": "verbs",
-    "example": "I wake up at six."
+    "example": "I wake up at six.",
+    "tajik": "бедор шудан",
+    "tajikExample": "Ман соати шаш бедор мешавам."
   },
   {
     "id": 79,
@@ -629,7 +785,9 @@
     "russian": "искать",
     "level": "A2",
     "category": "verbs",
-    "example": "I search for my phone."
+    "example": "I search for my phone.",
+    "tajik": "ҷустуҷӯ кардан",
+    "tajikExample": "Ман телефонамро ҷустуҷӯ мекунам."
   },
   {
     "id": 80,
@@ -637,7 +795,9 @@
     "russian": "получать, становиться",
     "level": "A2",
     "category": "verbs",
-    "example": "I get a lot of emails."
+    "example": "I get a lot of emails.",
+    "tajik": "гирифтан, ба даст овардан",
+    "tajikExample": "Ман мактубҳои электронии зиёд мегирам."
   },
   {
     "id": 81,
@@ -645,7 +805,9 @@
     "russian": "делать, создавать",
     "level": "A2",
     "category": "verbs",
-    "example": "Mom makes a cake."
+    "example": "Mom makes a cake.",
+    "tajik": "сохтан, тайёр кардан",
+    "tajikExample": "Модар торт тайёр мекунад."
   },
   {
     "id": 82,
@@ -653,7 +815,9 @@
     "russian": "класть",
     "level": "A2",
     "category": "verbs",
-    "example": "Put the book on the shelf."
+    "example": "Put the book on the shelf.",
+    "tajik": "гузоштан",
+    "tajikExample": "Китобро ба раф гузоред."
   },
   {
     "id": 83,
@@ -661,7 +825,9 @@
     "russian": "использовать",
     "level": "A2",
     "category": "verbs",
-    "example": "Can I use your phone?"
+    "example": "Can I use your phone?",
+    "tajik": "истифода бурдан",
+    "tajikExample": "Метавонам аз телефони шумо истифода барам?"
   },
   {
     "id": 84,
@@ -669,7 +835,9 @@
     "russian": "хранить, держать",
     "level": "A2",
     "category": "verbs",
-    "example": "Keep the receipt."
+    "example": "Keep the receipt.",
+    "tajik": "нигоҳ доштан",
+    "tajikExample": "Расидро нигоҳ доред."
   },
   {
     "id": 85,
@@ -677,7 +845,9 @@
     "russian": "позволять",
     "level": "A2",
     "category": "verbs",
-    "example": "Let me help you."
+    "example": "Let me help you.",
+    "tajik": "иҷозат додан",
+    "tajikExample": "Бигзоред, ки ман ба шумо кӯмак кунам."
   },
   {
     "id": 86,
@@ -685,7 +855,9 @@
     "russian": "передавать, проходить",
     "level": "A2",
     "category": "verbs",
-    "example": "Pass me the salt."
+    "example": "Pass me the salt.",
+    "tajik": "додан, дароз кардан",
+    "tajikExample": "Лутфан, намакро ба ман диҳед."
   },
   {
     "id": 87,
@@ -693,7 +865,9 @@
     "russian": "болеть, причинять боль",
     "level": "A2",
     "category": "verbs",
-    "example": "My back hurts."
+    "example": "My back hurts.",
+    "tajik": "дард кардан, озор додан",
+    "tajikExample": "Пуштам дард мекунад."
   },
   {
     "id": 88,
@@ -701,7 +875,9 @@
     "russian": "беспокоиться",
     "level": "A2",
     "category": "verbs",
-    "example": "Don't worry, it's fine."
+    "example": "Don't worry, it's fine.",
+    "tajik": "хавотир шудан",
+    "tajikExample": "Хавотир нашавед, ҳамааш хуб аст."
   },
   {
     "id": 89,
@@ -709,7 +885,9 @@
     "russian": "спешить",
     "level": "A2",
     "category": "verbs",
-    "example": "Hurry up, we are late."
+    "example": "Hurry up, we are late.",
+    "tajik": "шитоб кардан",
+    "tajikExample": "Шитоб кунед, мо дер карда истодаем."
   },
   {
     "id": 90,
@@ -717,7 +895,9 @@
     "russian": "отдыхать",
     "level": "A2",
     "category": "verbs",
-    "example": "I rest on the sofa."
+    "example": "I rest on the sofa.",
+    "tajik": "истироҳат кардан",
+    "tajikExample": "Ман дар диван истироҳат мекунам."
   },
   {
     "id": 91,
@@ -725,7 +905,9 @@
     "russian": "расслабляться",
     "level": "A2",
     "category": "verbs",
-    "example": "He relaxes after work."
+    "example": "He relaxes after work.",
+    "tajik": "ором шудан, истироҳат кардан",
+    "tajikExample": "Ӯ баъд аз кор истироҳат мекунад."
   },
   {
     "id": 92,
@@ -733,7 +915,9 @@
     "russian": "заниматься спортом",
     "level": "A2",
     "category": "verbs",
-    "example": "I exercise every morning."
+    "example": "I exercise every morning.",
+    "tajik": "машқ кардан, варзиш кардан",
+    "tajikExample": "Ман ҳар саҳар машқ мекунам."
   },
   {
     "id": 93,
@@ -741,7 +925,9 @@
     "russian": "улучшать",
     "level": "A2",
     "category": "verbs",
-    "example": "I want to improve my English."
+    "example": "I want to improve my English.",
+    "tajik": "беҳтар кардан",
+    "tajikExample": "Ман мехоҳам забони англисии худро беҳтар кунам."
   },
   {
     "id": 94,
@@ -749,7 +935,9 @@
     "russian": "создавать",
     "level": "A2",
     "category": "verbs",
-    "example": "Artists create beautiful things."
+    "example": "Artists create beautiful things.",
+    "tajik": "эҷод кардан, офаридан",
+    "tajikExample": "Ҳунармандон чизҳои зебо меофаранд."
   },
   {
     "id": 95,
@@ -757,7 +945,9 @@
     "russian": "принимать",
     "level": "A2",
     "category": "verbs",
-    "example": "She accepts the gift."
+    "example": "She accepts the gift.",
+    "tajik": "қабул кардан",
+    "tajikExample": "Ӯ тӯҳфаро қабул мекунад."
   },
   {
     "id": 96,
@@ -765,7 +955,9 @@
     "russian": "отказываться",
     "level": "A2",
     "category": "verbs",
-    "example": "He refuses to help."
+    "example": "He refuses to help.",
+    "tajik": "рад кардан",
+    "tajikExample": "Ӯ аз кӯмак кардан даст мекашад."
   },
   {
     "id": 97,
@@ -773,7 +965,9 @@
     "russian": "обещать",
     "level": "A2",
     "category": "verbs",
-    "example": "I promise to call you."
+    "example": "I promise to call you.",
+    "tajik": "ваъда додан",
+    "tajikExample": "Ман ваъда медиҳам, ки ба шумо занг мезанам."
   },
   {
     "id": 98,
@@ -781,7 +975,9 @@
     "russian": "предлагать",
     "level": "A2",
     "category": "verbs",
-    "example": "They offer us free tea."
+    "example": "They offer us free tea.",
+    "tajik": "пешниҳод кардан",
+    "tajikExample": "Онҳо ба мо чойи бепул пешниҳод мекунанд."
   },
   {
     "id": 99,
@@ -789,7 +985,9 @@
     "russian": "советовать, предлагать",
     "level": "A2",
     "category": "verbs",
-    "example": "I suggest a walk."
+    "example": "I suggest a walk.",
+    "tajik": "пешниҳод кардан, маслиҳат додан",
+    "tajikExample": "Ман пешниҳод мекунам, ки сайругашт кунем."
   },
   {
     "id": 100,
@@ -797,7 +995,9 @@
     "russian": "благодарить",
     "level": "A2",
     "category": "verbs",
-    "example": "I thank you for the gift."
+    "example": "I thank you for the gift.",
+    "tajik": "ташаккур гуфтан, миннатдорӣ баён кардан",
+    "tajikExample": "Ман барои тӯҳфа ба шумо ташаккур мегӯям."
   },
   {
     "id": 101,
@@ -805,7 +1005,9 @@
     "russian": "праздновать",
     "level": "A2",
     "category": "verbs",
-    "example": "We celebrate her birthday."
+    "example": "We celebrate her birthday.",
+    "tajik": "ҷашн гирифтан",
+    "tajikExample": "Мо рӯзи таваллуди ӯро ҷашн мегирем."
   },
   {
     "id": 102,
@@ -813,7 +1015,9 @@
     "russian": "означать",
     "level": "A2",
     "category": "verbs",
-    "example": "What does this word mean?"
+    "example": "What does this word mean?",
+    "tajik": "маъно доштан",
+    "tajikExample": "Ин калима чӣ маъно дорад?"
   },
   {
     "id": 103,
@@ -821,7 +1025,9 @@
     "russian": "переводить",
     "level": "A2",
     "category": "verbs",
-    "example": "Please translate this text."
+    "example": "Please translate this text.",
+    "tajik": "тарҷума кардан",
+    "tajikExample": "Лутфан, ин матнро тарҷума кунед."
   },
   {
     "id": 104,
@@ -829,7 +1035,9 @@
     "russian": "случаться",
     "level": "A2",
     "category": "verbs",
-    "example": "What happens next?"
+    "example": "What happens next?",
+    "tajik": "рӯй додан, ба амал омадан",
+    "tajikExample": "Баъд чӣ рӯй медиҳад?"
   },
   {
     "id": 105,
@@ -837,7 +1045,9 @@
     "russian": "становиться",
     "level": "A2",
     "category": "verbs",
-    "example": "She wants to become a doctor."
+    "example": "She wants to become a doctor.",
+    "tajik": "шудан",
+    "tajikExample": "Ӯ мехоҳад духтур шавад."
   },
   {
     "id": 106,
@@ -845,7 +1055,9 @@
     "russian": "предпочитать",
     "level": "A2",
     "category": "verbs",
-    "example": "I prefer tea to coffee."
+    "example": "I prefer tea to coffee.",
+    "tajik": "афзал донистан",
+    "tajikExample": "Ман чойро аз қаҳва афзал медонам."
   },
   {
     "id": 107,
@@ -853,7 +1065,9 @@
     "russian": "махать",
     "level": "A2",
     "category": "verbs",
-    "example": "She waves goodbye."
+    "example": "She waves goodbye.",
+    "tajik": "даст афшондан",
+    "tajikExample": "Ӯ ҳангоми хайрухуш даст меафшонад."
   },
   {
     "id": 108,
@@ -861,7 +1075,9 @@
     "russian": "учитель",
     "level": "A2",
     "category": "people",
-    "example": "My teacher is very kind."
+    "example": "My teacher is very kind.",
+    "tajik": "муаллим, омӯзгор",
+    "tajikExample": "Муаллими ман хеле меҳрубон аст."
   },
   {
     "id": 109,
@@ -869,7 +1085,9 @@
     "russian": "студент, ученик",
     "level": "A2",
     "category": "people",
-    "example": "He is a university student."
+    "example": "He is a university student.",
+    "tajik": "донишҷӯ, хонанда",
+    "tajikExample": "Ӯ донишҷӯи донишгоҳ аст."
   },
   {
     "id": 110,
@@ -877,7 +1095,9 @@
     "russian": "врач",
     "level": "A2",
     "category": "people",
-    "example": "The doctor helps sick people."
+    "example": "The doctor helps sick people.",
+    "tajik": "духтур, табиб",
+    "tajikExample": "Духтур ба одамони бемор кӯмак мекунад."
   },
   {
     "id": 111,
@@ -885,7 +1105,9 @@
     "russian": "медсестра",
     "level": "A2",
     "category": "people",
-    "example": "The nurse works at night."
+    "example": "The nurse works at night.",
+    "tajik": "ҳамшираи шафқат",
+    "tajikExample": "Ҳамшираи шафқат шабона кор мекунад."
   },
   {
     "id": 112,
@@ -893,7 +1115,9 @@
     "russian": "водитель",
     "level": "A2",
     "category": "people",
-    "example": "The bus driver is friendly."
+    "example": "The bus driver is friendly.",
+    "tajik": "ронанда",
+    "tajikExample": "Ронандаи автобус меҳрубон аст."
   },
   {
     "id": 113,
@@ -901,7 +1125,9 @@
     "russian": "полицейский",
     "level": "A2",
     "category": "people",
-    "example": "The policeman helps the tourist."
+    "example": "The policeman helps the tourist.",
+    "tajik": "корманди милитсия",
+    "tajikExample": "Корманди милитсия ба сайёҳ кӯмак мекунад."
   },
   {
     "id": 114,
@@ -909,7 +1135,9 @@
     "russian": "официант",
     "level": "A2",
     "category": "people",
-    "example": "The waiter brings the menu."
+    "example": "The waiter brings the menu.",
+    "tajik": "пешхизмат",
+    "tajikExample": "Пешхизмат менюро меорад."
   },
   {
     "id": 115,
@@ -917,7 +1145,9 @@
     "russian": "игрок",
     "level": "A2",
     "category": "people",
-    "example": "He is a good football player."
+    "example": "He is a good football player.",
+    "tajik": "бозигар",
+    "tajikExample": "Ӯ футболбози хуб аст."
   },
   {
     "id": 116,
@@ -925,7 +1155,9 @@
     "russian": "начальник",
     "level": "A2",
     "category": "people",
-    "example": "My boss is in a meeting."
+    "example": "My boss is in a meeting.",
+    "tajik": "роҳбар, сардор",
+    "tajikExample": "Роҳбари ман дар ҷаласа аст."
   },
   {
     "id": 117,
@@ -933,7 +1165,9 @@
     "russian": "коллега",
     "level": "A2",
     "category": "people",
-    "example": "My colleague helps me a lot."
+    "example": "My colleague helps me a lot.",
+    "tajik": "ҳамкор",
+    "tajikExample": "Ҳамкори ман ба ман бисёр кӯмак мекунад."
   },
   {
     "id": 118,
@@ -941,7 +1175,9 @@
     "russian": "покупатель",
     "level": "A2",
     "category": "people",
-    "example": "The customer asks about the price."
+    "example": "The customer asks about the price.",
+    "tajik": "харидор, муштарӣ",
+    "tajikExample": "Харидор дар бораи нарх мепурсад."
   },
   {
     "id": 119,
@@ -949,7 +1185,9 @@
     "russian": "менеджер",
     "level": "A2",
     "category": "people",
-    "example": "The manager is very busy."
+    "example": "The manager is very busy.",
+    "tajik": "мудир, роҳбар",
+    "tajikExample": "Мудир хеле серкор аст."
   },
   {
     "id": 120,
@@ -957,7 +1195,9 @@
     "russian": "гость",
     "level": "A2",
     "category": "people",
-    "example": "We have guests today."
+    "example": "We have guests today.",
+    "tajik": "меҳмон",
+    "tajikExample": "Имрӯз мо меҳмон дорем."
   },
   {
     "id": 121,
@@ -965,7 +1205,9 @@
     "russian": "сосед",
     "level": "A2",
     "category": "people",
-    "example": "My neighbour has a dog."
+    "example": "My neighbour has a dog.",
+    "tajik": "ҳамсоя",
+    "tajikExample": "Ҳамсояи ман саг дорад."
   },
   {
     "id": 122,
@@ -973,7 +1215,9 @@
     "russian": "малыш",
     "level": "A2",
     "category": "people",
-    "example": "The baby is one year old."
+    "example": "The baby is one year old.",
+    "tajik": "кӯдак, тифл",
+    "tajikExample": "Кӯдак яксола аст."
   },
   {
     "id": 123,
@@ -981,7 +1225,9 @@
     "russian": "турист",
     "level": "A2",
     "category": "people",
-    "example": "The tourists take photos."
+    "example": "The tourists take photos.",
+    "tajik": "сайёҳ",
+    "tajikExample": "Сайёҳон сурат мегиранд."
   },
   {
     "id": 124,
@@ -989,7 +1235,9 @@
     "russian": "пассажир",
     "level": "A2",
     "category": "people",
-    "example": "The passengers wait for the bus."
+    "example": "The passengers wait for the bus.",
+    "tajik": "мусофир",
+    "tajikExample": "Мусофирон автобусро интизор мешаванд."
   },
   {
     "id": 125,
@@ -997,7 +1245,9 @@
     "russian": "дядя",
     "level": "A2",
     "category": "family",
-    "example": "My uncle lives in Kazan."
+    "example": "My uncle lives in Kazan.",
+    "tajik": "амак, тағо",
+    "tajikExample": "Амаки ман дар Қазон зиндагӣ мекунад."
   },
   {
     "id": 126,
@@ -1005,7 +1255,9 @@
     "russian": "тётя",
     "level": "A2",
     "category": "family",
-    "example": "My aunt is a nurse."
+    "example": "My aunt is a nurse.",
+    "tajik": "амма, хола",
+    "tajikExample": "Холаи ман ҳамшираи шафқат аст."
   },
   {
     "id": 127,
@@ -1013,7 +1265,9 @@
     "russian": "двоюродный брат, сестра",
     "level": "A2",
     "category": "family",
-    "example": "My cousin is my age."
+    "example": "My cousin is my age.",
+    "tajik": "амакбача, холабача, тағобача",
+    "tajikExample": "Хеши ман ҳамсинну соли ман аст."
   },
   {
     "id": 128,
@@ -1021,7 +1275,9 @@
     "russian": "племянник",
     "level": "A2",
     "category": "family",
-    "example": "My nephew plays football."
+    "example": "My nephew plays football.",
+    "tajik": "ҷиян (писар)",
+    "tajikExample": "Ҷияни ман футбол бозӣ мекунад."
   },
   {
     "id": 129,
@@ -1029,7 +1285,9 @@
     "russian": "племянница",
     "level": "A2",
     "category": "family",
-    "example": "My niece is three years old."
+    "example": "My niece is three years old.",
+    "tajik": "ҷиян (духтар)",
+    "tajikExample": "Ҷияни ман сесола аст."
   },
   {
     "id": 130,
@@ -1037,7 +1295,9 @@
     "russian": "бабушка и дедушка",
     "level": "A2",
     "category": "family",
-    "example": "My grandparents live in a village."
+    "example": "My grandparents live in a village.",
+    "tajik": "бобою бибӣ",
+    "tajikExample": "Бобою бибии ман дар деҳа зиндагӣ мекунанд."
   },
   {
     "id": 131,
@@ -1045,7 +1305,9 @@
     "russian": "родственники",
     "level": "A2",
     "category": "family",
-    "example": "All my relatives come for the holiday."
+    "example": "All my relatives come for the holiday.",
+    "tajik": "хешовандон, хешу табор",
+    "tajikExample": "Ҳамаи хешовандони ман барои ид меоянд."
   },
   {
     "id": 132,
@@ -1053,7 +1315,9 @@
     "russian": "январь",
     "level": "A2",
     "category": "time",
-    "example": "January is the first month."
+    "example": "January is the first month.",
+    "tajik": "январ",
+    "tajikExample": "Январ моҳи аввал аст."
   },
   {
     "id": 133,
@@ -1061,7 +1325,9 @@
     "russian": "февраль",
     "level": "A2",
     "category": "time",
-    "example": "February is short."
+    "example": "February is short.",
+    "tajik": "феврал",
+    "tajikExample": "Феврал моҳи кӯтоҳ аст."
   },
   {
     "id": 134,
@@ -1069,7 +1335,9 @@
     "russian": "март",
     "level": "A2",
     "category": "time",
-    "example": "Spring starts in March."
+    "example": "Spring starts in March.",
+    "tajik": "март",
+    "tajikExample": "Баҳор дар моҳи март оғоз мешавад."
   },
   {
     "id": 135,
@@ -1077,7 +1345,9 @@
     "russian": "апрель",
     "level": "A2",
     "category": "time",
-    "example": "It often rains in April."
+    "example": "It often rains in April.",
+    "tajik": "апрел",
+    "tajikExample": "Дар моҳи апрел бисёр вақт борон меборад."
   },
   {
     "id": 136,
@@ -1085,7 +1355,9 @@
     "russian": "май",
     "level": "A2",
     "category": "time",
-    "example": "My birthday is in May."
+    "example": "My birthday is in May.",
+    "tajik": "май",
+    "tajikExample": "Рӯзи таваллуди ман дар моҳи май аст."
   },
   {
     "id": 137,
@@ -1093,7 +1365,9 @@
     "russian": "июнь",
     "level": "A2",
     "category": "time",
-    "example": "School ends in June."
+    "example": "School ends in June.",
+    "tajik": "июн",
+    "tajikExample": "Дар моҳи июн мактаб ба охир мерасад."
   },
   {
     "id": 138,
@@ -1101,7 +1375,9 @@
     "russian": "июль",
     "level": "A2",
     "category": "time",
-    "example": "July is very hot."
+    "example": "July is very hot.",
+    "tajik": "июл",
+    "tajikExample": "Моҳи июл хеле гарм аст."
   },
   {
     "id": 139,
@@ -1109,7 +1385,9 @@
     "russian": "август",
     "level": "A2",
     "category": "time",
-    "example": "We go to the sea in August."
+    "example": "We go to the sea in August.",
+    "tajik": "август",
+    "tajikExample": "Мо дар моҳи август ба баҳр меравем."
   },
   {
     "id": 140,
@@ -1117,7 +1395,9 @@
     "russian": "сентябрь",
     "level": "A2",
     "category": "time",
-    "example": "School starts in September."
+    "example": "School starts in September.",
+    "tajik": "сентябр",
+    "tajikExample": "Мактаб дар моҳи сентябр оғоз мешавад."
   },
   {
     "id": 141,
@@ -1125,7 +1405,9 @@
     "russian": "октябрь",
     "level": "A2",
     "category": "time",
-    "example": "It is cold in October."
+    "example": "It is cold in October.",
+    "tajik": "октябр",
+    "tajikExample": "Дар моҳи октябр ҳаво хунук мешавад."
   },
   {
     "id": 142,
@@ -1133,7 +1415,9 @@
     "russian": "ноябрь",
     "level": "A2",
     "category": "time",
-    "example": "It rains a lot in November."
+    "example": "It rains a lot in November.",
+    "tajik": "ноябр",
+    "tajikExample": "Дар моҳи ноябр борони зиёд меборад."
   },
   {
     "id": 143,
@@ -1141,7 +1425,9 @@
     "russian": "декабрь",
     "level": "A2",
     "category": "time",
-    "example": "Winter starts in December."
+    "example": "Winter starts in December.",
+    "tajik": "декабр",
+    "tajikExample": "Зимистон дар моҳи декабр оғоз мешавад."
   },
   {
     "id": 144,
@@ -1149,7 +1435,9 @@
     "russian": "вторник",
     "level": "A2",
     "category": "time",
-    "example": "We have English on Tuesday."
+    "example": "We have English on Tuesday.",
+    "tajik": "сешанбе",
+    "tajikExample": "Мо рӯзи сешанбе дарси англисӣ дорем."
   },
   {
     "id": 145,
@@ -1157,7 +1445,9 @@
     "russian": "среда",
     "level": "A2",
     "category": "time",
-    "example": "Wednesday is the middle of the week."
+    "example": "Wednesday is the middle of the week.",
+    "tajik": "чоршанбе",
+    "tajikExample": "Чоршанбе рӯзи миёнаи ҳафта аст."
   },
   {
     "id": 146,
@@ -1165,7 +1455,9 @@
     "russian": "четверг",
     "level": "A2",
     "category": "time",
-    "example": "I play tennis on Thursday."
+    "example": "I play tennis on Thursday.",
+    "tajik": "панҷшанбе",
+    "tajikExample": "Ман рӯзи панҷшанбе теннис бозӣ мекунам."
   },
   {
     "id": 147,
@@ -1173,7 +1465,9 @@
     "russian": "пятница",
     "level": "A2",
     "category": "time",
-    "example": "Friday is my favourite day."
+    "example": "Friday is my favourite day.",
+    "tajik": "ҷумъа",
+    "tajikExample": "Ҷумъа рӯзи дӯстдоштаи ман аст."
   },
   {
     "id": 148,
@@ -1181,7 +1475,9 @@
     "russian": "суббота",
     "level": "A2",
     "category": "time",
-    "example": "We rest on Saturday."
+    "example": "We rest on Saturday.",
+    "tajik": "шанбе",
+    "tajikExample": "Мо рӯзи шанбе истироҳат мекунем."
   },
   {
     "id": 149,
@@ -1189,7 +1485,9 @@
     "russian": "весна",
     "level": "A2",
     "category": "time",
-    "example": "Flowers grow in spring."
+    "example": "Flowers grow in spring.",
+    "tajik": "баҳор",
+    "tajikExample": "Гулҳо дар баҳор мешукуфанд."
   },
   {
     "id": 150,
@@ -1197,7 +1495,9 @@
     "russian": "осень",
     "level": "A2",
     "category": "time",
-    "example": "Leaves are yellow in autumn."
+    "example": "Leaves are yellow in autumn.",
+    "tajik": "тирамоҳ",
+    "tajikExample": "Баргҳо дар тирамоҳ зард мешаванд."
   },
   {
     "id": 151,
@@ -1205,7 +1505,9 @@
     "russian": "время после полудня",
     "level": "A2",
     "category": "time",
-    "example": "I sleep in the afternoon."
+    "example": "I sleep in the afternoon.",
+    "tajik": "баъди нисфирӯзӣ",
+    "tajikExample": "Ман баъди нисфирӯзӣ хоб мекунам."
   },
   {
     "id": 152,
@@ -1213,7 +1515,9 @@
     "russian": "выходные",
     "level": "A2",
     "category": "time",
-    "example": "What do you do at the weekend?"
+    "example": "What do you do at the weekend?",
+    "tajik": "рӯзҳои истироҳат",
+    "tajikExample": "Шумо рӯзҳои истироҳат чӣ кор мекунед?"
   },
   {
     "id": 153,
@@ -1221,7 +1525,9 @@
     "russian": "праздник, каникулы",
     "level": "A2",
     "category": "time",
-    "example": "We have a holiday in May."
+    "example": "We have a holiday in May.",
+    "tajik": "ид, таътил",
+    "tajikExample": "Мо дар моҳи май ид дорем."
   },
   {
     "id": 154,
@@ -1229,7 +1535,9 @@
     "russian": "день рождения",
     "level": "A2",
     "category": "time",
-    "example": "Today is my birthday."
+    "example": "Today is my birthday.",
+    "tajik": "рӯзи таваллуд",
+    "tajikExample": "Имрӯз рӯзи таваллуди ман аст."
   },
   {
     "id": 155,
@@ -1237,7 +1545,9 @@
     "russian": "дата, свидание",
     "level": "A2",
     "category": "time",
-    "example": "What is the date today?"
+    "example": "What is the date today?",
+    "tajik": "сана, вохӯрӣ",
+    "tajikExample": "Имрӯз чандум сана аст?"
   },
   {
     "id": 156,
@@ -1245,7 +1555,9 @@
     "russian": "сезон, время года",
     "level": "A2",
     "category": "time",
-    "example": "Summer is my favourite season."
+    "example": "Summer is my favourite season.",
+    "tajik": "фасл, мавсими сол",
+    "tajikExample": "Тобистон фасли дӯстдоштаи ман аст."
   },
   {
     "id": 157,
@@ -1253,7 +1565,9 @@
     "russian": "прошлое",
     "level": "A2",
     "category": "time",
-    "example": "In the past we had no phones."
+    "example": "In the past we had no phones.",
+    "tajik": "гузашта",
+    "tajikExample": "Дар гузашта мо телефон надоштем."
   },
   {
     "id": 158,
@@ -1261,7 +1575,9 @@
     "russian": "будущее",
     "level": "A2",
     "category": "time",
-    "example": "I think about my future."
+    "example": "I think about my future.",
+    "tajik": "оянда",
+    "tajikExample": "Ман дар бораи ояндаи худ фикр мекунам."
   },
   {
     "id": 159,
@@ -1269,7 +1585,9 @@
     "russian": "сегодня вечером",
     "level": "A2",
     "category": "time",
-    "example": "What are you doing tonight?"
+    "example": "What are you doing tonight?",
+    "tajik": "имшаб",
+    "tajikExample": "Шумо имшаб чӣ кор мекунед?"
   },
   {
     "id": 160,
@@ -1277,7 +1595,9 @@
     "russian": "скоро",
     "level": "A2",
     "category": "time",
-    "example": "See you soon."
+    "example": "See you soon.",
+    "tajik": "ба зудӣ",
+    "tajikExample": "Ба зудӣ вомехӯрем."
   },
   {
     "id": 161,
@@ -1285,7 +1605,9 @@
     "russian": "уже",
     "level": "A2",
     "category": "time",
-    "example": "I have already eaten."
+    "example": "I have already eaten.",
+    "tajik": "аллакай",
+    "tajikExample": "Ман аллакай хӯрок хӯрдаам."
   },
   {
     "id": 162,
@@ -1293,7 +1615,9 @@
     "russian": "всё ещё",
     "level": "A2",
     "category": "time",
-    "example": "He is still at work."
+    "example": "He is still at work.",
+    "tajik": "ҳанӯз, то ҳол",
+    "tajikExample": "Ӯ ҳанӯз дар кор аст."
   },
   {
     "id": 163,
@@ -1301,7 +1625,9 @@
     "russian": "позже",
     "level": "A2",
     "category": "time",
-    "example": "I call you later."
+    "example": "I call you later.",
+    "tajik": "баъдтар",
+    "tajikExample": "Ман баъдтар ба шумо занг мезанам."
   },
   {
     "id": 164,
@@ -1309,7 +1635,9 @@
     "russian": "до, перед",
     "level": "A2",
     "category": "time",
-    "example": "Wash your hands before dinner."
+    "example": "Wash your hands before dinner.",
+    "tajik": "пеш аз",
+    "tajikExample": "Пеш аз хӯроки шом дастҳоятонро бишӯед."
   },
   {
     "id": 165,
@@ -1317,7 +1645,9 @@
     "russian": "после",
     "level": "A2",
     "category": "time",
-    "example": "After school I go home."
+    "example": "After school I go home.",
+    "tajik": "баъд аз, пас аз",
+    "tajikExample": "Пас аз дарс ман ба хона меравам."
   },
   {
     "id": 166,
@@ -1325,7 +1655,9 @@
     "russian": "рано",
     "level": "A2",
     "category": "time",
-    "example": "I get up early."
+    "example": "I get up early.",
+    "tajik": "барвақт",
+    "tajikExample": "Ман барвақт аз хоб мехезам."
   },
   {
     "id": 167,
@@ -1333,7 +1665,9 @@
     "russian": "поздно",
     "level": "A2",
     "category": "time",
-    "example": "We are late for class."
+    "example": "We are late for class.",
+    "tajik": "дер",
+    "tajikExample": "Мо ба дарс дер кардаем."
   },
   {
     "id": 168,
@@ -1341,7 +1675,9 @@
     "russian": "внезапно",
     "level": "A2",
     "category": "time",
-    "example": "Suddenly the lights go out."
+    "example": "Suddenly the lights go out.",
+    "tajik": "ногаҳон, якбора",
+    "tajikExample": "Ногаҳон чароғҳо хомӯш мешаванд."
   },
   {
     "id": 169,
@@ -1349,7 +1685,9 @@
     "russian": "наконец",
     "level": "A2",
     "category": "time",
-    "example": "Finally we arrive."
+    "example": "Finally we arrive.",
+    "tajik": "ниҳоят, оқибат",
+    "tajikExample": "Ниҳоят мо мерасем."
   },
   {
     "id": 170,
@@ -1357,7 +1695,9 @@
     "russian": "обычно",
     "level": "A2",
     "category": "time",
-    "example": "I usually walk to work."
+    "example": "I usually walk to work.",
+    "tajik": "одатан",
+    "tajikExample": "Ман одатан пиёда ба кор меравам."
   },
   {
     "id": 171,
@@ -1365,7 +1705,9 @@
     "russian": "масло сливочное",
     "level": "A2",
     "category": "food",
-    "example": "I put butter on the bread."
+    "example": "I put butter on the bread.",
+    "tajik": "равғани маска",
+    "tajikExample": "Ман ба рӯи нон равғани маска мемолам."
   },
   {
     "id": 172,
@@ -1373,7 +1715,9 @@
     "russian": "джем",
     "level": "A2",
     "category": "food",
-    "example": "She likes strawberry jam."
+    "example": "She likes strawberry jam.",
+    "tajik": "мураббо",
+    "tajikExample": "Ӯ мураббои қулфинайро дӯст медорад."
   },
   {
     "id": 173,
@@ -1381,7 +1725,9 @@
     "russian": "мёд",
     "level": "A2",
     "category": "food",
-    "example": "Add honey to your tea."
+    "example": "Add honey to your tea.",
+    "tajik": "асал",
+    "tajikExample": "Ба чойи худ асал илова кунед."
   },
   {
     "id": 174,
@@ -1389,7 +1735,9 @@
     "russian": "бутерброд",
     "level": "A2",
     "category": "food",
-    "example": "I eat a sandwich for lunch."
+    "example": "I eat a sandwich for lunch.",
+    "tajik": "сандвич, нон бо қимоқ",
+    "tajikExample": "Ман барои хӯроки нисфирӯзӣ сандвич мехӯрам."
   },
   {
     "id": 175,
@@ -1397,7 +1745,9 @@
     "russian": "пицца",
     "level": "A2",
     "category": "food",
-    "example": "We order a big pizza."
+    "example": "We order a big pizza.",
+    "tajik": "питса",
+    "tajikExample": "Мо як питсаи калон фармоиш медиҳем."
   },
   {
     "id": 176,
@@ -1405,7 +1755,9 @@
     "russian": "паста",
     "level": "A2",
     "category": "food",
-    "example": "Pasta is my favourite food."
+    "example": "Pasta is my favourite food.",
+    "tajik": "макарон",
+    "tajikExample": "Макарон хӯроки дӯстдоштаи ман аст."
   },
   {
     "id": 177,
@@ -1413,7 +1765,9 @@
     "russian": "помидор",
     "level": "A2",
     "category": "food",
-    "example": "Cut the tomato."
+    "example": "Cut the tomato.",
+    "tajik": "помидор",
+    "tajikExample": "Помидорро буред."
   },
   {
     "id": 178,
@@ -1421,7 +1775,9 @@
     "russian": "лук",
     "level": "A2",
     "category": "food",
-    "example": "Onions make me cry."
+    "example": "Onions make me cry.",
+    "tajik": "пиёз",
+    "tajikExample": "Пиёз маро ба гиря меорад."
   },
   {
     "id": 179,
@@ -1429,7 +1785,9 @@
     "russian": "морковь",
     "level": "A2",
     "category": "food",
-    "example": "Rabbits like carrots."
+    "example": "Rabbits like carrots.",
+    "tajik": "сабзӣ",
+    "tajikExample": "Харгӯшҳо сабзиро дӯст медоранд."
   },
   {
     "id": 180,
@@ -1437,7 +1795,9 @@
     "russian": "огурец",
     "level": "A2",
     "category": "food",
-    "example": "I put a cucumber in the salad."
+    "example": "I put a cucumber in the salad.",
+    "tajik": "бодиринг",
+    "tajikExample": "Ман ба хӯриш бодиринг меандозам."
   },
   {
     "id": 181,
@@ -1445,7 +1805,9 @@
     "russian": "перец",
     "level": "A2",
     "category": "food",
-    "example": "Add some pepper."
+    "example": "Add some pepper.",
+    "tajik": "мурч, қаламфур",
+    "tajikExample": "Каме мурч илова кунед."
   },
   {
     "id": 182,
@@ -1453,7 +1815,9 @@
     "russian": "лимон",
     "level": "A2",
     "category": "food",
-    "example": "Tea with lemon is good."
+    "example": "Tea with lemon is good.",
+    "tajik": "лимӯ",
+    "tajikExample": "Чой бо лимӯ хуб аст."
   },
   {
     "id": 183,
@@ -1461,7 +1825,9 @@
     "russian": "апельсин",
     "level": "A2",
     "category": "food",
-    "example": "I drink orange juice every morning."
+    "example": "I drink orange juice every morning.",
+    "tajik": "афлесун",
+    "tajikExample": "Ман ҳар саҳар шарбати афлесун менӯшам."
   },
   {
     "id": 184,
@@ -1469,7 +1835,9 @@
     "russian": "клубника",
     "level": "A2",
     "category": "food",
-    "example": "Strawberries are red."
+    "example": "Strawberries are red.",
+    "tajik": "қулфинай",
+    "tajikExample": "Қулфинайҳо сурх мебошанд."
   },
   {
     "id": 185,
@@ -1477,7 +1845,9 @@
     "russian": "шоколад",
     "level": "A2",
     "category": "food",
-    "example": "Children love chocolate."
+    "example": "Children love chocolate.",
+    "tajik": "шоколад",
+    "tajikExample": "Кӯдакон шоколадро дӯст медоранд."
   },
   {
     "id": 186,
@@ -1485,7 +1855,9 @@
     "russian": "конфета",
     "level": "A2",
     "category": "food",
-    "example": "Don't eat too much candy."
+    "example": "Don't eat too much candy.",
+    "tajik": "конфет, қанд",
+    "tajikExample": "Конфети зиёд нахӯред."
   },
   {
     "id": 187,
@@ -1493,7 +1865,9 @@
     "russian": "мороженое",
     "level": "A2",
     "category": "food",
-    "example": "I want an ice cream."
+    "example": "I want an ice cream.",
+    "tajik": "яхмос",
+    "tajikExample": "Ман яхмос мехоҳам."
   },
   {
     "id": 188,
@@ -1501,7 +1875,9 @@
     "russian": "печенье",
     "level": "A2",
     "category": "food",
-    "example": "Mom bakes cookies."
+    "example": "Mom bakes cookies.",
+    "tajik": "кулчақанд",
+    "tajikExample": "Модар кулчақанд мепазад."
   },
   {
     "id": 189,
@@ -1509,7 +1885,9 @@
     "russian": "йогурт",
     "level": "A2",
     "category": "food",
-    "example": "I eat yogurt with fruit."
+    "example": "I eat yogurt with fruit.",
+    "tajik": "йогурт, ҷурғот",
+    "tajikExample": "Ман йогуртро бо мева мехӯрам."
   },
   {
     "id": 190,
@@ -1517,7 +1895,9 @@
     "russian": "салат",
     "level": "A2",
     "category": "food",
-    "example": "We make a fresh salad."
+    "example": "We make a fresh salad.",
+    "tajik": "хӯриш",
+    "tajikExample": "Мо хӯриши тару тоза тайёр мекунем."
   },
   {
     "id": 191,
@@ -1525,7 +1905,9 @@
     "russian": "меню",
     "level": "A2",
     "category": "food",
-    "example": "Can I see the menu?"
+    "example": "Can I see the menu?",
+    "tajik": "меню, рӯйхати таомҳо",
+    "tajikExample": "Метавонам менюро бинам?"
   },
   {
     "id": 192,
@@ -1533,7 +1915,9 @@
     "russian": "счёт",
     "level": "A2",
     "category": "food",
-    "example": "The bill, please."
+    "example": "The bill, please.",
+    "tajik": "ҳисоб",
+    "tajikExample": "Лутфан, ҳисобро биёред."
   },
   {
     "id": 193,
@@ -1541,7 +1925,9 @@
     "russian": "тарелка",
     "level": "A2",
     "category": "food",
-    "example": "Put the food on the plate."
+    "example": "Put the food on the plate.",
+    "tajik": "табақ",
+    "tajikExample": "Хӯрокро ба табақ гузоред."
   },
   {
     "id": 194,
@@ -1549,7 +1935,9 @@
     "russian": "чашка",
     "level": "A2",
     "category": "food",
-    "example": "A cup of tea, please."
+    "example": "A cup of tea, please.",
+    "tajik": "пиёла, коса",
+    "tajikExample": "Лутфан, як пиёла чой диҳед."
   },
   {
     "id": 195,
@@ -1557,7 +1945,9 @@
     "russian": "стакан, стекло",
     "level": "A2",
     "category": "food",
-    "example": "A glass of water, please."
+    "example": "A glass of water, please.",
+    "tajik": "истакон, шиша",
+    "tajikExample": "Лутфан, як истакон об диҳед."
   },
   {
     "id": 196,
@@ -1565,7 +1955,9 @@
     "russian": "нож",
     "level": "A2",
     "category": "food",
-    "example": "Be careful with the knife."
+    "example": "Be careful with the knife.",
+    "tajik": "корд",
+    "tajikExample": "Бо корд эҳтиёт бошед."
   },
   {
     "id": 197,
@@ -1573,7 +1965,9 @@
     "russian": "ложка",
     "level": "A2",
     "category": "food",
-    "example": "I eat soup with a spoon."
+    "example": "I eat soup with a spoon.",
+    "tajik": "қошуқ",
+    "tajikExample": "Ман шӯрборо бо қошуқ мехӯрам."
   },
   {
     "id": 198,
@@ -1581,7 +1975,9 @@
     "russian": "бутылка",
     "level": "A2",
     "category": "food",
-    "example": "Buy a bottle of water."
+    "example": "Buy a bottle of water.",
+    "tajik": "шиша",
+    "tajikExample": "Як шиша об харед."
   },
   {
     "id": 199,
@@ -1589,7 +1985,9 @@
     "russian": "диван",
     "level": "A2",
     "category": "home",
-    "example": "The sofa is very comfortable."
+    "example": "The sofa is very comfortable.",
+    "tajik": "диван",
+    "tajikExample": "Диван хеле роҳат аст."
   },
   {
     "id": 200,
@@ -1597,7 +1995,9 @@
     "russian": "зеркало",
     "level": "A2",
     "category": "home",
-    "example": "She looks in the mirror."
+    "example": "She looks in the mirror.",
+    "tajik": "оина",
+    "tajikExample": "Ӯ ба оина нигоҳ мекунад."
   },
   {
     "id": 201,
@@ -1605,7 +2005,9 @@
     "russian": "лампа",
     "level": "A2",
     "category": "home",
-    "example": "Turn on the lamp."
+    "example": "Turn on the lamp.",
+    "tajik": "чароғ, лампа",
+    "tajikExample": "Чароғро фурӯзон кунед."
   },
   {
     "id": 202,
@@ -1613,7 +2015,9 @@
     "russian": "полка",
     "level": "A2",
     "category": "home",
-    "example": "The books are on the shelf."
+    "example": "The books are on the shelf.",
+    "tajik": "раф",
+    "tajikExample": "Китобҳо дар раф мебошанд."
   },
   {
     "id": 203,
@@ -1621,7 +2025,9 @@
     "russian": "шкаф для одежды",
     "level": "A2",
     "category": "home",
-    "example": "My clothes are in the wardrobe."
+    "example": "My clothes are in the wardrobe.",
+    "tajik": "ҷевони либос",
+    "tajikExample": "Либосҳои ман дар ҷевони либос мебошанд."
   },
   {
     "id": 204,
@@ -1629,7 +2035,9 @@
     "russian": "холодильник",
     "level": "A2",
     "category": "home",
-    "example": "The milk is in the fridge."
+    "example": "The milk is in the fridge.",
+    "tajik": "яхдон",
+    "tajikExample": "Шир дар яхдон аст."
   },
   {
     "id": 205,
@@ -1637,7 +2045,9 @@
     "russian": "духовка",
     "level": "A2",
     "category": "home",
-    "example": "The cake is in the oven."
+    "example": "The cake is in the oven.",
+    "tajik": "танӯр, духовка",
+    "tajikExample": "Торт дар духовка аст."
   },
   {
     "id": 206,
@@ -1645,7 +2055,9 @@
     "russian": "полотенце",
     "level": "A2",
     "category": "home",
-    "example": "I need a clean towel."
+    "example": "I need a clean towel.",
+    "tajik": "сачоқ",
+    "tajikExample": "Ба ман сачоқи тоза лозим аст."
   },
   {
     "id": 207,
@@ -1653,7 +2065,9 @@
     "russian": "мыло",
     "level": "A2",
     "category": "home",
-    "example": "Wash your hands with soap."
+    "example": "Wash your hands with soap.",
+    "tajik": "собун",
+    "tajikExample": "Дастҳоятонро бо собун бишӯед."
   },
   {
     "id": 208,
@@ -1661,7 +2075,9 @@
     "russian": "зубная щётка",
     "level": "A2",
     "category": "home",
-    "example": "I have a new toothbrush."
+    "example": "I have a new toothbrush.",
+    "tajik": "чӯткаи дандоншӯӣ",
+    "tajikExample": "Ман чӯткаи нави дандоншӯӣ дорам."
   },
   {
     "id": 209,
@@ -1669,7 +2085,9 @@
     "russian": "подушка",
     "level": "A2",
     "category": "home",
-    "example": "This pillow is soft."
+    "example": "This pillow is soft.",
+    "tajik": "болишт",
+    "tajikExample": "Ин болишт нарм аст."
   },
   {
     "id": 210,
@@ -1677,7 +2095,9 @@
     "russian": "пол, этаж",
     "level": "A2",
     "category": "home",
-    "example": "The floor is wet."
+    "example": "The floor is wet.",
+    "tajik": "фарш, ошёна",
+    "tajikExample": "Фарш тар аст."
   },
   {
     "id": 211,
@@ -1685,7 +2105,9 @@
     "russian": "стена",
     "level": "A2",
     "category": "home",
-    "example": "There is a picture on the wall."
+    "example": "There is a picture on the wall.",
+    "tajik": "девор",
+    "tajikExample": "Дар девор як расм ҳаст."
   },
   {
     "id": 212,
@@ -1693,7 +2115,9 @@
     "russian": "крыша",
     "level": "A2",
     "category": "home",
-    "example": "The cat is on the roof."
+    "example": "The cat is on the roof.",
+    "tajik": "боми хона",
+    "tajikExample": "Гурба дар болои бом аст."
   },
   {
     "id": 213,
@@ -1701,7 +2125,9 @@
     "russian": "лестница",
     "level": "A2",
     "category": "home",
-    "example": "Take the stairs."
+    "example": "Take the stairs.",
+    "tajik": "зинапоя",
+    "tajikExample": "Аз зинапоя истифода баред."
   },
   {
     "id": 214,
@@ -1709,7 +2135,9 @@
     "russian": "балкон",
     "level": "A2",
     "category": "home",
-    "example": "We drink tea on the balcony."
+    "example": "We drink tea on the balcony.",
+    "tajik": "балкон",
+    "tajikExample": "Мо дар балкон чой менӯшем."
   },
   {
     "id": 215,
@@ -1717,7 +2145,9 @@
     "russian": "двор",
     "level": "A2",
     "category": "home",
-    "example": "The kids play in the yard."
+    "example": "The kids play in the yard.",
+    "tajik": "ҳавлӣ",
+    "tajikExample": "Кӯдакон дар ҳавлӣ бозӣ мекунанд."
   },
   {
     "id": 216,
@@ -1725,7 +2155,9 @@
     "russian": "квартира",
     "level": "A2",
     "category": "home",
-    "example": "Their apartment is on the fifth floor."
+    "example": "Their apartment is on the fifth floor.",
+    "tajik": "квартира, хона",
+    "tajikExample": "Квартираи онҳо дар ошёнаи панҷум аст."
   },
   {
     "id": 217,
@@ -1733,7 +2165,9 @@
     "russian": "адрес",
     "level": "A2",
     "category": "home",
-    "example": "What is your address?"
+    "example": "What is your address?",
+    "tajik": "суроға",
+    "tajikExample": "Суроғаи шумо чист?"
   },
   {
     "id": 218,
@@ -1741,7 +2175,9 @@
     "russian": "мебель",
     "level": "A2",
     "category": "home",
-    "example": "We buy new furniture."
+    "example": "We buy new furniture.",
+    "tajik": "мебел, асбобу анҷоми хона",
+    "tajikExample": "Мо мебелҳои нав мехарем."
   },
   {
     "id": 219,
@@ -1749,7 +2185,9 @@
     "russian": "библиотека",
     "level": "A2",
     "category": "places",
-    "example": "I borrow books from the library."
+    "example": "I borrow books from the library.",
+    "tajik": "китобхона",
+    "tajikExample": "Ман аз китобхона китоб мегирам."
   },
   {
     "id": 220,
@@ -1757,7 +2195,9 @@
     "russian": "музей",
     "level": "A2",
     "category": "places",
-    "example": "We visit the museum."
+    "example": "We visit the museum.",
+    "tajik": "осорхона",
+    "tajikExample": "Мо ба осорхона меравем."
   },
   {
     "id": 221,
@@ -1765,7 +2205,9 @@
     "russian": "кинотеатр",
     "level": "A2",
     "category": "places",
-    "example": "Let's go to the cinema."
+    "example": "Let's go to the cinema.",
+    "tajik": "кинотеатр",
+    "tajikExample": "Биёед ба кинотеатр равем."
   },
   {
     "id": 222,
@@ -1773,7 +2215,9 @@
     "russian": "театр",
     "level": "A2",
     "category": "places",
-    "example": "The theatre is in the centre."
+    "example": "The theatre is in the centre.",
+    "tajik": "театр",
+    "tajikExample": "Театр дар марказ ҷойгир аст."
   },
   {
     "id": 223,
@@ -1781,7 +2225,9 @@
     "russian": "церковь",
     "level": "A2",
     "category": "places",
-    "example": "The church is very old."
+    "example": "The church is very old.",
+    "tajik": "калисо",
+    "tajikExample": "Калисо хеле қадимӣ аст."
   },
   {
     "id": 224,
@@ -1789,7 +2235,9 @@
     "russian": "супермаркет",
     "level": "A2",
     "category": "places",
-    "example": "I buy food at the supermarket."
+    "example": "I buy food at the supermarket.",
+    "tajik": "супермаркет, мағозаи калон",
+    "tajikExample": "Ман аз супермаркет хӯрокворӣ мехарам."
   },
   {
     "id": 225,
@@ -1797,7 +2245,9 @@
     "russian": "аптека",
     "level": "A2",
     "category": "places",
-    "example": "The pharmacy is next to the bank."
+    "example": "The pharmacy is next to the bank.",
+    "tajik": "дорухона",
+    "tajikExample": "Дорухона дар паҳлуи бонк аст."
   },
   {
     "id": 226,
@@ -1805,7 +2255,9 @@
     "russian": "пекарня",
     "level": "A2",
     "category": "places",
-    "example": "The bakery smells wonderful."
+    "example": "The bakery smells wonderful.",
+    "tajik": "нонвойхона",
+    "tajikExample": "Аз нонвойхона бӯи хуш меояд."
   },
   {
     "id": 227,
@@ -1813,7 +2265,9 @@
     "russian": "деревня",
     "level": "A2",
     "category": "places",
-    "example": "My grandparents live in a village."
+    "example": "My grandparents live in a village.",
+    "tajik": "деҳа",
+    "tajikExample": "Бобою бибии ман дар деҳа зиндагӣ мекунанд."
   },
   {
     "id": 228,
@@ -1821,7 +2275,9 @@
     "russian": "городок, город",
     "level": "A2",
     "category": "places",
-    "example": "It is a small town."
+    "example": "It is a small town.",
+    "tajik": "шаҳрак, шаҳр",
+    "tajikExample": "Ин як шаҳраки хурд аст."
   },
   {
     "id": 229,
@@ -1829,7 +2285,9 @@
     "russian": "остров",
     "level": "A2",
     "category": "places",
-    "example": "We go to an island."
+    "example": "We go to an island.",
+    "tajik": "ҷазира",
+    "tajikExample": "Мо ба ҷазира меравем."
   },
   {
     "id": 230,
@@ -1837,7 +2295,9 @@
     "russian": "гора",
     "level": "A2",
     "category": "places",
-    "example": "The mountain is very high."
+    "example": "The mountain is very high.",
+    "tajik": "кӯҳ",
+    "tajikExample": "Кӯҳ хеле баланд аст."
   },
   {
     "id": 231,
@@ -1845,7 +2305,9 @@
     "russian": "река",
     "level": "A2",
     "category": "places",
-    "example": "The river is wide."
+    "example": "The river is wide.",
+    "tajik": "дарё",
+    "tajikExample": "Дарё васеъ аст."
   },
   {
     "id": 232,
@@ -1853,7 +2315,9 @@
     "russian": "озеро",
     "level": "A2",
     "category": "places",
-    "example": "We swim in the lake."
+    "example": "We swim in the lake.",
+    "tajik": "кӯл",
+    "tajikExample": "Мо дар кӯл шино мекунем."
   },
   {
     "id": 233,
@@ -1861,7 +2325,9 @@
     "russian": "море",
     "level": "A2",
     "category": "places",
-    "example": "The sea is warm."
+    "example": "The sea is warm.",
+    "tajik": "баҳр",
+    "tajikExample": "Оби баҳр гарм аст."
   },
   {
     "id": 234,
@@ -1869,7 +2335,9 @@
     "russian": "пляж",
     "level": "A2",
     "category": "places",
-    "example": "We lie on the beach."
+    "example": "We lie on the beach.",
+    "tajik": "соҳил, соҳили баҳр",
+    "tajikExample": "Мо дар соҳили баҳр дам мегирем."
   },
   {
     "id": 235,
@@ -1877,7 +2345,9 @@
     "russian": "лес",
     "level": "A2",
     "category": "places",
-    "example": "We walk in the forest."
+    "example": "We walk in the forest.",
+    "tajik": "ҷангал",
+    "tajikExample": "Мо дар ҷангал сайругашт мекунем."
   },
   {
     "id": 236,
@@ -1885,7 +2355,9 @@
     "russian": "поле",
     "level": "A2",
     "category": "places",
-    "example": "The cows are in the field."
+    "example": "The cows are in the field.",
+    "tajik": "саҳро, киштзор",
+    "tajikExample": "Говҳо дар саҳро мебошанд."
   },
   {
     "id": 237,
@@ -1893,7 +2365,9 @@
     "russian": "зоопарк",
     "level": "A2",
     "category": "places",
-    "example": "The children love the zoo."
+    "example": "The children love the zoo.",
+    "tajik": "боғи ҳайвонот",
+    "tajikExample": "Кӯдакон боғи ҳайвонотро дӯст медоранд."
   },
   {
     "id": 238,
@@ -1901,7 +2375,9 @@
     "russian": "спортзал",
     "level": "A2",
     "category": "places",
-    "example": "I go to the gym three times a week."
+    "example": "I go to the gym three times a week.",
+    "tajik": "толори варзишӣ",
+    "tajikExample": "Ман ҳафтае се маротиба ба толори варзишӣ меравам."
   },
   {
     "id": 239,
@@ -1909,7 +2385,9 @@
     "russian": "университет",
     "level": "A2",
     "category": "places",
-    "example": "She studies at a university."
+    "example": "She studies at a university.",
+    "tajik": "донишгоҳ",
+    "tajikExample": "Ӯ дар донишгоҳ таҳсил мекунад."
   },
   {
     "id": 240,
@@ -1917,7 +2395,9 @@
     "russian": "класс, аудитория",
     "level": "A2",
     "category": "places",
-    "example": "The classroom is big."
+    "example": "The classroom is big.",
+    "tajik": "синфхона, аудитория",
+    "tajikExample": "Синфхона калон аст."
   },
   {
     "id": 241,
@@ -1925,7 +2405,9 @@
     "russian": "здание",
     "level": "A2",
     "category": "places",
-    "example": "It is a tall building."
+    "example": "It is a tall building.",
+    "tajik": "бино",
+    "tajikExample": "Ин бино баланд аст."
   },
   {
     "id": 242,
@@ -1933,7 +2415,9 @@
     "russian": "центр",
     "level": "A2",
     "category": "places",
-    "example": "The shops are in the centre."
+    "example": "The shops are in the centre.",
+    "tajik": "марказ",
+    "tajikExample": "Мағозаҳо дар марказ ҷойгиранд."
   },
   {
     "id": 243,
@@ -1941,7 +2425,9 @@
     "russian": "такси",
     "level": "A2",
     "category": "travel",
-    "example": "Let's take a taxi."
+    "example": "Let's take a taxi.",
+    "tajik": "таксӣ",
+    "tajikExample": "Биёед бо таксӣ равем."
   },
   {
     "id": 244,
@@ -1949,7 +2435,9 @@
     "russian": "метро",
     "level": "A2",
     "category": "travel",
-    "example": "I go by subway."
+    "example": "I go by subway.",
+    "tajik": "метро",
+    "tajikExample": "Ман бо метро меравам."
   },
   {
     "id": 245,
@@ -1957,7 +2445,9 @@
     "russian": "трамвай",
     "level": "A2",
     "category": "travel",
-    "example": "The tram is on time."
+    "example": "The tram is on time.",
+    "tajik": "трамвай",
+    "tajikExample": "Трамвай сари вақт меояд."
   },
   {
     "id": 246,
@@ -1965,7 +2455,9 @@
     "russian": "лодка",
     "level": "A2",
     "category": "travel",
-    "example": "We go on a boat trip."
+    "example": "We go on a boat trip.",
+    "tajik": "қаиқ",
+    "tajikExample": "Мо бо қаиқ ба саёҳат меравем."
   },
   {
     "id": 247,
@@ -1973,7 +2465,9 @@
     "russian": "корабль",
     "level": "A2",
     "category": "travel",
-    "example": "The ship is big."
+    "example": "The ship is big.",
+    "tajik": "киштӣ",
+    "tajikExample": "Киштӣ калон аст."
   },
   {
     "id": 248,
@@ -1981,7 +2475,9 @@
     "russian": "паспорт",
     "level": "A2",
     "category": "travel",
-    "example": "Show your passport, please."
+    "example": "Show your passport, please.",
+    "tajik": "шиноснома",
+    "tajikExample": "Лутфан, шиносномаи худро нишон диҳед."
   },
   {
     "id": 249,
@@ -1989,7 +2485,9 @@
     "russian": "багаж",
     "level": "A2",
     "category": "travel",
-    "example": "Where is my luggage?"
+    "example": "Where is my luggage?",
+    "tajik": "бағоҷ",
+    "tajikExample": "Бағоҷи ман дар куҷост?"
   },
   {
     "id": 250,
@@ -1997,7 +2495,9 @@
     "russian": "чемодан",
     "level": "A2",
     "category": "travel",
-    "example": "My suitcase is heavy."
+    "example": "My suitcase is heavy.",
+    "tajik": "ҷомадон",
+    "tajikExample": "Ҷомадони ман вазнин аст."
   },
   {
     "id": 251,
@@ -2005,7 +2505,9 @@
     "russian": "путешествие",
     "level": "A2",
     "category": "travel",
-    "example": "It is a long journey."
+    "example": "It is a long journey.",
+    "tajik": "сафар",
+    "tajikExample": "Ин сафари дуру дароз аст."
   },
   {
     "id": 252,
@@ -2013,7 +2515,9 @@
     "russian": "поездка",
     "level": "A2",
     "category": "travel",
-    "example": "We plan a trip to the mountains."
+    "example": "We plan a trip to the mountains.",
+    "tajik": "сафар, саёҳат",
+    "tajikExample": "Мо ба кӯҳҳо сафар карданро ба нақша мегирем."
   },
   {
     "id": 253,
@@ -2021,7 +2525,9 @@
     "russian": "рейс",
     "level": "A2",
     "category": "travel",
-    "example": "The flight is two hours."
+    "example": "The flight is two hours.",
+    "tajik": "парвоз, рейс",
+    "tajikExample": "Парвоз ду соат давом мекунад."
   },
   {
     "id": 254,
@@ -2029,7 +2535,9 @@
     "russian": "место",
     "level": "A2",
     "category": "travel",
-    "example": "This seat is free."
+    "example": "This seat is free.",
+    "tajik": "ҷой, курсӣ",
+    "tajikExample": "Ин ҷой холӣ аст."
   },
   {
     "id": 255,
@@ -2037,7 +2545,9 @@
     "russian": "отпуск",
     "level": "A2",
     "category": "travel",
-    "example": "We go on vacation in July."
+    "example": "We go on vacation in July.",
+    "tajik": "таътил, рухсатӣ",
+    "tajikExample": "Мо дар моҳи июл ба таътил меравем."
   },
   {
     "id": 256,
@@ -2045,7 +2555,9 @@
     "russian": "палатка",
     "level": "A2",
     "category": "travel",
-    "example": "We sleep in a tent."
+    "example": "We sleep in a tent.",
+    "tajik": "хайма",
+    "tajikExample": "Мо дар хайма хоб мекунем."
   },
   {
     "id": 257,
@@ -2053,7 +2565,9 @@
     "russian": "рюкзак",
     "level": "A2",
     "category": "travel",
-    "example": "My backpack is full."
+    "example": "My backpack is full.",
+    "tajik": "ҷузвдон",
+    "tajikExample": "Ҷузвдони ман пур аст."
   },
   {
     "id": 258,
@@ -2061,7 +2575,9 @@
     "russian": "шея",
     "level": "A2",
     "category": "body",
-    "example": "He has a long neck."
+    "example": "He has a long neck.",
+    "tajik": "гардан",
+    "tajikExample": "Гардани ӯ дароз аст."
   },
   {
     "id": 259,
@@ -2069,7 +2585,9 @@
     "russian": "рука (от плеча)",
     "level": "A2",
     "category": "body",
-    "example": "He breaks his arm."
+    "example": "He breaks his arm.",
+    "tajik": "даст",
+    "tajikExample": "Ӯ дасташро мешиканад."
   },
   {
     "id": 260,
@@ -2077,7 +2595,9 @@
     "russian": "палец руки",
     "level": "A2",
     "category": "body",
-    "example": "I cut my finger."
+    "example": "I cut my finger.",
+    "tajik": "ангушти даст",
+    "tajikExample": "Ман ангушти дастамро мебурам."
   },
   {
     "id": 261,
@@ -2085,7 +2605,9 @@
     "russian": "колено",
     "level": "A2",
     "category": "body",
-    "example": "My knee hurts."
+    "example": "My knee hurts.",
+    "tajik": "зону",
+    "tajikExample": "Зонуи ман дард мекунад."
   },
   {
     "id": 262,
@@ -2093,7 +2615,9 @@
     "russian": "ступня",
     "level": "A2",
     "category": "body",
-    "example": "My left foot is cold."
+    "example": "My left foot is cold.",
+    "tajik": "кафи пой",
+    "tajikExample": "Пойи чапи ман хунук аст."
   },
   {
     "id": 263,
@@ -2101,7 +2625,9 @@
     "russian": "спина",
     "level": "A2",
     "category": "body",
-    "example": "My back hurts."
+    "example": "My back hurts.",
+    "tajik": "пушт",
+    "tajikExample": "Пушти ман дард мекунад."
   },
   {
     "id": 264,
@@ -2109,7 +2635,9 @@
     "russian": "живот, желудок",
     "level": "A2",
     "category": "body",
-    "example": "I have a pain in my stomach."
+    "example": "I have a pain in my stomach.",
+    "tajik": "шикам, меъда",
+    "tajikExample": "Шиками ман дард мекунад."
   },
   {
     "id": 265,
@@ -2117,7 +2645,9 @@
     "russian": "зуб",
     "level": "A2",
     "category": "body",
-    "example": "I have a bad tooth."
+    "example": "I have a bad tooth.",
+    "tajik": "дандон",
+    "tajikExample": "Яке аз дандонҳои ман дард мекунад."
   },
   {
     "id": 266,
@@ -2125,7 +2655,9 @@
     "russian": "головная боль",
     "level": "A2",
     "category": "body",
-    "example": "I have a headache."
+    "example": "I have a headache.",
+    "tajik": "сардард, дарди сар",
+    "tajikExample": "Сари ман дард мекунад."
   },
   {
     "id": 267,
@@ -2133,7 +2665,9 @@
     "russian": "боль",
     "level": "A2",
     "category": "body",
-    "example": "I feel a lot of pain."
+    "example": "I feel a lot of pain.",
+    "tajik": "дард",
+    "tajikExample": "Ман дарди сахт ҳис мекунам."
   },
   {
     "id": 268,
@@ -2141,7 +2675,9 @@
     "russian": "лекарство",
     "level": "A2",
     "category": "body",
-    "example": "Take this medicine twice a day."
+    "example": "Take this medicine twice a day.",
+    "tajik": "дору",
+    "tajikExample": "Ин доруро дар як рӯз ду маротиба истеъмол кунед."
   },
   {
     "id": 269,
@@ -2149,7 +2685,9 @@
     "russian": "пациент",
     "level": "A2",
     "category": "body",
-    "example": "The patient waits in the hospital."
+    "example": "The patient waits in the hospital.",
+    "tajik": "бемор, мариз",
+    "tajikExample": "Бемор дар беморхона интизор аст."
   },
   {
     "id": 270,
@@ -2157,7 +2695,9 @@
     "russian": "здоровье",
     "level": "A2",
     "category": "body",
-    "example": "Health is more important than money."
+    "example": "Health is more important than money.",
+    "tajik": "саломатӣ",
+    "tajikExample": "Саломатӣ аз пул муҳимтар аст."
   },
   {
     "id": 271,
@@ -2165,7 +2705,9 @@
     "russian": "здоровый",
     "level": "A2",
     "category": "body",
-    "example": "Fruit is healthy."
+    "example": "Fruit is healthy.",
+    "tajik": "солим, тандуруст",
+    "tajikExample": "Мева барои саломатӣ фоидаовар аст."
   },
   {
     "id": 272,
@@ -2173,7 +2715,9 @@
     "russian": "больной",
     "level": "A2",
     "category": "body",
-    "example": "She is sick today."
+    "example": "She is sick today.",
+    "tajik": "бемор, мариз",
+    "tajikExample": "Ӯ имрӯз бемор аст."
   },
   {
     "id": 273,
@@ -2181,7 +2725,9 @@
     "russian": "грипп",
     "level": "A2",
     "category": "body",
-    "example": "He has the flu."
+    "example": "He has the flu.",
+    "tajik": "зуком",
+    "tajikExample": "Ӯ ба зуком гирифтор шудааст."
   },
   {
     "id": 274,
@@ -2189,7 +2735,9 @@
     "russian": "куртка",
     "level": "A2",
     "category": "clothes",
-    "example": "He wears a leather jacket."
+    "example": "He wears a leather jacket.",
+    "tajik": "куртка, болопӯши чармӣ",
+    "tajikExample": "Ӯ курткаи чармӣ мепӯшад."
   },
   {
     "id": 275,
@@ -2197,7 +2745,9 @@
     "russian": "джинсы",
     "level": "A2",
     "category": "clothes",
-    "example": "I like blue jeans."
+    "example": "I like blue jeans.",
+    "tajik": "ҷинс",
+    "tajikExample": "Ман ҷинсҳои кабудро дӯст медорам."
   },
   {
     "id": 276,
@@ -2205,7 +2755,9 @@
     "russian": "юбка",
     "level": "A2",
     "category": "clothes",
-    "example": "She wears a long skirt."
+    "example": "She wears a long skirt.",
+    "tajik": "доман",
+    "tajikExample": "Ӯ домани дароз мепӯшад."
   },
   {
     "id": 277,
@@ -2213,7 +2765,9 @@
     "russian": "свитер",
     "level": "A2",
     "category": "clothes",
-    "example": "This sweater is warm."
+    "example": "This sweater is warm.",
+    "tajik": "свитер, жемпер",
+    "tajikExample": "Ин свитер гарм аст."
   },
   {
     "id": 278,
@@ -2221,7 +2775,9 @@
     "russian": "носки",
     "level": "A2",
     "category": "clothes",
-    "example": "I need new socks."
+    "example": "I need new socks.",
+    "tajik": "ҷӯроб",
+    "tajikExample": "Ба ман ҷӯробҳои нав лозиманд."
   },
   {
     "id": 279,
@@ -2229,7 +2785,9 @@
     "russian": "ботинки, сапоги",
     "level": "A2",
     "category": "clothes",
-    "example": "Wear boots in the snow."
+    "example": "Wear boots in the snow.",
+    "tajik": "мӯза, пойафзоли баланд",
+    "tajikExample": "Дар барф мӯза пӯшед."
   },
   {
     "id": 280,
@@ -2237,7 +2795,9 @@
     "russian": "сандалии",
     "level": "A2",
     "category": "clothes",
-    "example": "I wear sandals in summer."
+    "example": "I wear sandals in summer.",
+    "tajik": "сандалӣ",
+    "tajikExample": "Ман тобистон сандалӣ мепӯшам."
   },
   {
     "id": 281,
@@ -2245,7 +2805,9 @@
     "russian": "шарф",
     "level": "A2",
     "category": "clothes",
-    "example": "Take a scarf, it is cold."
+    "example": "Take a scarf, it is cold.",
+    "tajik": "гарданбанд, шарф",
+    "tajikExample": "Шарф гиред, ҳаво хунук аст."
   },
   {
     "id": 282,
@@ -2253,7 +2815,9 @@
     "russian": "костюм",
     "level": "A2",
     "category": "clothes",
-    "example": "He wears a grey suit."
+    "example": "He wears a grey suit.",
+    "tajik": "костюм",
+    "tajikExample": "Ӯ костюми хокистарранг мепӯшад."
   },
   {
     "id": 283,
@@ -2261,7 +2825,9 @@
     "russian": "форма",
     "level": "A2",
     "category": "clothes",
-    "example": "Children wear a school uniform."
+    "example": "Children wear a school uniform.",
+    "tajik": "либоси ягона, либоси мактабӣ",
+    "tajikExample": "Кӯдакон либоси мактабӣ мепӯшанд."
   },
   {
     "id": 284,
@@ -2269,7 +2835,9 @@
     "russian": "карман",
     "level": "A2",
     "category": "clothes",
-    "example": "My phone is in my pocket."
+    "example": "My phone is in my pocket.",
+    "tajik": "киса",
+    "tajikExample": "Телефони ман дар кисаи ман аст."
   },
   {
     "id": 285,
@@ -2277,7 +2845,9 @@
     "russian": "зонт",
     "level": "A2",
     "category": "clothes",
-    "example": "Take an umbrella, it's raining."
+    "example": "Take an umbrella, it's raining.",
+    "tajik": "чатр",
+    "tajikExample": "Чатр гиред, борон меборад."
   },
   {
     "id": 286,
@@ -2285,7 +2855,9 @@
     "russian": "очки",
     "level": "A2",
     "category": "clothes",
-    "example": "He wears glasses."
+    "example": "He wears glasses.",
+    "tajik": "айнак",
+    "tajikExample": "Ӯ айнак мепӯшад."
   },
   {
     "id": 287,
@@ -2293,7 +2865,9 @@
     "russian": "кошелёк",
     "level": "A2",
     "category": "clothes",
-    "example": "My wallet is empty."
+    "example": "My wallet is empty.",
+    "tajik": "ҳамён",
+    "tajikExample": "Ҳамёни ман холӣ аст."
   },
   {
     "id": 288,
@@ -2301,7 +2875,9 @@
     "russian": "серый",
     "level": "A2",
     "category": "colors",
-    "example": "The sky is grey today."
+    "example": "The sky is grey today.",
+    "tajik": "хокистарранг",
+    "tajikExample": "Имрӯз осмон хокистарранг аст."
   },
   {
     "id": 289,
@@ -2309,7 +2885,9 @@
     "russian": "розовый",
     "level": "A2",
     "category": "colors",
-    "example": "She has a pink bag."
+    "example": "She has a pink bag.",
+    "tajik": "гулобӣ",
+    "tajikExample": "Ӯ сумкаи гулобӣ дорад."
   },
   {
     "id": 290,
@@ -2317,7 +2895,9 @@
     "russian": "фиолетовый",
     "level": "A2",
     "category": "colors",
-    "example": "Purple flowers grow here."
+    "example": "Purple flowers grow here.",
+    "tajik": "бунафш",
+    "tajikExample": "Дар ин ҷо гулҳои бунафш мерӯянд."
   },
   {
     "id": 291,
@@ -2325,7 +2905,9 @@
     "russian": "золотой",
     "level": "A2",
     "category": "colors",
-    "example": "He wears a gold watch."
+    "example": "He wears a gold watch.",
+    "tajik": "тиллоӣ",
+    "tajikExample": "Ӯ соати тиллоӣ мепӯшад."
   },
   {
     "id": 292,
@@ -2333,7 +2915,9 @@
     "russian": "серебряный",
     "level": "A2",
     "category": "colors",
-    "example": "She has a silver ring."
+    "example": "She has a silver ring.",
+    "tajik": "нуқрагин, нуқраӣ",
+    "tajikExample": "Ӯ ангуштарини нуқрагин дорад."
   },
   {
     "id": 293,
@@ -2341,7 +2925,9 @@
     "russian": "тёмный",
     "level": "A2",
     "category": "colors",
-    "example": "It is dark outside."
+    "example": "It is dark outside.",
+    "tajik": "торик",
+    "tajikExample": "Дар берун торик аст."
   },
   {
     "id": 294,
@@ -2349,7 +2935,9 @@
     "russian": "светлый, лёгкий",
     "level": "A2",
     "category": "colors",
-    "example": "The room is light and warm."
+    "example": "The room is light and warm.",
+    "tajik": "равшан, сабук",
+    "tajikExample": "Ҳуҷра равшан ва гарм аст."
   },
   {
     "id": 295,
@@ -2357,7 +2945,9 @@
     "russian": "яркий",
     "level": "A2",
     "category": "colors",
-    "example": "She wears a bright dress."
+    "example": "She wears a bright dress.",
+    "tajik": "дурахшон, равшан",
+    "tajikExample": "Ӯ либоси дурахшон мепӯшад."
   },
   {
     "id": 296,
@@ -2365,7 +2955,9 @@
     "russian": "сердитый",
     "level": "A2",
     "category": "adjectives",
-    "example": "He is angry with me."
+    "example": "He is angry with me.",
+    "tajik": "хашмгин, асабонӣ",
+    "tajikExample": "Ӯ аз ман хашмгин аст."
   },
   {
     "id": 297,
@@ -2373,7 +2965,9 @@
     "russian": "испуганный",
     "level": "A2",
     "category": "adjectives",
-    "example": "I am afraid of dogs."
+    "example": "I am afraid of dogs.",
+    "tajik": "тарсида, ҳаросон",
+    "tajikExample": "Ман аз сагҳо метарсам."
   },
   {
     "id": 298,
@@ -2381,7 +2975,9 @@
     "russian": "скучающий",
     "level": "A2",
     "category": "adjectives",
-    "example": "I am bored at home."
+    "example": "I am bored at home.",
+    "tajik": "дилгир",
+    "tajikExample": "Ман дар хона дилгир шудаам."
   },
   {
     "id": 299,
@@ -2389,7 +2985,9 @@
     "russian": "вежливый",
     "level": "A2",
     "category": "adjectives",
-    "example": "The boy is polite."
+    "example": "The boy is polite.",
+    "tajik": "боадаб, хушмуомила",
+    "tajikExample": "Писар боадаб аст."
   },
   {
     "id": 300,
@@ -2397,7 +2995,9 @@
     "russian": "добрый",
     "level": "A2",
     "category": "adjectives",
-    "example": "She is a kind woman."
+    "example": "She is a kind woman.",
+    "tajik": "меҳрубон, некдил",
+    "tajikExample": "Ӯ зани меҳрубон аст."
   },
   {
     "id": 301,
@@ -2405,7 +3005,9 @@
     "russian": "умный",
     "level": "A2",
     "category": "adjectives",
-    "example": "He is a clever student."
+    "example": "He is a clever student.",
+    "tajik": "доно, зирак",
+    "tajikExample": "Ӯ донишҷӯи доно аст."
   },
   {
     "id": 302,
@@ -2413,7 +3015,9 @@
     "russian": "смешной",
     "level": "A2",
     "category": "adjectives",
-    "example": "This film is funny."
+    "example": "This film is funny.",
+    "tajik": "хандаовар, мазҳакавӣ",
+    "tajikExample": "Ин филм хандаовар аст."
   },
   {
     "id": 303,
@@ -2421,7 +3025,9 @@
     "russian": "знаменитый",
     "level": "A2",
     "category": "adjectives",
-    "example": "She is a famous actress."
+    "example": "She is a famous actress.",
+    "tajik": "машҳур, номдор",
+    "tajikExample": "Ӯ ҳунарпешаи машҳур аст."
   },
   {
     "id": 304,
@@ -2429,7 +3035,9 @@
     "russian": "богатый",
     "level": "A2",
     "category": "adjectives",
-    "example": "He is a rich businessman."
+    "example": "He is a rich businessman.",
+    "tajik": "бой, сарватманд",
+    "tajikExample": "Ӯ тоҷири сарватманд аст."
   },
   {
     "id": 305,
@@ -2437,7 +3045,9 @@
     "russian": "бедный",
     "level": "A2",
     "category": "adjectives",
-    "example": "They are poor but happy."
+    "example": "They are poor but happy.",
+    "tajik": "камбағал, бенаво",
+    "tajikExample": "Онҳо камбағаланд, аммо хушбахтанд."
   },
   {
     "id": 306,
@@ -2445,7 +3055,9 @@
     "russian": "занятой",
     "level": "A2",
     "category": "adjectives",
-    "example": "I am busy today."
+    "example": "I am busy today.",
+    "tajik": "машғул, банд",
+    "tajikExample": "Ман имрӯз банд ҳастам."
   },
   {
     "id": 307,
@@ -2453,7 +3065,9 @@
     "russian": "осторожный",
     "level": "A2",
     "category": "adjectives",
-    "example": "Be careful with the knife."
+    "example": "Be careful with the knife.",
+    "tajik": "эҳтиёткор",
+    "tajikExample": "Ҳангоми истифодаи корд эҳтиёткор бошед."
   },
   {
     "id": 308,
@@ -2461,7 +3075,9 @@
     "russian": "опасный",
     "level": "A2",
     "category": "adjectives",
-    "example": "The road is dangerous."
+    "example": "The road is dangerous.",
+    "tajik": "хатарнок",
+    "tajikExample": "Ин роҳ хатарнок аст."
   },
   {
     "id": 309,
@@ -2469,7 +3085,9 @@
     "russian": "безопасный",
     "level": "A2",
     "category": "adjectives",
-    "example": "This area is safe."
+    "example": "This area is safe.",
+    "tajik": "бехатар, амн",
+    "tajikExample": "Ин минтақа бехатар аст."
   },
   {
     "id": 310,
@@ -2477,7 +3095,9 @@
     "russian": "тихий",
     "level": "A2",
     "category": "adjectives",
-    "example": "The street is quiet at night."
+    "example": "The street is quiet at night.",
+    "tajik": "ором, хомӯш",
+    "tajikExample": "Шабона кӯча ором аст."
   },
   {
     "id": 311,
@@ -2485,7 +3105,9 @@
     "russian": "громкий",
     "level": "A2",
     "category": "adjectives",
-    "example": "The music is too loud."
+    "example": "The music is too loud.",
+    "tajik": "баланд, пуровоз",
+    "tajikExample": "Овози мусиқӣ аз ҳад баланд аст."
   },
   {
     "id": 312,
@@ -2493,7 +3115,9 @@
     "russian": "шумный",
     "level": "A2",
     "category": "adjectives",
-    "example": "The children are noisy."
+    "example": "The children are noisy.",
+    "tajik": "пурғавғо, серсадо",
+    "tajikExample": "Кӯдакон хеле пурғавғо ҳастанд."
   },
   {
     "id": 313,
@@ -2501,7 +3125,9 @@
     "russian": "спокойный",
     "level": "A2",
     "category": "adjectives",
-    "example": "Stay calm."
+    "example": "Stay calm.",
+    "tajik": "ором, ботамкин",
+    "tajikExample": "Ором бошед."
   },
   {
     "id": 314,
@@ -2509,7 +3135,9 @@
     "russian": "тёплый",
     "level": "A2",
     "category": "adjectives",
-    "example": "The room is warm."
+    "example": "The room is warm.",
+    "tajik": "гарм",
+    "tajikExample": "Ҳуҷра гарм аст."
   },
   {
     "id": 315,
@@ -2517,7 +3145,9 @@
     "russian": "прохладный",
     "level": "A2",
     "category": "adjectives",
-    "example": "The evening is cool."
+    "example": "The evening is cool.",
+    "tajik": "салқин",
+    "tajikExample": "Бегоҳӣ ҳаво салқин аст."
   },
   {
     "id": 316,
@@ -2525,7 +3155,9 @@
     "russian": "мокрый",
     "level": "A2",
     "category": "adjectives",
-    "example": "My shoes are wet."
+    "example": "My shoes are wet.",
+    "tajik": "тар, нам",
+    "tajikExample": "Пойафзоли ман тар аст."
   },
   {
     "id": 317,
@@ -2533,7 +3165,9 @@
     "russian": "сухой",
     "level": "A2",
     "category": "adjectives",
-    "example": "The towel is dry."
+    "example": "The towel is dry.",
+    "tajik": "хушк",
+    "tajikExample": "Сачоқ хушк аст."
   },
   {
     "id": 318,
@@ -2541,7 +3175,9 @@
     "russian": "мягкий",
     "level": "A2",
     "category": "adjectives",
-    "example": "The bed is soft."
+    "example": "The bed is soft.",
+    "tajik": "нарм",
+    "tajikExample": "Кати хоб нарм аст."
   },
   {
     "id": 319,
@@ -2549,7 +3185,9 @@
     "russian": "твёрдый, трудный",
     "level": "A2",
     "category": "adjectives",
-    "example": "The exam is hard."
+    "example": "The exam is hard.",
+    "tajik": "сахт, душвор",
+    "tajikExample": "Имтиҳон душвор аст."
   },
   {
     "id": 320,
@@ -2557,7 +3195,9 @@
     "russian": "тяжёлый",
     "level": "A2",
     "category": "adjectives",
-    "example": "The box is heavy."
+    "example": "The box is heavy.",
+    "tajik": "вазнин",
+    "tajikExample": "Қуттӣ вазнин аст."
   },
   {
     "id": 321,
@@ -2565,7 +3205,9 @@
     "russian": "широкий",
     "level": "A2",
     "category": "adjectives",
-    "example": "The river is wide."
+    "example": "The river is wide.",
+    "tajik": "васеъ, паҳн",
+    "tajikExample": "Дарё васеъ аст."
   },
   {
     "id": 322,
@@ -2573,7 +3215,9 @@
     "russian": "глубокий",
     "level": "A2",
     "category": "adjectives",
-    "example": "The lake is deep."
+    "example": "The lake is deep.",
+    "tajik": "чуқур",
+    "tajikExample": "Кӯл чуқур аст."
   },
   {
     "id": 323,
@@ -2581,7 +3225,9 @@
     "russian": "высокий (о предметах)",
     "level": "A2",
     "category": "adjectives",
-    "example": "The wall is high."
+    "example": "The wall is high.",
+    "tajik": "баланд",
+    "tajikExample": "Девор баланд аст."
   },
   {
     "id": 324,
@@ -2589,7 +3235,9 @@
     "russian": "тонкий, худой",
     "level": "A2",
     "category": "adjectives",
-    "example": "The paper is thin."
+    "example": "The paper is thin.",
+    "tajik": "тунук, борик",
+    "tajikExample": "Коғаз тунук аст."
   },
   {
     "id": 325,
@@ -2597,7 +3245,9 @@
     "russian": "сладкий",
     "level": "A2",
     "category": "adjectives",
-    "example": "This cake is too sweet."
+    "example": "This cake is too sweet.",
+    "tajik": "ширин",
+    "tajikExample": "Ин торт аз ҳад ширин аст."
   },
   {
     "id": 326,
@@ -2605,7 +3255,9 @@
     "russian": "свежий",
     "level": "A2",
     "category": "adjectives",
-    "example": "The bread is fresh."
+    "example": "The bread is fresh.",
+    "tajik": "тару тоза",
+    "tajikExample": "Нон тару тоза аст."
   },
   {
     "id": 327,
@@ -2613,7 +3265,9 @@
     "russian": "очень вкусный",
     "level": "A2",
     "category": "adjectives",
-    "example": "The soup is delicious."
+    "example": "The soup is delicious.",
+    "tajik": "болаззат, хушмазза",
+    "tajikExample": "Шӯрбо хеле болаззат аст."
   },
   {
     "id": 328,
@@ -2621,7 +3275,9 @@
     "russian": "популярный",
     "level": "A2",
     "category": "adjectives",
-    "example": "This song is very popular."
+    "example": "This song is very popular.",
+    "tajik": "машҳур, маъруф",
+    "tajikExample": "Ин суруд хеле машҳур аст."
   },
   {
     "id": 329,
@@ -2629,7 +3285,9 @@
     "russian": "современный",
     "level": "A2",
     "category": "adjectives",
-    "example": "They live in a modern flat."
+    "example": "They live in a modern flat.",
+    "tajik": "муосир",
+    "tajikExample": "Онҳо дар хонаи муосир зиндагӣ мекунанд."
   },
   {
     "id": 330,
@@ -2637,7 +3295,9 @@
     "russian": "общественный",
     "level": "A2",
     "category": "adjectives",
-    "example": "We take public transport."
+    "example": "We take public transport.",
+    "tajik": "ҷамъиятӣ, умумӣ",
+    "tajikExample": "Мо аз нақлиёти ҷамъиятӣ истифода мебарем."
   },
   {
     "id": 331,
@@ -2645,7 +3305,9 @@
     "russian": "особенный",
     "level": "A2",
     "category": "adjectives",
-    "example": "Today is a special day."
+    "example": "Today is a special day.",
+    "tajik": "махсус, хос",
+    "tajikExample": "Имрӯз рӯзи махсус аст."
   },
   {
     "id": 332,
@@ -2653,7 +3315,9 @@
     "russian": "главный",
     "level": "A2",
     "category": "adjectives",
-    "example": "The main street is busy."
+    "example": "The main street is busy.",
+    "tajik": "асосӣ, муҳим",
+    "tajikExample": "Кӯчаи асосӣ серодам аст."
   },
   {
     "id": 333,
@@ -2661,7 +3325,9 @@
     "russian": "такой же",
     "level": "A2",
     "category": "adjectives",
-    "example": "We have the same phone."
+    "example": "We have the same phone.",
+    "tajik": "ҳамон, якхела",
+    "tajikExample": "Телефонҳои мо якхелаанд."
   },
   {
     "id": 334,
@@ -2669,7 +3335,9 @@
     "russian": "другой",
     "level": "A2",
     "category": "adjectives",
-    "example": "I have two other books."
+    "example": "I have two other books.",
+    "tajik": "дигар",
+    "tajikExample": "Ман боз ду китоби дигар дорам."
   },
   {
     "id": 335,
@@ -2677,7 +3345,9 @@
     "russian": "следующий",
     "level": "A2",
     "category": "adjectives",
-    "example": "See you next week."
+    "example": "See you next week.",
+    "tajik": "оянда, навбатӣ",
+    "tajikExample": "То ҳафтаи оянда."
   },
   {
     "id": 336,
@@ -2685,7 +3355,9 @@
     "russian": "последний",
     "level": "A2",
     "category": "adjectives",
-    "example": "This is the last bus."
+    "example": "This is the last bus.",
+    "tajik": "охирин",
+    "tajikExample": "Ин автобуси охирин аст."
   },
   {
     "id": 337,
@@ -2693,7 +3365,9 @@
     "russian": "единственный",
     "level": "A2",
     "category": "adjectives",
-    "example": "He is my only brother."
+    "example": "He is my only brother.",
+    "tajik": "ягона",
+    "tajikExample": "Ӯ бародари ягонаи ман аст."
   },
   {
     "id": 338,
@@ -2701,7 +3375,9 @@
     "russian": "настоящий",
     "level": "A2",
     "category": "adjectives",
-    "example": "Is this gold real?"
+    "example": "Is this gold real?",
+    "tajik": "ҳақиқӣ, аслӣ",
+    "tajikExample": "Оё ин тиллои ҳақиқӣ аст?"
   },
   {
     "id": 339,
@@ -2709,7 +3385,9 @@
     "russian": "верный, правдивый",
     "level": "A2",
     "category": "adjectives",
-    "example": "That story is true."
+    "example": "That story is true.",
+    "tajik": "рост, ҳақиқӣ",
+    "tajikExample": "Он ҳикоя рост аст."
   },
   {
     "id": 340,
@@ -2717,7 +3395,9 @@
     "russian": "возможный",
     "level": "A2",
     "category": "adjectives",
-    "example": "Is it possible to pay by card?"
+    "example": "Is it possible to pay by card?",
+    "tajik": "имконпазир",
+    "tajikExample": "Оё бо корт пардохт кардан мумкин аст?"
   },
   {
     "id": 341,
@@ -2725,7 +3405,9 @@
     "russian": "необходимый",
     "level": "A2",
     "category": "adjectives",
-    "example": "A passport is necessary."
+    "example": "A passport is necessary.",
+    "tajik": "зарурӣ",
+    "tajikExample": "Шиноснома зарур аст."
   },
   {
     "id": 342,
@@ -2733,7 +3415,9 @@
     "russian": "полезный",
     "level": "A2",
     "category": "adjectives",
-    "example": "This app is very useful."
+    "example": "This app is very useful.",
+    "tajik": "фоиданок",
+    "tajikExample": "Ин барнома хеле фоиданок аст."
   },
   {
     "id": 343,
@@ -2741,7 +3425,9 @@
     "russian": "странный",
     "level": "A2",
     "category": "adjectives",
-    "example": "I hear a strange noise."
+    "example": "I hear a strange noise.",
+    "tajik": "аҷиб",
+    "tajikExample": "Ман садои аҷиберо мешунавам."
   },
   {
     "id": 344,
@@ -2749,7 +3435,9 @@
     "russian": "ужасный",
     "level": "A2",
     "category": "adjectives",
-    "example": "The weather is terrible."
+    "example": "The weather is terrible.",
+    "tajik": "даҳшатнок",
+    "tajikExample": "Ҳаво даҳшатнок аст."
   },
   {
     "id": 345,
@@ -2757,7 +3445,9 @@
     "russian": "замечательный",
     "level": "A2",
     "category": "adjectives",
-    "example": "We have a wonderful time."
+    "example": "We have a wonderful time.",
+    "tajik": "аҷоиб",
+    "tajikExample": "Мо вақти аҷоибе мегузаронем."
   },
   {
     "id": 346,
@@ -2765,7 +3455,9 @@
     "russian": "отличный",
     "level": "A2",
     "category": "adjectives",
-    "example": "Your work is excellent."
+    "example": "Your work is excellent.",
+    "tajik": "аъло",
+    "tajikExample": "Корат аъло аст."
   },
   {
     "id": 347,
@@ -2773,7 +3465,9 @@
     "russian": "идеальный",
     "level": "A2",
     "category": "adjectives",
-    "example": "The weather is perfect."
+    "example": "The weather is perfect.",
+    "tajik": "комил",
+    "tajikExample": "Ҳаво комил аст."
   },
   {
     "id": 348,
@@ -2781,7 +3475,9 @@
     "russian": "прекрасный, милый",
     "level": "A2",
     "category": "adjectives",
-    "example": "What a lovely day!"
+    "example": "What a lovely day!",
+    "tajik": "зебо, дилнишин",
+    "tajikExample": "Чӣ рӯзи зебое!"
   },
   {
     "id": 349,
@@ -2789,7 +3485,9 @@
     "russian": "один",
     "level": "A2",
     "category": "adjectives",
-    "example": "She lives alone."
+    "example": "She lives alone.",
+    "tajik": "танҳо",
+    "tajikExample": "Ӯ танҳо зиндагӣ мекунад."
   },
   {
     "id": 350,
@@ -2797,7 +3495,9 @@
     "russian": "уверенный",
     "level": "A2",
     "category": "adjectives",
-    "example": "I am sure he is right."
+    "example": "I am sure he is right.",
+    "tajik": "мутмаин",
+    "tajikExample": "Ман мутмаинам, ки ӯ ҳақ аст."
   },
   {
     "id": 351,
@@ -2805,7 +3505,9 @@
     "russian": "достаточно",
     "level": "A2",
     "category": "adjectives",
-    "example": "We have enough food."
+    "example": "We have enough food.",
+    "tajik": "кофӣ",
+    "tajikExample": "Мо ғизои кофӣ дорем."
   },
   {
     "id": 352,
@@ -2813,7 +3515,9 @@
     "russian": "удобный",
     "level": "A2",
     "category": "adjectives",
-    "example": "This chair is comfortable."
+    "example": "This chair is comfortable.",
+    "tajik": "бароҳат",
+    "tajikExample": "Ин курсӣ бароҳат аст."
   },
   {
     "id": 353,
@@ -2821,7 +3525,9 @@
     "russian": "переполненный",
     "level": "A2",
     "category": "adjectives",
-    "example": "The bus is crowded."
+    "example": "The bus is crowded.",
+    "tajik": "серодам",
+    "tajikExample": "Автобус серодам аст."
   },
   {
     "id": 354,
@@ -2829,7 +3535,9 @@
     "russian": "огромный",
     "level": "A2",
     "category": "adjectives",
-    "example": "They have a huge house."
+    "example": "They have a huge house.",
+    "tajik": "бузург",
+    "tajikExample": "Онҳо хонаи бузург доранд."
   },
   {
     "id": 355,
@@ -2837,7 +3545,9 @@
     "russian": "почти",
     "level": "A2",
     "category": "adverbs",
-    "example": "I am almost ready."
+    "example": "I am almost ready.",
+    "tajik": "қариб",
+    "tajikExample": "Ман қариб тайёрам."
   },
   {
     "id": 356,
@@ -2845,7 +3555,9 @@
     "russian": "довольно",
     "level": "A2",
     "category": "adverbs",
-    "example": "The film is quite good."
+    "example": "The film is quite good.",
+    "tajik": "нисбатан, хеле",
+    "tajikExample": "Филм нисбатан хуб аст."
   },
   {
     "id": 357,
@@ -2853,7 +3565,9 @@
     "russian": "действительно",
     "level": "A2",
     "category": "adverbs",
-    "example": "I really like it."
+    "example": "I really like it.",
+    "tajik": "воқеан",
+    "tajikExample": "Ин ба ман воқеан маъқул аст."
   },
   {
     "id": 358,
@@ -2861,7 +3575,9 @@
     "russian": "слишком",
     "level": "A2",
     "category": "adverbs",
-    "example": "It is too hot."
+    "example": "It is too hot.",
+    "tajik": "аз ҳад зиёд",
+    "tajikExample": "Ҳаво аз ҳад зиёд гарм аст."
   },
   {
     "id": 359,
@@ -2869,7 +3585,9 @@
     "russian": "может быть",
     "level": "A2",
     "category": "adverbs",
-    "example": "Maybe we go tomorrow."
+    "example": "Maybe we go tomorrow.",
+    "tajik": "шояд",
+    "tajikExample": "Шояд мо пагоҳ равем."
   },
   {
     "id": 360,
@@ -2877,7 +3595,9 @@
     "russian": "возможно",
     "level": "A2",
     "category": "adverbs",
-    "example": "Perhaps he is at home."
+    "example": "Perhaps he is at home.",
+    "tajik": "эҳтимол",
+    "tajikExample": "Эҳтимол, ӯ дар хона аст."
   },
   {
     "id": 361,
@@ -2885,7 +3605,9 @@
     "russian": "вероятно",
     "level": "A2",
     "category": "adverbs",
-    "example": "It will probably rain."
+    "example": "It will probably rain.",
+    "tajik": "эҳтимолан",
+    "tajikExample": "Эҳтимол борон меборад."
   },
   {
     "id": 362,
@@ -2893,7 +3615,9 @@
     "russian": "вместе",
     "level": "A2",
     "category": "adverbs",
-    "example": "We study together."
+    "example": "We study together.",
+    "tajik": "якҷоя",
+    "tajikExample": "Мо якҷоя таҳсил мекунем."
   },
   {
     "id": 363,
@@ -2901,7 +3625,9 @@
     "russian": "везде",
     "level": "A2",
     "category": "adverbs",
-    "example": "There are flowers everywhere."
+    "example": "There are flowers everywhere.",
+    "tajik": "дар ҳама ҷо",
+    "tajikExample": "Дар ҳама ҷо гулҳо ҳастанд."
   },
   {
     "id": 364,
@@ -2909,7 +3635,9 @@
     "russian": "внутри",
     "level": "A2",
     "category": "adverbs",
-    "example": "Let's go inside."
+    "example": "Let's go inside.",
+    "tajik": "дарун",
+    "tajikExample": "Биёед ба дарун равем."
   },
   {
     "id": 365,
@@ -2917,7 +3645,9 @@
     "russian": "снаружи",
     "level": "A2",
     "category": "adverbs",
-    "example": "The kids play outside."
+    "example": "The kids play outside.",
+    "tajik": "берун",
+    "tajikExample": "Кӯдакон дар берун бозӣ мекунанд."
   },
   {
     "id": 366,
@@ -2925,7 +3655,9 @@
     "russian": "за границей",
     "level": "A2",
     "category": "adverbs",
-    "example": "He studies abroad."
+    "example": "He studies abroad.",
+    "tajik": "дар хориҷа",
+    "tajikExample": "Ӯ дар хориҷа таҳсил мекунад."
   },
   {
     "id": 367,
@@ -2933,7 +3665,9 @@
     "russian": "быстро",
     "level": "A2",
     "category": "adverbs",
-    "example": "Please come quickly."
+    "example": "Please come quickly.",
+    "tajik": "зуд",
+    "tajikExample": "Лутфан, зуд биёед."
   },
   {
     "id": 368,
@@ -2941,7 +3675,9 @@
     "russian": "медленно",
     "level": "A2",
     "category": "adverbs",
-    "example": "Speak slowly, please."
+    "example": "Speak slowly, please.",
+    "tajik": "оҳиста",
+    "tajikExample": "Лутфан, оҳиста гап занед."
   },
   {
     "id": 369,
@@ -2949,7 +3685,9 @@
     "russian": "осторожно",
     "level": "A2",
     "category": "adverbs",
-    "example": "Drive carefully."
+    "example": "Drive carefully.",
+    "tajik": "эҳтиёткорона",
+    "tajikExample": "Мошинро эҳтиёткорона ронед."
   },
   {
     "id": 370,
@@ -2957,7 +3695,9 @@
     "russian": "так, поэтому",
     "level": "A2",
     "category": "adverbs",
-    "example": "I was tired, so I slept."
+    "example": "I was tired, so I slept.",
+    "tajik": "бинобар ин, ҳамин тавр",
+    "tajikExample": "Ман хаста будам, бинобар ин хоб кардам."
   },
   {
     "id": 371,
@@ -2965,7 +3705,9 @@
     "russian": "затем",
     "level": "A2",
     "category": "adverbs",
-    "example": "First we eat, then we go."
+    "example": "First we eat, then we go.",
+    "tajik": "баъд, сипас",
+    "tajikExample": "Аввал хӯрок мехӯрем, баъд меравем."
   },
   {
     "id": 372,
@@ -2973,7 +3715,9 @@
     "russian": "пока",
     "level": "A2",
     "category": "adverbs",
-    "example": "I read while I wait."
+    "example": "I read while I wait.",
+    "tajik": "дар ҳоле ки",
+    "tajikExample": "Ман ҳангоми интизор шудан китоб мехонам."
   },
   {
     "id": 373,
@@ -2981,7 +3725,9 @@
     "russian": "если",
     "level": "A2",
     "category": "adverbs",
-    "example": "If it rains, we stay at home."
+    "example": "If it rains, we stay at home.",
+    "tajik": "агар",
+    "tajikExample": "Агар борон борад, мо дар хона мемонем."
   },
   {
     "id": 374,
@@ -2989,7 +3735,9 @@
     "russian": "чем",
     "level": "A2",
     "category": "adverbs",
-    "example": "He is taller than me."
+    "example": "He is taller than me.",
+    "tajik": "аз",
+    "tajikExample": "Ӯ аз ман қадбаландтар аст."
   },
   {
     "id": 375,
@@ -2997,7 +3745,9 @@
     "russian": "оба",
     "level": "A2",
     "category": "adverbs",
-    "example": "Both of my parents work."
+    "example": "Both of my parents work.",
+    "tajik": "ҳар ду",
+    "tajikExample": "Ҳар дуи волидони ман кор мекунанд."
   },
   {
     "id": 376,
@@ -3005,7 +3755,9 @@
     "russian": "каждый",
     "level": "A2",
     "category": "adverbs",
-    "example": "Each student has a book."
+    "example": "Each student has a book.",
+    "tajik": "ҳар як",
+    "tajikExample": "Ҳар як донишҷӯ китоб дорад."
   },
   {
     "id": 377,
@@ -3013,7 +3765,9 @@
     "russian": "каждый, всякий",
     "level": "A2",
     "category": "adverbs",
-    "example": "I run every morning."
+    "example": "I run every morning.",
+    "tajik": "ҳар",
+    "tajikExample": "Ман ҳар саҳар медавам."
   },
   {
     "id": 378,
@@ -3021,7 +3775,9 @@
     "russian": "все, всё",
     "level": "A2",
     "category": "adverbs",
-    "example": "All the students are here."
+    "example": "All the students are here.",
+    "tajik": "ҳама",
+    "tajikExample": "Ҳамаи донишҷӯён дар ин ҷо ҳастанд."
   },
   {
     "id": 379,
@@ -3029,7 +3785,9 @@
     "russian": "несколько",
     "level": "A2",
     "category": "adverbs",
-    "example": "I want some tea."
+    "example": "I want some tea.",
+    "tajik": "каме, чанд",
+    "tajikExample": "Ман каме чой мехоҳам."
   },
   {
     "id": 380,
@@ -3037,7 +3795,9 @@
     "russian": "какой-нибудь",
     "level": "A2",
     "category": "adverbs",
-    "example": "Do you have any money?"
+    "example": "Do you have any money?",
+    "tajik": "ягон, ягон хел",
+    "tajikExample": "Оё шумо ягон пул доред?"
   },
   {
     "id": 381,
@@ -3045,7 +3805,9 @@
     "russian": "много (счётное)",
     "level": "A2",
     "category": "adverbs",
-    "example": "There are many people."
+    "example": "There are many people.",
+    "tajik": "бисёр (бо исмҳои шумурдашаванда)",
+    "tajikExample": "Дар он ҷо одамони бисёранд."
   },
   {
     "id": 382,
@@ -3053,7 +3815,9 @@
     "russian": "много (несчётное)",
     "level": "A2",
     "category": "adverbs",
-    "example": "I don't have much time."
+    "example": "I don't have much time.",
+    "tajik": "бисёр (бо исмҳои шумурданашаванда)",
+    "tajikExample": "Ман вақти зиёд надорам."
   },
   {
     "id": 383,
@@ -3061,7 +3825,9 @@
     "russian": "мало (счётное)",
     "level": "A2",
     "category": "adverbs",
-    "example": "Few people come here."
+    "example": "Few people come here.",
+    "tajik": "кам (бо исмҳои шумурдашаванда)",
+    "tajikExample": "Одамони кам ба ин ҷо меоянд."
   },
   {
     "id": 384,
@@ -3069,7 +3835,9 @@
     "russian": "мало (несчётное)",
     "level": "A2",
     "category": "adverbs",
-    "example": "I have little money."
+    "example": "I have little money.",
+    "tajik": "кам (бо исмҳои шумурданашаванда)",
+    "tajikExample": "Ман пули кам дорам."
   },
   {
     "id": 385,
@@ -3077,7 +3845,9 @@
     "russian": "больше",
     "level": "A2",
     "category": "adverbs",
-    "example": "I need more time."
+    "example": "I need more time.",
+    "tajik": "бештар",
+    "tajikExample": "Ба ман вақти бештар лозим аст."
   },
   {
     "id": 386,
@@ -3085,7 +3855,9 @@
     "russian": "наибольший, большинство",
     "level": "A2",
     "category": "adverbs",
-    "example": "Most people like music."
+    "example": "Most people like music.",
+    "tajik": "аксари, бештари",
+    "tajikExample": "Аксари одамон мусиқиро дӯст медоранд."
   },
   {
     "id": 387,
@@ -3093,7 +3865,9 @@
     "russian": "меньше",
     "level": "A2",
     "category": "adverbs",
-    "example": "I eat less sugar now."
+    "example": "I eat less sugar now.",
+    "tajik": "камтар",
+    "tajikExample": "Ҳоло ман қанди камтар мехӯрам."
   },
   {
     "id": 388,
@@ -3101,7 +3875,9 @@
     "russian": "другой, ещё один",
     "level": "A2",
     "category": "adverbs",
-    "example": "Can I have another cup?"
+    "example": "Can I have another cup?",
+    "tajik": "дигар, боз як",
+    "tajikExample": "Метавонам боз як пиёла гирам?"
   },
   {
     "id": 389,
@@ -3109,7 +3885,9 @@
     "russian": "о, около",
     "level": "A2",
     "category": "prepositions",
-    "example": "We talk about music."
+    "example": "We talk about music.",
+    "tajik": "дар бораи, тақрибан",
+    "tajikExample": "Мо дар бораи мусиқӣ суҳбат мекунем."
   },
   {
     "id": 390,
@@ -3117,7 +3895,9 @@
     "russian": "над, выше",
     "level": "A2",
     "category": "prepositions",
-    "example": "The lamp is above the table."
+    "example": "The lamp is above the table.",
+    "tajik": "болои, болотар аз",
+    "tajikExample": "Чароғ дар болои миз аст."
   },
   {
     "id": 391,
@@ -3125,7 +3905,9 @@
     "russian": "под, ниже",
     "level": "A2",
     "category": "prepositions",
-    "example": "The temperature is below zero."
+    "example": "The temperature is below zero.",
+    "tajik": "поёнтар аз",
+    "tajikExample": "Ҳарорат аз сифр паст аст."
   },
   {
     "id": 392,
@@ -3133,7 +3915,9 @@
     "russian": "между (двумя)",
     "level": "A2",
     "category": "prepositions",
-    "example": "The bank is between two shops."
+    "example": "The bank is between two shops.",
+    "tajik": "байни (ду чиз)",
+    "tajikExample": "Бонк байни ду мағоза ҷойгир аст."
   },
   {
     "id": 393,
@@ -3141,7 +3925,9 @@
     "russian": "среди",
     "level": "A2",
     "category": "prepositions",
-    "example": "He is among friends."
+    "example": "He is among friends.",
+    "tajik": "дар байни",
+    "tajikExample": "Ӯ дар байни дӯстон аст."
   },
   {
     "id": 394,
@@ -3149,7 +3935,9 @@
     "russian": "позади",
     "level": "A2",
     "category": "prepositions",
-    "example": "The garden is behind the house."
+    "example": "The garden is behind the house.",
+    "tajik": "пушти, қафои",
+    "tajikExample": "Боғ дар пушти хона аст."
   },
   {
     "id": 395,
@@ -3157,7 +3945,9 @@
     "russian": "перед",
     "level": "A2",
     "category": "prepositions",
-    "example": "The car is in front of the house."
+    "example": "The car is in front of the house.",
+    "tajik": "пеши, дар рӯ ба рӯи",
+    "tajikExample": "Мошин дар пеши хона аст."
   },
   {
     "id": 396,
@@ -3165,7 +3955,9 @@
     "russian": "рядом с",
     "level": "A2",
     "category": "prepositions",
-    "example": "I sit next to the window."
+    "example": "I sit next to the window.",
+    "tajik": "дар паҳлӯи",
+    "tajikExample": "Ман дар паҳлӯи тиреза менишинам."
   },
   {
     "id": 397,
@@ -3173,7 +3965,9 @@
     "russian": "около, рядом",
     "level": "A2",
     "category": "prepositions",
-    "example": "I live near the park."
+    "example": "I live near the park.",
+    "tajik": "назди, дар наздикии",
+    "tajikExample": "Ман дар наздикии боғ зиндагӣ мекунам."
   },
   {
     "id": 398,
@@ -3181,7 +3975,9 @@
     "russian": "напротив",
     "level": "A2",
     "category": "prepositions",
-    "example": "The bank is opposite the hotel."
+    "example": "The bank is opposite the hotel.",
+    "tajik": "рӯ ба рӯи, муқобили",
+    "tajikExample": "Бонк дар рӯ ба рӯи меҳмонхона аст."
   },
   {
     "id": 399,
@@ -3189,7 +3985,9 @@
     "russian": "через",
     "level": "A2",
     "category": "prepositions",
-    "example": "He walks across the street."
+    "example": "He walks across the street.",
+    "tajik": "аз он тараф, убур карда",
+    "tajikExample": "Ӯ аз кӯча мегузарад."
   },
   {
     "id": 400,
@@ -3197,7 +3995,9 @@
     "russian": "вдоль",
     "level": "A2",
     "category": "prepositions",
-    "example": "We walk along the river."
+    "example": "We walk along the river.",
+    "tajik": "қад-қади",
+    "tajikExample": "Мо қад-қади дарё роҳ меравем."
   },
   {
     "id": 401,
@@ -3205,7 +4005,9 @@
     "russian": "сквозь",
     "level": "A2",
     "category": "prepositions",
-    "example": "The train goes through the tunnel."
+    "example": "The train goes through the tunnel.",
+    "tajik": "аз байни, тавассути",
+    "tajikExample": "Қатора аз байни нақб мегузарад."
   },
   {
     "id": 402,
@@ -3213,7 +4015,9 @@
     "russian": "вокруг",
     "level": "A2",
     "category": "prepositions",
-    "example": "We travel around the world."
+    "example": "We travel around the world.",
+    "tajik": "дар атрофи",
+    "tajikExample": "Мо дар атрофи ҷаҳон сафар мекунем."
   },
   {
     "id": 403,
@@ -3221,7 +4025,9 @@
     "russian": "над, через",
     "level": "A2",
     "category": "prepositions",
-    "example": "The plane flies over the city."
+    "example": "The plane flies over the city.",
+    "tajik": "болои, аз болои",
+    "tajikExample": "Ҳавопаймо аз болои шаҳр парвоз мекунад."
   },
   {
     "id": 404,
@@ -3229,7 +4035,9 @@
     "russian": "под",
     "level": "A2",
     "category": "prepositions",
-    "example": "The cat is under the table."
+    "example": "The cat is under the table.",
+    "tajik": "зери, дар зери",
+    "tajikExample": "Гурба дар зери миз аст."
   },
   {
     "id": 405,
@@ -3237,7 +4045,9 @@
     "russian": "против",
     "level": "A2",
     "category": "prepositions",
-    "example": "The bike is against the wall."
+    "example": "The bike is against the wall.",
+    "tajik": "такя ба, муқобили",
+    "tajikExample": "Велосипед ба девор такя кардааст."
   },
   {
     "id": 406,
@@ -3245,7 +4055,9 @@
     "russian": "к, в направлении",
     "level": "A2",
     "category": "prepositions",
-    "example": "She walks towards me."
+    "example": "She walks towards me.",
+    "tajik": "ба сӯи, ба тарафи",
+    "tajikExample": "Ӯ ба сӯи ман роҳ меравад."
   },
   {
     "id": 407,
@@ -3253,7 +4065,9 @@
     "russian": "в (внутрь)",
     "level": "A2",
     "category": "prepositions",
-    "example": "He goes into the room."
+    "example": "He goes into the room.",
+    "tajik": "ба даруни",
+    "tajikExample": "Ӯ ба даруни ҳуҷра медарояд."
   },
   {
     "id": 408,
@@ -3261,7 +4075,9 @@
     "russian": "из",
     "level": "A2",
     "category": "prepositions",
-    "example": "He gets out of the car."
+    "example": "He gets out of the car.",
+    "tajik": "аз даруни, аз",
+    "tajikExample": "Ӯ аз мошин берун мешавад."
   },
   {
     "id": 409,
@@ -3269,7 +4085,9 @@
     "russian": "в, на (точке)",
     "level": "A2",
     "category": "prepositions",
-    "example": "I am at home."
+    "example": "I am at home.",
+    "tajik": "дар, назди",
+    "tajikExample": "Ман дар хона ҳастам."
   },
   {
     "id": 410,
@@ -3277,7 +4095,9 @@
     "russian": "рядом, посредством",
     "level": "A2",
     "category": "prepositions",
-    "example": "I travel by bus."
+    "example": "I travel by bus.",
+    "tajik": "бо, тавассути",
+    "tajikExample": "Ман бо автобус сафар мекунам."
   },
   {
     "id": 411,
@@ -3285,7 +4105,9 @@
     "russian": "из, о",
     "level": "A2",
     "category": "prepositions",
-    "example": "A cup of tea, please."
+    "example": "A cup of tea, please.",
+    "tajik": "аз, -и",
+    "tajikExample": "Лутфан, як пиёла чой."
   },
   {
     "id": 412,
@@ -3293,7 +4115,9 @@
     "russian": "прочь, выключено",
     "level": "A2",
     "category": "prepositions",
-    "example": "Turn off the light."
+    "example": "Turn off the light.",
+    "tajik": "хомӯш, дур",
+    "tajikExample": "Чароғро хомӯш кун."
   },
   {
     "id": 413,
@@ -3301,7 +4125,9 @@
     "russian": "меня, мне",
     "level": "A2",
     "category": "pronouns",
-    "example": "Give me the book."
+    "example": "Give me the book.",
+    "tajik": "маро, ба ман",
+    "tajikExample": "Китобро ба ман деҳ."
   },
   {
     "id": 414,
@@ -3309,7 +4135,9 @@
     "russian": "его, ему",
     "level": "A2",
     "category": "pronouns",
-    "example": "I know him well."
+    "example": "I know him well.",
+    "tajik": "ӯро, ба ӯ",
+    "tajikExample": "Ман ӯро хуб мешиносам."
   },
   {
     "id": 415,
@@ -3317,7 +4145,9 @@
     "russian": "нас, нам",
     "level": "A2",
     "category": "pronouns",
-    "example": "Come with us."
+    "example": "Come with us.",
+    "tajik": "моро, ба мо",
+    "tajikExample": "Бо мо биё."
   },
   {
     "id": 416,
@@ -3325,7 +4155,9 @@
     "russian": "их, им",
     "level": "A2",
     "category": "pronouns",
-    "example": "I see them every day."
+    "example": "I see them every day.",
+    "tajik": "онҳоро, ба онҳо",
+    "tajikExample": "Ман онҳоро ҳар рӯз мебинам."
   },
   {
     "id": 417,
@@ -3333,7 +4165,9 @@
     "russian": "мой (отдельно)",
     "level": "A2",
     "category": "pronouns",
-    "example": "This bag is mine."
+    "example": "This bag is mine.",
+    "tajik": "аз они ман",
+    "tajikExample": "Ин сумка аз они ман аст."
   },
   {
     "id": 418,
@@ -3341,7 +4175,9 @@
     "russian": "твой (отдельно)",
     "level": "A2",
     "category": "pronouns",
-    "example": "Is this pen yours?"
+    "example": "Is this pen yours?",
+    "tajik": "аз они ту",
+    "tajikExample": "Оё ин қалам аз они туст?"
   },
   {
     "id": 419,
@@ -3349,7 +4185,9 @@
     "russian": "все",
     "level": "A2",
     "category": "pronouns",
-    "example": "Everybody is here."
+    "example": "Everybody is here.",
+    "tajik": "ҳама",
+    "tajikExample": "Ҳама дар ин ҷо ҳастанд."
   },
   {
     "id": 420,
@@ -3357,7 +4195,9 @@
     "russian": "никто",
     "level": "A2",
     "category": "pronouns",
-    "example": "Nobody knows the answer."
+    "example": "Nobody knows the answer.",
+    "tajik": "ҳеҷ кас",
+    "tajikExample": "Ҳеҷ кас ҷавобро намедонад."
   },
   {
     "id": 421,
@@ -3365,7 +4205,9 @@
     "russian": "кто-то",
     "level": "A2",
     "category": "pronouns",
-    "example": "Somebody is at the door."
+    "example": "Somebody is at the door.",
+    "tajik": "касе, нафаре",
+    "tajikExample": "Касе назди дар аст."
   },
   {
     "id": 422,
@@ -3373,7 +4215,9 @@
     "russian": "что-то",
     "level": "A2",
     "category": "pronouns",
-    "example": "I want something sweet."
+    "example": "I want something sweet.",
+    "tajik": "чизе",
+    "tajikExample": "Ман чизи ширин мехоҳам."
   },
   {
     "id": 423,
@@ -3381,7 +4225,9 @@
     "russian": "что-нибудь",
     "level": "A2",
     "category": "pronouns",
-    "example": "Do you need anything?"
+    "example": "Do you need anything?",
+    "tajik": "чизе, ягон чиз",
+    "tajikExample": "Оё ба ту чизе лозим аст?"
   },
   {
     "id": 424,
@@ -3389,7 +4235,9 @@
     "russian": "ничего",
     "level": "A2",
     "category": "pronouns",
-    "example": "There is nothing in the box."
+    "example": "There is nothing in the box.",
+    "tajik": "ҳеҷ чиз",
+    "tajikExample": "Дар қуттӣ ҳеҷ чиз нест."
   },
   {
     "id": 425,
@@ -3397,7 +4245,9 @@
     "russian": "всё",
     "level": "A2",
     "category": "pronouns",
-    "example": "Everything is ready."
+    "example": "Everything is ready.",
+    "tajik": "ҳама чиз",
+    "tajikExample": "Ҳама чиз тайёр аст."
   },
   {
     "id": 426,
@@ -3405,7 +4255,9 @@
     "russian": "кто-то",
     "level": "A2",
     "category": "pronouns",
-    "example": "Someone calls you."
+    "example": "Someone calls you.",
+    "tajik": "касе, нафаре",
+    "tajikExample": "Касе ба ту занг мезанад."
   },
   {
     "id": 427,
@@ -3413,7 +4265,9 @@
     "russian": "каждый, все",
     "level": "A2",
     "category": "pronouns",
-    "example": "Everyone likes her."
+    "example": "Everyone likes her.",
+    "tajik": "ҳама",
+    "tajikExample": "Ҳама ӯро дӯст медоранд."
   },
   {
     "id": 428,
@@ -3421,7 +4275,9 @@
     "russian": "одиннадцать",
     "level": "A2",
     "category": "numbers",
-    "example": "There are eleven players in a team."
+    "example": "There are eleven players in a team.",
+    "tajik": "ёздаҳ",
+    "tajikExample": "Дар як даста ёздаҳ бозингар ҳаст."
   },
   {
     "id": 429,
@@ -3429,7 +4285,9 @@
     "russian": "двенадцать",
     "level": "A2",
     "category": "numbers",
-    "example": "There are twelve months in a year."
+    "example": "There are twelve months in a year.",
+    "tajik": "дувоздаҳ",
+    "tajikExample": "Дар як сол дувоздаҳ моҳ ҳаст."
   },
   {
     "id": 430,
@@ -3437,7 +4295,9 @@
     "russian": "тринадцать",
     "level": "A2",
     "category": "numbers",
-    "example": "He is thirteen years old."
+    "example": "He is thirteen years old.",
+    "tajik": "сенздаҳ",
+    "tajikExample": "Ӯ сенздаҳсола аст."
   },
   {
     "id": 431,
@@ -3445,7 +4305,9 @@
     "russian": "пятнадцать",
     "level": "A2",
     "category": "numbers",
-    "example": "It takes fifteen minutes."
+    "example": "It takes fifteen minutes.",
+    "tajik": "понздаҳ",
+    "tajikExample": "Ин понздаҳ дақиқа вақт мегирад."
   },
   {
     "id": 432,
@@ -3453,7 +4315,9 @@
     "russian": "тридцать",
     "level": "A2",
     "category": "numbers",
-    "example": "My mother is thirty-five."
+    "example": "My mother is thirty-five.",
+    "tajik": "сӣ",
+    "tajikExample": "Модари ман сию панҷсола аст."
   },
   {
     "id": 433,
@@ -3461,7 +4325,9 @@
     "russian": "сорок",
     "level": "A2",
     "category": "numbers",
-    "example": "There are forty students."
+    "example": "There are forty students.",
+    "tajik": "чил",
+    "tajikExample": "Чил донишҷӯ ҳастанд."
   },
   {
     "id": 434,
@@ -3469,7 +4335,9 @@
     "russian": "пятьдесят",
     "level": "A2",
     "category": "numbers",
-    "example": "The book costs fifty dollars."
+    "example": "The book costs fifty dollars.",
+    "tajik": "панҷоҳ",
+    "tajikExample": "Нархи китоб панҷоҳ доллар аст."
   },
   {
     "id": 435,
@@ -3477,7 +4345,9 @@
     "russian": "шестьдесят",
     "level": "A2",
     "category": "numbers",
-    "example": "An hour has sixty minutes."
+    "example": "An hour has sixty minutes.",
+    "tajik": "шаст",
+    "tajikExample": "Як соат шаст дақиқа дорад."
   },
   {
     "id": 436,
@@ -3485,7 +4355,9 @@
     "russian": "семьдесят",
     "level": "A2",
     "category": "numbers",
-    "example": "My grandfather is seventy."
+    "example": "My grandfather is seventy.",
+    "tajik": "ҳафтод",
+    "tajikExample": "Бобои ман ҳафтодсола аст."
   },
   {
     "id": 437,
@@ -3493,7 +4365,9 @@
     "russian": "восемьдесят",
     "level": "A2",
     "category": "numbers",
-    "example": "The road is eighty kilometres long."
+    "example": "The road is eighty kilometres long.",
+    "tajik": "ҳаштод",
+    "tajikExample": "Дарозии роҳ ҳаштод километр аст."
   },
   {
     "id": 438,
@@ -3501,7 +4375,9 @@
     "russian": "девяносто",
     "level": "A2",
     "category": "numbers",
-    "example": "The test has ninety questions."
+    "example": "The test has ninety questions.",
+    "tajik": "навад",
+    "tajikExample": "Дар имтиҳон навад савол ҳаст."
   },
   {
     "id": 439,
@@ -3509,494 +4385,8 @@
     "russian": "миллион",
     "level": "A2",
     "category": "numbers",
-    "example": "Moscow has twelve million people."
-  },
-  {
-    "id": 440,
-    "english": "half",
-    "russian": "половина",
-    "level": "A2",
-    "category": "numbers",
-    "example": "Half of the class is absent."
-  },
-  {
-    "id": 441,
-    "english": "quarter",
-    "russian": "четверть",
-    "level": "A2",
-    "category": "numbers",
-    "example": "It is a quarter past five."
-  },
-  {
-    "id": 442,
-    "english": "third",
-    "russian": "третий",
-    "level": "A2",
-    "category": "numbers",
-    "example": "This is my third lesson."
-  },
-  {
-    "id": 443,
-    "english": "number",
-    "russian": "число, номер",
-    "level": "A2",
-    "category": "numbers",
-    "example": "What is your phone number?"
-  },
-  {
-    "id": 444,
-    "english": "sky",
-    "russian": "небо",
-    "level": "A2",
-    "category": "nature",
-    "example": "The sky is blue."
-  },
-  {
-    "id": 445,
-    "english": "moon",
-    "russian": "луна",
-    "level": "A2",
-    "category": "nature",
-    "example": "The moon is bright tonight."
-  },
-  {
-    "id": 446,
-    "english": "star",
-    "russian": "звезда",
-    "level": "A2",
-    "category": "nature",
-    "example": "I see a star."
-  },
-  {
-    "id": 447,
-    "english": "wind",
-    "russian": "ветер",
-    "level": "A2",
-    "category": "nature",
-    "example": "The wind is strong today."
-  },
-  {
-    "id": 448,
-    "english": "cloud",
-    "russian": "облако",
-    "level": "A2",
-    "category": "nature",
-    "example": "There is a big cloud in the sky."
-  },
-  {
-    "id": 449,
-    "english": "fire",
-    "russian": "огонь, пожар",
-    "level": "A2",
-    "category": "nature",
-    "example": "Don't play with fire."
-  },
-  {
-    "id": 450,
-    "english": "air",
-    "russian": "воздух",
-    "level": "A2",
-    "category": "nature",
-    "example": "The air is fresh here."
-  },
-  {
-    "id": 451,
-    "english": "grass",
-    "russian": "трава",
-    "level": "A2",
-    "category": "nature",
-    "example": "The grass is wet."
-  },
-  {
-    "id": 452,
-    "english": "temperature",
-    "russian": "температура",
-    "level": "A2",
-    "category": "nature",
-    "example": "The temperature is twenty degrees."
-  },
-  {
-    "id": 453,
-    "english": "sunny",
-    "russian": "солнечный",
-    "level": "A2",
-    "category": "nature",
-    "example": "It is a sunny day."
-  },
-  {
-    "id": 454,
-    "english": "bird",
-    "russian": "птица",
-    "level": "A2",
-    "category": "animals",
-    "example": "A bird sings in the tree."
-  },
-  {
-    "id": 455,
-    "english": "horse",
-    "russian": "лошадь",
-    "level": "A2",
-    "category": "animals",
-    "example": "She rides a horse."
-  },
-  {
-    "id": 456,
-    "english": "cow",
-    "russian": "корова",
-    "level": "A2",
-    "category": "animals",
-    "example": "The cow gives milk."
-  },
-  {
-    "id": 457,
-    "english": "rabbit",
-    "russian": "кролик",
-    "level": "A2",
-    "category": "animals",
-    "example": "The rabbit is white."
-  },
-  {
-    "id": 458,
-    "english": "mouse",
-    "russian": "мышь",
-    "level": "A2",
-    "category": "animals",
-    "example": "The cat catches a mouse."
-  },
-  {
-    "id": 459,
-    "english": "monkey",
-    "russian": "обезьяна",
-    "level": "A2",
-    "category": "animals",
-    "example": "The monkey eats a banana."
-  },
-  {
-    "id": 460,
-    "english": "lion",
-    "russian": "лев",
-    "level": "A2",
-    "category": "animals",
-    "example": "The lion is the king of animals."
-  },
-  {
-    "id": 461,
-    "english": "elephant",
-    "russian": "слон",
-    "level": "A2",
-    "category": "animals",
-    "example": "The elephant is very big."
-  },
-  {
-    "id": 462,
-    "english": "pencil",
-    "russian": "карандаш",
-    "level": "A2",
-    "category": "school",
-    "example": "Write with a pencil."
-  },
-  {
-    "id": 463,
-    "english": "paper",
-    "russian": "бумага",
-    "level": "A2",
-    "category": "school",
-    "example": "I need a sheet of paper."
-  },
-  {
-    "id": 464,
-    "english": "photo",
-    "russian": "фотография",
-    "level": "A2",
-    "category": "school",
-    "example": "She takes a photo of the sea."
-  },
-  {
-    "id": 465,
-    "english": "test",
-    "russian": "тест",
-    "level": "A2",
-    "category": "school",
-    "example": "We have a test on Monday."
-  },
-  {
-    "id": 466,
-    "english": "lesson",
-    "russian": "урок",
-    "level": "A2",
-    "category": "school",
-    "example": "The lesson starts at nine."
-  },
-  {
-    "id": 467,
-    "english": "homework",
-    "russian": "домашнее задание",
-    "level": "A2",
-    "category": "school",
-    "example": "I do my homework in the evening."
-  },
-  {
-    "id": 468,
-    "english": "exam",
-    "russian": "экзамен",
-    "level": "A2",
-    "category": "school",
-    "example": "The exam is difficult."
-  },
-  {
-    "id": 469,
-    "english": "class",
-    "russian": "класс, занятие",
-    "level": "A2",
-    "category": "school",
-    "example": "My class starts at ten."
-  },
-  {
-    "id": 470,
-    "english": "history",
-    "russian": "история",
-    "level": "A2",
-    "category": "school",
-    "example": "I like history."
-  },
-  {
-    "id": 471,
-    "english": "math",
-    "russian": "математика",
-    "level": "A2",
-    "category": "school",
-    "example": "Math is easy for me."
-  },
-  {
-    "id": 472,
-    "english": "letter",
-    "russian": "письмо, буква",
-    "level": "A2",
-    "category": "school",
-    "example": "I write a letter to my friend."
-  },
-  {
-    "id": 473,
-    "english": "message",
-    "russian": "сообщение",
-    "level": "A2",
-    "category": "school",
-    "example": "I send you a message."
-  },
-  {
-    "id": 474,
-    "english": "email",
-    "russian": "электронное письмо",
-    "level": "A2",
-    "category": "school",
-    "example": "I check my email every morning."
-  },
-  {
-    "id": 475,
-    "english": "internet",
-    "russian": "интернет",
-    "level": "A2",
-    "category": "school",
-    "example": "The internet is slow today."
-  },
-  {
-    "id": 476,
-    "english": "website",
-    "russian": "сайт",
-    "level": "A2",
-    "category": "school",
-    "example": "This website is useful."
-  },
-  {
-    "id": 477,
-    "english": "game",
-    "russian": "игра",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "Let's play a game."
-  },
-  {
-    "id": 478,
-    "english": "film",
-    "russian": "фильм",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "We watch a film tonight."
-  },
-  {
-    "id": 479,
-    "english": "movie",
-    "russian": "кино",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "The movie is long."
-  },
-  {
-    "id": 480,
-    "english": "song",
-    "russian": "песня",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "I like this song."
-  },
-  {
-    "id": 481,
-    "english": "sport",
-    "russian": "спорт",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "Do you like sport?"
-  },
-  {
-    "id": 482,
-    "english": "football",
-    "russian": "футбол",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "He plays football on Sundays."
-  },
-  {
-    "id": 483,
-    "english": "tennis",
-    "russian": "теннис",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "My sister plays tennis."
-  },
-  {
-    "id": 484,
-    "english": "basketball",
-    "russian": "баскетбол",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "They play basketball at school."
-  },
-  {
-    "id": 485,
-    "english": "party",
-    "russian": "вечеринка",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "We have a party on Friday."
-  },
-  {
-    "id": 486,
-    "english": "gift",
-    "russian": "подарок",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "This gift is for you."
-  },
-  {
-    "id": 487,
-    "english": "story",
-    "russian": "рассказ, история",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "Tell me a story."
-  },
-  {
-    "id": 488,
-    "english": "news",
-    "russian": "новости",
-    "level": "A2",
-    "category": "hobbies",
-    "example": "I watch the news every evening."
-  },
-  {
-    "id": 489,
-    "english": "thing",
-    "russian": "вещь",
-    "level": "A2",
-    "category": "general",
-    "example": "What is that thing?"
-  },
-  {
-    "id": 490,
-    "english": "way",
-    "russian": "путь, способ",
-    "level": "A2",
-    "category": "general",
-    "example": "Is this the way to the station?"
-  },
-  {
-    "id": 491,
-    "english": "part",
-    "russian": "часть",
-    "level": "A2",
-    "category": "general",
-    "example": "This is the best part."
-  },
-  {
-    "id": 492,
-    "english": "place",
-    "russian": "место",
-    "level": "A2",
-    "category": "general",
-    "example": "This is a nice place."
-  },
-  {
-    "id": 493,
-    "english": "side",
-    "russian": "сторона",
-    "level": "A2",
-    "category": "general",
-    "example": "Look at the other side."
-  },
-  {
-    "id": 494,
-    "english": "end",
-    "russian": "конец",
-    "level": "A2",
-    "category": "general",
-    "example": "The end of the film is sad."
-  },
-  {
-    "id": 495,
-    "english": "idea",
-    "russian": "идея",
-    "level": "A2",
-    "category": "general",
-    "example": "That is a good idea."
-  },
-  {
-    "id": 496,
-    "english": "reason",
-    "russian": "причина",
-    "level": "A2",
-    "category": "general",
-    "example": "What is the reason?"
-  },
-  {
-    "id": 497,
-    "english": "price",
-    "russian": "цена",
-    "level": "A2",
-    "category": "general",
-    "example": "The price is too high."
-  },
-  {
-    "id": 498,
-    "english": "team",
-    "russian": "команда",
-    "level": "A2",
-    "category": "general",
-    "example": "Our team is good."
-  },
-  {
-    "id": 499,
-    "english": "company",
-    "russian": "компания",
-    "level": "A2",
-    "category": "general",
-    "example": "He works for a big company."
-  },
-  {
-    "id": 500,
-    "english": "traffic",
-    "russian": "движение, трафик",
-    "level": "A2",
-    "category": "general",
-    "example": "There is a lot of traffic today."
+    "example": "Moscow has twelve million people.",
+    "tajik": "миллион",
+    "tajikExample": "Дар Маскав дувоздаҳ миллион нафар зиндагӣ мекунанд."
   }
 ]
