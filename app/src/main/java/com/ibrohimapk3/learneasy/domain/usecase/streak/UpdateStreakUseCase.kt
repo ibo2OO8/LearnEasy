@@ -6,7 +6,7 @@ import java.time.LocalDate
 /** Засчитывает сегодняшний день в серию. Вызывать, когда пользователь позанимался. */
 class UpdateStreakUseCase(private val streakRepository: StreakRepository) {
 
-    operator fun invoke(today: LocalDate = LocalDate.now()) {
+    suspend operator fun invoke(today: LocalDate = LocalDate.now()) {
         val progress = streakRepository.getProgress()
 
         val newCount = when (progress.lastDate) {

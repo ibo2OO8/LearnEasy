@@ -21,25 +21,23 @@ class HomeScreenViewModel(
     private val getStreakUseCase: GetStreakUseCase,
 ) : ViewModel() {
 
-    // Имя читается сразу (SharedPreferences уже в памяти), чтобы не мигало приветствие.
-    // null = имя не сохранено, экран подставит текст по умолчанию из ресурсов (зависит от языка)
-    private val _userName = MutableStateFlow(getNameUseCase.getName()?.takeIf { it.isNotBlank() })
+    private val _userName = MutableStateFlow<String?>(null)
     val userName: StateFlow<String?> = _userName.asStateFlow()
 
     // Серия дней подряд (экран создаётся заново при каждом заходе на главную, значение свежее)
-    private val _streak = MutableStateFlow(getStreakUseCase())
+    private val _streak = MutableStateFlow(StreakModel(days = 0, playedToday = false))
     val streak: StateFlow<StreakModel> = _streak.asStateFlow()
 
     // null = уровень ещё не загружен
     private val _level = MutableStateFlow<String?>(null)
     val level: StateFlow<String?> = _level.asStateFlow()
 
-    private fun complete() {
-        completedUseCase.invoke()
-    }
-
     init {
-        complete()
+        viewModelScope.launch(Dispatchers.IO) {
+            completedUseCase()
+            _userName.value = getNameUseCase.getName()?.takeIf { it.isNotBlank() }
+            _streak.value = getStreakUseCase()
+        }
         loadLevel()
     }
 

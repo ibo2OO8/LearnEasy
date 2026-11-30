@@ -7,7 +7,7 @@ import java.time.LocalDate
 
 class StreakRepositoryImpl(private val appPreferences: AppPreferences) : StreakRepository {
 
-    override fun getProgress(): StreakProgress {
+    override suspend fun getProgress(): StreakProgress {
         // Дата хранится строкой вида 2026-11-28, из неё снова получаем LocalDate
         val lastDate = appPreferences.getStreakLastDate()?.let {
             runCatching { LocalDate.parse(it) }.getOrNull()
@@ -15,7 +15,7 @@ class StreakRepositoryImpl(private val appPreferences: AppPreferences) : StreakR
         return StreakProgress(count = appPreferences.getStreakCount(), lastDate = lastDate)
     }
 
-    override fun changeProgress(count: Int, lastDate: LocalDate) {
+    override suspend fun changeProgress(count: Int, lastDate: LocalDate) {
         appPreferences.saveStreak(count, lastDate.toString())
     }
 }

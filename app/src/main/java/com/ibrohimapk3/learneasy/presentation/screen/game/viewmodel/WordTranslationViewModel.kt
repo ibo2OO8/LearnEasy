@@ -102,7 +102,7 @@ class WordTranslationViewModel(
             getItem()
         } else {
             // Игра закончилась: засчитываем сегодняшний день в серию
-            updateStreakUseCase()
+            viewModelScope.launch { updateStreakUseCase() }
         }
     }
 

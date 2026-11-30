@@ -4,11 +4,11 @@ import com.ibrohimapk3.learneasy.data.preferences.AppPreferences
 import com.ibrohimapk3.learneasy.domain.repository.OnBoardingRepository
 
 class OnBoardingRepositoryImpl(private val appPreferences: AppPreferences) : OnBoardingRepository {
-    override fun isCompleted(): Boolean {
+    override suspend fun isCompleted(): Boolean {
         return appPreferences.isOnboardingCompleted()
     }
 
-    override fun complete() {
+    override suspend fun complete() {
         appPreferences.completeOnboarding()
     }
 }

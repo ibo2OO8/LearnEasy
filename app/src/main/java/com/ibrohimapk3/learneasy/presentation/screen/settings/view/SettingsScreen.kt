@@ -23,9 +23,11 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -46,6 +48,7 @@ import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.ThirdlyBlue
 import org.koin.compose.koinInject
+import kotlinx.coroutines.launch
 
 @Composable
 fun SettingsScreen(
@@ -57,7 +60,12 @@ fun SettingsScreen(
     val currentLanguage = AppLanguage.fromCode(currentCode) ?: AppLanguage.RUSSIAN
     val getNameUseCase: GetNameUseCase = koinInject()
     val saveNameUseCase: SaveNameUseCase = koinInject()
-    var name by remember { mutableStateOf(getNameUseCase.getName().orEmpty()) }
+    var name by remember { mutableStateOf("") }
+    val coroutineScope = rememberCoroutineScope()
+
+    LaunchedEffect(getNameUseCase) {
+        name = getNameUseCase.getName().orEmpty().take(MAX_NAME_LENGTH)
+    }
 
     Column(
         modifier = modifier
@@ -95,7 +103,7 @@ fun SettingsScreen(
 
                     OutlinedTextField(
                         value = name,
-                        onValueChange = { name = it },
+                        onValueChange = { name = it.take(MAX_NAME_LENGTH) },
                         modifier = Modifier.fillMaxWidth(),
                         label = { Text(stringResource(R.string.name_label)) },
                         placeholder = { Text(stringResource(R.string.name_placeholder)) },
@@ -112,7 +120,11 @@ fun SettingsScreen(
                     NavigationBtn(
                         text = stringResource(R.string.action_save),
                         click = {
-                            if (name.isNotBlank()) saveNameUseCase.saveName(name)
+                            if (name.isNotBlank()) {
+                                coroutineScope.launch {
+                                    saveNameUseCase.saveName(name.take(MAX_NAME_LENGTH))
+                                }
+                            }
                         },
                     )
                 }
@@ -152,6 +164,8 @@ fun SettingsScreen(
         }
     }
 }
+
+private const val MAX_NAME_LENGTH = 13
 
 @Composable
 private fun SectionTitle(

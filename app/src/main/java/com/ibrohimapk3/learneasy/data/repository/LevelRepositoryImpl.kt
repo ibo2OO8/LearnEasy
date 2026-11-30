@@ -4,11 +4,11 @@ import com.ibrohimapk3.learneasy.data.preferences.AppPreferences
 import com.ibrohimapk3.learneasy.domain.repository.LevelRepository
 
 class LevelRepositoryImpl(private val appPreferences: AppPreferences) : LevelRepository {
-    override fun getLevel(): String? {
+    override suspend fun getLevel(): String? {
         return appPreferences.getLevel()
     }
 
-    override fun saveLevel(level: String) {
+    override suspend fun saveLevel(level: String) {
         appPreferences.saveLevel(level)
     }
 }

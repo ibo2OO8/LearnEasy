@@ -1,8 +1,8 @@
 package com.ibrohimapk3.learneasy.domain.repository
 
 interface LevelRepository {
-    fun getLevel(): String?
+    suspend fun getLevel(): String?
 
-    fun saveLevel(level: String)
+    suspend fun saveLevel(level: String)
 
 }

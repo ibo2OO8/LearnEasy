@@ -29,7 +29,7 @@ class VocabularyRepositoryImpl(
 
 
 
-    override fun getAllItem(level : String): List<VocabularyModel> {
+    override suspend fun getAllItem(level : String): List<VocabularyModel> {
         val language = languageRepository.getLanguage()
         val list = loadItems(context, level).map { it.toDomain(language) }
         return list

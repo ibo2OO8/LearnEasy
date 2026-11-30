@@ -6,7 +6,7 @@ interface VocabularyRepository {
 
 
 
-    fun getAllItem(level: String): List<VocabularyModel>
+    suspend fun getAllItem(level: String): List<VocabularyModel>
 
     fun getVocabularyExample(id: String): String
 }

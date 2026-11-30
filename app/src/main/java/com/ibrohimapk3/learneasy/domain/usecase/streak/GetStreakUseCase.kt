@@ -7,7 +7,7 @@ import java.time.LocalDate
 /** Возвращает серию для показа. Если пропущен хотя бы один день, серия сгорела (0). */
 class GetStreakUseCase(private val streakRepository: StreakRepository) {
 
-    operator fun invoke(today: LocalDate = LocalDate.now()): StreakModel {
+    suspend operator fun invoke(today: LocalDate = LocalDate.now()): StreakModel {
         val progress = streakRepository.getProgress()
         val last = progress.lastDate ?: return StreakModel(days = 0, playedToday = false)
 

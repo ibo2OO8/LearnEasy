@@ -11,6 +11,8 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
+import androidx.compose.material.icons.filled.Star
+import androidx.compose.material.icons.outlined.StarBorder
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
@@ -32,6 +34,8 @@ import com.ibrohimapk3.learneasy.R
 fun WordCard(
     word: VocabularyModel,
     onAudioClick: (VocabularyModel) -> Unit,
+    isFavorite: Boolean,
+    onFavoriteClick: (VocabularyModel) -> Unit,
     modifier: Modifier = Modifier
 ) {
     Card(
@@ -62,18 +66,32 @@ fun WordCard(
                 )
             }
 
-            IconButton(
-                onClick = { onAudioClick(word) },
-                modifier = Modifier.size(44.dp),
-                colors = IconButtonDefaults.iconButtonColors(
-                    containerColor = Color(0xFFE0F2FE)
-                )
-            ) {
-                Icon(
-                    imageVector = Icons.AutoMirrored.Filled.VolumeUp,
-                    contentDescription = stringResource(R.string.cd_play_sound),
-                    tint = Color(0xFF0284C7)
-                )
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                IconButton(
+                    onClick = { onFavoriteClick(word) },
+                    modifier = Modifier.size(44.dp),
+                ) {
+                    Icon(
+                        imageVector = if (isFavorite) Icons.Filled.Star else Icons.Outlined.StarBorder,
+                        contentDescription = stringResource(
+                            if (isFavorite) R.string.cd_remove_favorite else R.string.cd_add_favorite
+                        ),
+                        tint = if (isFavorite) Color(0xFFF59E0B) else Color(0xFF64748B),
+                    )
+                }
+                IconButton(
+                    onClick = { onAudioClick(word) },
+                    modifier = Modifier.size(44.dp),
+                    colors = IconButtonDefaults.iconButtonColors(
+                        containerColor = Color(0xFFE0F2FE)
+                    )
+                ) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.VolumeUp,
+                        contentDescription = stringResource(R.string.cd_play_sound),
+                        tint = Color(0xFF0284C7)
+                    )
+                }
             }
         }
     }

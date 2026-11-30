@@ -4,7 +4,7 @@ import com.ibrohimapk3.learneasy.domain.entity.StreakProgress
 import java.time.LocalDate
 
 interface StreakRepository {
-    fun getProgress(): StreakProgress
+    suspend fun getProgress(): StreakProgress
 
-    fun changeProgress(count: Int, lastDate: LocalDate)
+    suspend fun changeProgress(count: Int, lastDate: LocalDate)
 }

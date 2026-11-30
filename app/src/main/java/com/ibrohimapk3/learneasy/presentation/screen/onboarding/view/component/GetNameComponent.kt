@@ -109,7 +109,11 @@ fun GetNameComponent(
                     },
                 value = name.value,
                 onValueChange = {
-                    name.value = it
+                    if (it.length <= MAX_NAME_LENGTH) {
+                        name.value = it
+                    } else {
+                        name.value = it.take(MAX_NAME_LENGTH)
+                    }
                 },
                 colors = TextFieldDefaults.colors(
                     focusedIndicatorColor = Color.Transparent,
@@ -132,9 +136,11 @@ fun GetNameComponent(
                     Toast.LENGTH_SHORT
                 ).show()
             } else {
-                vm.saveName(name.value)
+                vm.saveName(name.value.take(MAX_NAME_LENGTH))
                 nextScreen()
             }
         })
     }
 }
+
+private const val MAX_NAME_LENGTH = 13

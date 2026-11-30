@@ -1,6 +1,7 @@
 package com.ibrohimapk3.learneasy.app.di
 
 import com.ibrohimapk3.learneasy.data.preferences.AppPreferences
+import com.ibrohimapk3.learneasy.data.preferences.FavoritesDataStore
 import com.ibrohimapk3.learneasy.data.repository.GrammarRepositoryImpl
 import com.ibrohimapk3.learneasy.data.repository.LevelQuizRepositoryImpl
 import com.ibrohimapk3.learneasy.data.repository.LevelRepositoryImpl
@@ -9,6 +10,7 @@ import com.ibrohimapk3.learneasy.data.repository.OnBoardingRepositoryImpl
 import com.ibrohimapk3.learneasy.data.repository.StoryRepositoryImpl
 import com.ibrohimapk3.learneasy.data.repository.VocabularyRepositoryImpl
 import com.ibrohimapk3.learneasy.domain.repository.GrammarRepository
+import com.ibrohimapk3.learneasy.domain.repository.FavoritesRepository
 import com.ibrohimapk3.learneasy.domain.repository.LevelQuizRepository
 import com.ibrohimapk3.learneasy.domain.repository.LevelRepository
 import com.ibrohimapk3.learneasy.domain.repository.NameRepository
@@ -52,6 +54,7 @@ import com.ibrohimapk3.learneasy.domain.usecase.streak.UpdateStreakUseCase
 
 val appModule = module {
     single { AppPreferences(androidContext()) }
+    single<FavoritesRepository> { FavoritesDataStore(androidContext()) }
 
     single<OnBoardingRepository> { OnBoardingRepositoryImpl(get()) }
     factory { CompleteUseCase(get()) }
@@ -61,7 +64,7 @@ val appModule = module {
     viewModel { HomeScreenViewModel(get(), get(), get(), get()) }
     single<VocabularyRepository> { VocabularyRepositoryImpl(androidContext(), get()) }
     factory { GetAllIVocabularyUseCase(get()) }
-    viewModel { VocabularyViewModel(get(), get()) }
+    viewModel { VocabularyViewModel(get(), get(), get()) }
 
     single<GrammarRepository> { GrammarRepositoryImpl(androidContext()) }
     factory { GetAllItemUseCase(get()) }

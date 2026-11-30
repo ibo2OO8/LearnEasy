@@ -1,7 +1,7 @@
 package com.ibrohimapk3.learneasy.domain.repository
 
 interface NameRepository {
-    fun getName(): String?
+    suspend fun getName(): String?
 
-    fun saveName(name: String)
+    suspend fun saveName(name: String)
 }

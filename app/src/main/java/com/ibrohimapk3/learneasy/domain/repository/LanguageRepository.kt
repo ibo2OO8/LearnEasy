@@ -1,7 +1,7 @@
 package com.ibrohimapk3.learneasy.domain.repository
 
 interface LanguageRepository {
-    fun getLanguage(): String?
+    suspend fun getLanguage(): String?
 
-    fun saveLanguage(code: String)
+    suspend fun saveLanguage(code: String)
 }
