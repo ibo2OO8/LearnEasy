@@ -3,6 +3,7 @@ package com.ibrohimapk3.learneasy.presentation.activity
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.getValue
@@ -21,7 +22,10 @@ class MainActivity : ComponentActivity() {
     private val vm: MainActivityViewModel by viewModel()
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        // Должно быть до super.onCreate: системный сплэш висит, пока настройки не прочитаны
+        val splash = installSplashScreen()
         super.onCreate(savedInstanceState)
+        splash.setKeepOnScreenCondition { !vm.isReady.value }
 
         WindowCompat.getInsetsController(window, window.decorView)
             .isAppearanceLightStatusBars = true

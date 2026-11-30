@@ -2,4 +2,11 @@
 <resources>
 
     <style name="Theme.LearnEasy" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Сплэш при запуске: белый фон и иконка приложения, потом переходим в Theme.LearnEasy -->
+    <style name="Theme.LearnEasy.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFFFFF</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.LearnEasy</item>
+    </style>
 </resources>
