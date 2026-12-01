@@ -10,14 +10,12 @@ import kotlinx.serialization.json.Json
 
 class GrammarRepositoryImpl(private val context: Context) : GrammarRepository {
     fun loadItem(context: Context, level: String): List<GrammarJsonModel> {
-        val id = when (level) {
+        val id = when (level.uppercase()) {
             "A1" -> R.raw.grammar_a1
             "A2" -> R.raw.grammar_a2
             "B1" -> R.raw.grammar_b1
             "B2" -> R.raw.grammar_b2
-            else -> {
-                R.raw.grammar_b2
-            }
+            else -> R.raw.grammar_a1
         }
         val text = context.resources.openRawResource(id).bufferedReader().use { it.readText() }
 

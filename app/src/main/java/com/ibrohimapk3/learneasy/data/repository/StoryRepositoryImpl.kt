@@ -10,7 +10,7 @@ import kotlinx.serialization.json.Json
 
 class StoryRepositoryImpl(private val context: Context) : StoryRepository {
     fun loadItems(context: Context, level: String): List<StoryJsonModel> {
-        val id = when (level) {
+        val id = when (level.uppercase()) {
             "A1" -> R.raw.story_a1
             "A2" -> R.raw.story_a2
             "B1" -> R.raw.story_b1

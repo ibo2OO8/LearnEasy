@@ -70,6 +70,7 @@
     <string name="quiz_result_failed">Бояд боз машқ кард 💪</string>
     <string name="quiz_correct_count">Ҷавобҳои дуруст: %1$d аз %2$d</string>
     <string name="quiz_errors">Хатогиҳо: %1$d</string>
+    <string name="quiz_your_level">Сатҳи шумо: %1$s</string>
     <string name="quiz_passed_message">Шумо метавонед ба сатҳи навбатӣ гузаред!</string>
     <string name="quiz_failed_message">Ҳоло барвақт аст, ки идома диҳед. Боз кӯшиш кунед!</string>
     <string name="quiz_loading">Саволҳо бор карда мешаванд...</string>
