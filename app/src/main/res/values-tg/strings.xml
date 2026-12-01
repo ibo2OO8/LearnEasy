@@ -102,4 +102,6 @@
     <string name="vocabulary_favorites_empty">Ҳоло калимаҳои интихобшуда нестанд</string>
     <string name="vocabulary_search_placeholder">Ҷустуҷӯи калима</string>
     <string name="vocabulary_search_empty">Чизе ёфт нашуд</string>
+    <string name="vocabulary_category_title">Категория</string>
+    <string name="vocabulary_category_all">Ҳама категорияҳо</string>
 </resources>

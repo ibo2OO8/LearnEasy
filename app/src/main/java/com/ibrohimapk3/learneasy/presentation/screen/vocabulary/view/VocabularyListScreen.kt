@@ -12,13 +12,18 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.FilterList
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
+import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
@@ -32,6 +37,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -63,6 +69,7 @@ fun VocabularyListScreen(
     var showFavoritesOnly by remember { mutableStateOf(false) }
     var query by remember { mutableStateOf("") }
     var category by remember { mutableStateOf<String?>(null) }
+    var showCategorySheet by remember { mutableStateOf(false) }
     val searchText = query.trim()
     val categories = vmList.value.map { it.category }.filter { it.isNotBlank() }.distinct().sorted()
     val list = vmList.value.filter { word ->
@@ -140,26 +147,16 @@ fun VocabularyListScreen(
                             selected = showFavoritesOnly,
                             onClick = { showFavoritesOnly = true },
                         )
-                    }
-                    LazyRow(
-                        modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
-                        contentPadding = PaddingValues(horizontal = 15.dp),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                    ) {
-                        item {
-                            FilterPill(
-                                text = stringResource(R.string.vocabulary_filter_all),
-                                selected = category == null,
-                                onClick = { category = null },
-                            )
-                        }
-                        items(categories) { name ->
-                            FilterPill(
-                                text = name.replaceFirstChar { it.uppercase() },
-                                selected = category == name,
-                                onClick = { category = name },
-                            )
-                        }
+                        FilterPill(
+                            text = if (category == null) {
+                                stringResource(R.string.vocabulary_category_title)
+                            } else {
+                                category!!.replaceFirstChar { it.uppercase() }
+                            },
+                            selected = category != null,
+                            onClick = { showCategorySheet = true },
+                            icon = Icons.Default.FilterList,
+                        )
                     }
                 }
             }
@@ -187,6 +184,72 @@ fun VocabularyListScreen(
                 }
             }
         }
+        if (showCategorySheet) {
+            ModalBottomSheet(onDismissRequest = { showCategorySheet = false }) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp)
+                        .padding(bottom = 24.dp),
+                ) {
+                    Text(
+                        text = stringResource(R.string.vocabulary_category_title),
+                        fontSize = 18.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = TextDark,
+                        modifier = Modifier.padding(bottom = 8.dp),
+                    )
+                    CategoryRow(
+                        title = stringResource(R.string.vocabulary_category_all),
+                        selected = category == null,
+                        onClick = {
+                            category = null
+                            showCategorySheet = false
+                        },
+                    )
+                    categories.forEach { name ->
+                        CategoryRow(
+                            title = name.replaceFirstChar { it.uppercase() },
+                            selected = category == name,
+                            onClick = {
+                                category = name
+                                showCategorySheet = false
+                            },
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun CategoryRow(
+    title: String,
+    selected: Boolean,
+    onClick: () -> Unit,
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onClick)
+            .padding(vertical = 14.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(
+            text = title,
+            fontSize = 16.sp,
+            fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal,
+            color = if (selected) AccentBlue else TextDark,
+            modifier = Modifier.weight(1f),
+        )
+        if (selected) {
+            Icon(
+                imageVector = Icons.Default.Check,
+                contentDescription = null,
+                tint = AccentBlue,
+            )
+        }
     }
 }
 
@@ -195,8 +258,10 @@ private fun FilterPill(
     text: String,
     selected: Boolean,
     onClick: () -> Unit,
+    icon: ImageVector? = null,
 ) {
     val shape = RoundedCornerShape(50)
+    val contentColor = if (selected) Color.White else TextMuted
     Box(
         modifier = Modifier
             .clip(shape)
@@ -205,11 +270,22 @@ private fun FilterPill(
             .clickable(onClick = onClick)
             .padding(horizontal = 18.dp, vertical = 8.dp),
     ) {
-        Text(
-            text = text,
-            fontSize = 14.sp,
-            fontWeight = FontWeight.SemiBold,
-            color = if (selected) Color.White else TextMuted,
-        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            if (icon != null) {
+                Icon(
+                    imageVector = icon,
+                    contentDescription = null,
+                    tint = contentColor,
+                    modifier = Modifier.size(16.dp),
+                )
+                Spacer(modifier = Modifier.width(6.dp))
+            }
+            Text(
+                text = text,
+                fontSize = 14.sp,
+                fontWeight = FontWeight.SemiBold,
+                color = contentColor,
+            )
+        }
     }
 }
