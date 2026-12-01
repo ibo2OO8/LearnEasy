@@ -9,8 +9,9 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
@@ -28,7 +29,7 @@ import com.ibrohimapk3.learneasy.presentation.ui.theme.SkyAccent
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SlateBorder
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SlateMuted
 
-/** Таблетка-фильтр: выбранная подсвечена синим, необязательная иконка слева. */
+/** Таблетка с текстом: выбранная подсвечена синим, необязательная иконка слева. */
 @Composable
 fun FilterPill(
     text: String,
@@ -66,5 +67,31 @@ fun FilterPill(
                 color = contentColor,
             )
         }
+    }
+}
+
+/** Круглая кнопка только с иконкой, того же размера, что и таблетки. */
+@Composable
+fun FilterIconPill(
+    icon: ImageVector,
+    selected: Boolean,
+    onClick: () -> Unit,
+    contentDescription: String? = null,
+) {
+    Box(
+        modifier = Modifier
+            .size(40.dp)
+            .clip(CircleShape)
+            .background(if (selected) SkyAccent else Color.White)
+            .border(1.dp, if (selected) SkyAccent else SlateBorder, CircleShape)
+            .clickable(onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = contentDescription,
+            tint = if (selected) Color.White else SlateMuted,
+            modifier = Modifier.size(20.dp),
+        )
     }
 }

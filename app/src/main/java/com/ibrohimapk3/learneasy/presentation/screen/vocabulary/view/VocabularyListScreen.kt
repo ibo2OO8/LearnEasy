@@ -83,6 +83,7 @@ fun VocabularyListScreen(
                         onAllClick = { showFavoritesOnly = false },
                         onFavoritesClick = { showFavoritesOnly = true },
                         onCategoryClick = { showCategorySheet = true },
+                        onClearCategory = { category = null },
                     )
                 }
             }
