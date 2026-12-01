@@ -45,6 +45,10 @@ fun LevelQuizComponent(
     val progressIndex by viewModel.progress.collectAsState()
     val showResult by viewModel.showResult.collectAsState()
     val isPassed by viewModel.isPassed.collectAsState()
+    val passedLevel by viewModel.passedLevel.collectAsState()
+
+    // Уровень, который покажем в результате: текущий если пройден, иначе последний пройденный
+    val resultLevel = if (isPassed) level else (passedLevel ?: "a1")
 
     var levelEnd by remember { mutableStateOf(0) }
 
@@ -110,6 +114,14 @@ fun LevelQuizComponent(
                     Spacer(modifier = Modifier.height(12.dp))
 
                     Text(
+                        text = stringResource(R.string.quiz_your_level, resultLevel.uppercase()),
+                        fontSize = 18.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+
+                    Spacer(modifier = Modifier.height(8.dp))
+
+                    Text(
                         text = if (isPassed) {
                             stringResource(R.string.quiz_passed_message)
                         } else {
@@ -145,9 +157,15 @@ fun LevelQuizComponent(
                 if (showResult) {
                     if (isPassed) {
                         viewModel.continueToNextLevel()
-                        if (levelEnd == 3) nextScreen(OnBoardingComponents.GetName)
+                        if (levelEnd == 3) {
+                            // Прошёл последний уровень — сохраняем результат и выходим
+                            viewModel.saveResultLevel()
+                            nextScreen(OnBoardingComponents.GetName)
+                        }
                         levelEnd++
                     } else {
+                        // Не прошёл — сохраняем последний пройденный уровень (или A1)
+                        viewModel.saveResultLevel()
                         nextScreen(OnBoardingComponents.GetName)
                     }
                     selected = null

@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ibrohimapk3.learneasy.domain.entity.LevelQuizModel
 import com.ibrohimapk3.learneasy.domain.usecase.quiz.LevelQuizUseCase
+import com.ibrohimapk3.learneasy.domain.usecase.saveLevel.SaveLevelUseCase
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -13,6 +14,7 @@ import kotlinx.coroutines.withContext
 
 class LevelQuizViewModel(
     private val getAllItemUseCase: LevelQuizUseCase,
+    private val saveLevelUseCase: SaveLevelUseCase,
 ) : ViewModel() {
 
     private val _list = MutableStateFlow<List<LevelQuizModel>>(emptyList())
@@ -29,6 +31,10 @@ class LevelQuizViewModel(
     val showResult = _showResult.asStateFlow()
     private val _isPassed = MutableStateFlow(false)
     val isPassed = _isPassed.asStateFlow()
+
+    // Последний уровень, который пользователь прошёл. null = ни один не пройден (значит A1).
+    private val _passedLevel = MutableStateFlow<String?>(null)
+    val passedLevel = _passedLevel.asStateFlow()
 
     private val requiredAnswers = 2
 
@@ -71,6 +77,9 @@ class LevelQuizViewModel(
     fun continueToNextLevel() {
         if (!_isPassed.value) return
 
+        // Текущий уровень пройден, запоминаем его до перехода на следующий
+        _passedLevel.value = _level.value
+
         val nextLevel = when (_level.value) {
             "a1" -> "a2"
             "a2" -> "b1"
@@ -81,6 +90,14 @@ class LevelQuizViewModel(
         _level.value = nextLevel
         resetQuiz()
         loadData()
+    }
+
+    /** Сохраняет итоговый уровень, который увидит приложение. Вызывать перед выходом из теста. */
+    fun saveResultLevel() {
+        val result = _passedLevel.value ?: "a1"
+        viewModelScope.launch {
+            saveLevelUseCase.saveLevel(result.uppercase())
+        }
     }
 
     private fun resetQuiz() {

@@ -75,7 +75,7 @@ val appModule = module {
 
     single<LevelQuizRepository> { LevelQuizRepositoryImpl(androidContext()) }
     factory { LevelQuizUseCase(get()) }
-    viewModel { LevelQuizViewModel(get()) }
+    viewModel { LevelQuizViewModel(get(), get()) }
 
     single<LevelRepository> { LevelRepositoryImpl(get()) }
     factory { GetLevelUseCase(get()) }
