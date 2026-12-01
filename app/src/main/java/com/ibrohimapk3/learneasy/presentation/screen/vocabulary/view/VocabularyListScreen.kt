@@ -8,15 +8,15 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.FilterList
@@ -28,27 +28,27 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.domain.entity.favoriteKey
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.view.component.WordCard
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.viewmodel.VocabularyViewModel
 import com.ibrohimapk3.learneasy.presentation.tts.rememberTextToSpeech
 import org.koin.androidx.compose.koinViewModel
-import androidx.compose.ui.res.stringResource
-import com.ibrohimapk3.learneasy.R
 
 private val TextDark = Color(0xFF1E293B)
 private val TextMuted = Color(0xFF64748B)
@@ -74,10 +74,10 @@ fun VocabularyListScreen(
     val categories = vmList.value.map { it.category }.filter { it.isNotBlank() }.distinct().sorted()
     val list = vmList.value.filter { word ->
         (!showFavoritesOnly || word.favoriteKey in favoriteKeys) &&
-            (category == null || word.category == category) &&
-            (searchText.isEmpty() ||
-                word.english.contains(searchText, ignoreCase = true) ||
-                word.translation.contains(searchText, ignoreCase = true))
+                (category == null || word.category == category) &&
+                (searchText.isEmpty() ||
+                        word.english.contains(searchText, ignoreCase = true) ||
+                        word.translation.contains(searchText, ignoreCase = true))
     }
     val speak = rememberTextToSpeech()
     Column(modifier = modifier.fillMaxSize()) {
@@ -90,10 +90,16 @@ fun VocabularyListScreen(
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             item {
-                Column(modifier = Modifier.fillMaxWidth().padding(top = 5.dp)) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 5.dp)
+                ) {
                     Box(modifier = Modifier.fillMaxWidth()) {
                         Text(
-                            modifier = Modifier.padding(start = 15.dp).align(Alignment.CenterStart),
+                            modifier = Modifier
+                                .padding(start = 15.dp)
+                                .align(Alignment.CenterStart),
                             text = stringResource(R.string.vocabulary_level_header, level),
                             fontSize = 22.sp,
                             fontWeight = FontWeight.Bold,
@@ -174,7 +180,9 @@ fun VocabularyListScreen(
             if (list.isEmpty() && (searchText.isNotEmpty() || showFavoritesOnly || category != null)) {
                 item {
                     Text(
-                        modifier = Modifier.fillMaxWidth().padding(24.dp),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(24.dp),
                         text = stringResource(
                             if (showFavoritesOnly) R.string.vocabulary_favorites_empty
                             else R.string.vocabulary_search_empty
@@ -185,12 +193,16 @@ fun VocabularyListScreen(
             }
         }
         if (showCategorySheet) {
-            ModalBottomSheet(onDismissRequest = { showCategorySheet = false }) {
+            ModalBottomSheet(
+                onDismissRequest = { showCategorySheet = false },
+                containerColor = Color.White
+            ) {
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(horizontal = 16.dp)
-                        .padding(bottom = 24.dp),
+                        .padding(bottom = 24.dp)
+                        .background(Color.White),
                 ) {
                     Text(
                         text = stringResource(R.string.vocabulary_category_title),

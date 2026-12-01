@@ -19,9 +19,7 @@ import org.koin.androidx.viewmodel.ext.android.viewModel
 
 class MainActivity : ComponentActivity() {
     private val vm: MainActivityViewModel by viewModel()
-
     override fun onCreate(savedInstanceState: Bundle?) {
-        // Должно быть до super.onCreate: системный сплэш висит, пока настройки не прочитаны
         val splash = installSplashScreen()
         super.onCreate(savedInstanceState)
         splash.setKeepOnScreenCondition { !vm.isReady.value }
@@ -32,7 +30,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             val language by vm.language.collectAsStateWithLifecycle()
 
-            // Язык применяется прямо в Compose: activity не пересоздаётся, экран не мигает
+
             ProvideAppLanguage(language) {
                 LearnEasyTheme {
 
@@ -46,7 +44,7 @@ class MainActivity : ComponentActivity() {
                         containerColor = Color.White
                     ) { innerPadding ->
                         if (!isReady) {
-                            // Настройки ещё читаются: показываем пустой белый экран
+
                             return@Scaffold
                         }
                         if (needsLanguage) {
