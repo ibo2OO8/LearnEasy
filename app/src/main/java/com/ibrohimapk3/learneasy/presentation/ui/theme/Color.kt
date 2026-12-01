@@ -27,4 +27,11 @@ val BgCardBlue = Color(0xFFDCE8FF)
 
 val FormulaColor = Color(0xFFD5CCFC)
 
+// Vocabulary / search / filters (slate palette + sky accent)
+val SlateText = Color(0xFF1E293B)
+val SlateMuted = Color(0xFF64748B)
+val SlateHint = Color(0xFF94A3B8)
+val SlateBorder = Color(0xFFE2E8F0)
+val SkyAccent = Color(0xFF0284C7)
+
 
