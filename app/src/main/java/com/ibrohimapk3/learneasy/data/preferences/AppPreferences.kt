@@ -34,7 +34,7 @@ class AppPreferences(context: Context) {
         dataStore.edit { it[LEVEL] = level }
     }
 
-    suspend fun getLevel(): String = dataStore.data.first()[LEVEL] ?: "a1"
+    suspend fun getLevel(): String = dataStore.data.first()[LEVEL] ?: "A1"
 
     suspend fun saveName(name: String) {
         dataStore.edit { it[USER_NAME] = name }

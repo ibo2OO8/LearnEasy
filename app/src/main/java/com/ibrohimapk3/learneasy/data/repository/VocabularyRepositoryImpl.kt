@@ -14,7 +14,7 @@ class VocabularyRepositoryImpl(
     private val languageRepository: LanguageRepository,
 ) : VocabularyRepository {
     fun loadItems(context: Context , level:String): List<VocabularyJsonModel> {
-        val id = when (level) {
+        val id = when (level.uppercase()) {
             "A1" -> R.raw.english_a1_vocabulary
             "A2" -> R.raw.english_a2_vocabulary
             "B1" -> R.raw.english_b1_vocabulary
