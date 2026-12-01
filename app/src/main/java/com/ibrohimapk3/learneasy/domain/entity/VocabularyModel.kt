@@ -6,6 +6,7 @@ data class VocabularyModel(
     val translation: String,
     var level: String,
     val example: String,
+    val category: String = "",
 )
 
 /** Stable key for favorites: level + id, e.g. "A2:17". */

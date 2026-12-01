@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -61,9 +62,12 @@ fun VocabularyListScreen(
     val favoriteKeys = viewModel.favoriteWordKeys.collectAsState().value
     var showFavoritesOnly by remember { mutableStateOf(false) }
     var query by remember { mutableStateOf("") }
+    var category by remember { mutableStateOf<String?>(null) }
     val searchText = query.trim()
+    val categories = vmList.value.map { it.category }.filter { it.isNotBlank() }.distinct().sorted()
     val list = vmList.value.filter { word ->
         (!showFavoritesOnly || word.favoriteKey in favoriteKeys) &&
+            (category == null || word.category == category) &&
             (searchText.isEmpty() ||
                 word.english.contains(searchText, ignoreCase = true) ||
                 word.translation.contains(searchText, ignoreCase = true))
@@ -137,6 +141,26 @@ fun VocabularyListScreen(
                             onClick = { showFavoritesOnly = true },
                         )
                     }
+                    LazyRow(
+                        modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
+                        contentPadding = PaddingValues(horizontal = 15.dp),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    ) {
+                        item {
+                            FilterPill(
+                                text = stringResource(R.string.vocabulary_filter_all),
+                                selected = category == null,
+                                onClick = { category = null },
+                            )
+                        }
+                        items(categories) { name ->
+                            FilterPill(
+                                text = name.replaceFirstChar { it.uppercase() },
+                                selected = category == name,
+                                onClick = { category = name },
+                            )
+                        }
+                    }
                 }
             }
             items(
@@ -150,13 +174,13 @@ fun VocabularyListScreen(
                     onFavoriteClick = viewModel::toggleFavorite,
                 )
             }
-            if (list.isEmpty() && (searchText.isNotEmpty() || showFavoritesOnly)) {
+            if (list.isEmpty() && (searchText.isNotEmpty() || showFavoritesOnly || category != null)) {
                 item {
                     Text(
                         modifier = Modifier.fillMaxWidth().padding(24.dp),
                         text = stringResource(
-                            if (searchText.isNotEmpty()) R.string.vocabulary_search_empty
-                            else R.string.vocabulary_favorites_empty
+                            if (showFavoritesOnly) R.string.vocabulary_favorites_empty
+                            else R.string.vocabulary_search_empty
                         ),
                         color = TextMuted,
                     )

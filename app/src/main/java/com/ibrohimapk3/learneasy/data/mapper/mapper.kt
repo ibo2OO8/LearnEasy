@@ -21,6 +21,7 @@ fun VocabularyJsonModel.toDomain(languageCode: String?) = VocabularyModel(
     },
     level = level,
     example = example,
+    category = category,
 )
 
 fun GrammarJsonModel.toDomain() = GrammarModel(
