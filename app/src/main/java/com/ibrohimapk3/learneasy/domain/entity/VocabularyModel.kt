@@ -7,6 +7,8 @@ data class VocabularyModel(
     var level: String,
     val example: String,
     val category: String = "",
+    /** Перевод примера на язык интерфейса; пусто, если перевода нет. */
+    val exampleTranslation: String = "",
 )
 
 /** Stable key for favorites: level + id, e.g. "A2:17". */

@@ -23,6 +23,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -60,10 +61,26 @@ fun WordCard(
                 )
                 Spacer(modifier = Modifier.height(4.dp))
                 Text(
-                    text = "${word.translation} (${word.example})",
+                    text = word.translation,
                     fontSize = 15.sp,
                     color = Color(0xFF64748B)
                 )
+                if (word.example.isNotBlank()) {
+                    Spacer(modifier = Modifier.height(4.dp))
+                    Text(
+                        text = word.example,
+                        fontSize = 13.sp,
+                        fontStyle = FontStyle.Italic,
+                        color = Color(0xFF94A3B8)
+                    )
+                }
+                if (word.exampleTranslation.isNotBlank()) {
+                    Text(
+                        text = word.exampleTranslation,
+                        fontSize = 13.sp,
+                        color = Color(0xFF94A3B8)
+                    )
+                }
             }
 
             Row(verticalAlignment = Alignment.CenterVertically) {

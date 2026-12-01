@@ -46,6 +46,7 @@ import org.koin.dsl.module
 import com.ibrohimapk3.learneasy.data.repository.LanguageRepositoryImpl
 import com.ibrohimapk3.learneasy.domain.repository.LanguageRepository
 import com.ibrohimapk3.learneasy.domain.usecase.saveLanguage.GetLanguageUseCase
+import com.ibrohimapk3.learneasy.domain.usecase.saveLanguage.ObserveLanguageUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.saveLanguage.SaveLanguageUseCase
 import com.ibrohimapk3.learneasy.data.repository.StreakRepositoryImpl
 import com.ibrohimapk3.learneasy.domain.repository.StreakRepository
@@ -64,7 +65,7 @@ val appModule = module {
     viewModel { HomeScreenViewModel(get(), get(), get(), get()) }
     single<VocabularyRepository> { VocabularyRepositoryImpl(androidContext(), get()) }
     factory { GetAllIVocabularyUseCase(get()) }
-    viewModel { VocabularyViewModel(get(), get(), get()) }
+    viewModel { VocabularyViewModel(get(), get(), get(), get()) }
 
     single<GrammarRepository> { GrammarRepositoryImpl(androidContext()) }
     factory { GetAllItemUseCase(get()) }
@@ -89,6 +90,7 @@ val appModule = module {
 
     single<LanguageRepository> { LanguageRepositoryImpl(get()) }
     factory { GetLanguageUseCase(get()) }
+    factory { ObserveLanguageUseCase(get()) }
     factory { SaveLanguageUseCase(get()) }
 
     single<StreakRepository> { StreakRepositoryImpl(get()) }

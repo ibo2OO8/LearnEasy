@@ -10,5 +10,6 @@ data class VocabularyJsonModel(
     var level: String,
     var category: String,
     var example: String,
-    var tajik: String? = null
+    var tajik: String? = null,
+    var tajikExample: String? = null
 )

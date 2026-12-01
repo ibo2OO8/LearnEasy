@@ -9,7 +9,9 @@ import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import androidx.datastore.preferences.SharedPreferencesMigration
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
 
 private const val PREFERENCES_NAME = "app_preferences"
 
@@ -47,6 +49,9 @@ class AppPreferences(context: Context) {
     }
 
     suspend fun getLanguage(): String? = dataStore.data.first()[APP_LANGUAGE]
+
+    /** Поток языка: эмитит новое значение при каждом сохранении. */
+    fun observeLanguage(): Flow<String?> = dataStore.data.map { it[APP_LANGUAGE] }
 
     suspend fun saveStreak(count: Int, lastDate: String) {
         dataStore.edit {

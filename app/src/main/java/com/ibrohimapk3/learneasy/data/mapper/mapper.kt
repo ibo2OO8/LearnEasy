@@ -22,6 +22,11 @@ fun VocabularyJsonModel.toDomain(languageCode: String?) = VocabularyModel(
     level = level,
     example = example,
     category = category,
+    exampleTranslation = if (languageCode == AppLanguage.TAJIK.code) {
+        tajikExample?.takeIf { it.isNotBlank() } ?: ""
+    } else {
+        ""
+    },
 )
 
 fun GrammarJsonModel.toDomain() = GrammarModel(
