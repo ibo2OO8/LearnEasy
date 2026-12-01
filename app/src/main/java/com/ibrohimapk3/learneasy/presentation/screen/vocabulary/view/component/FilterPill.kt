@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Icon
@@ -20,6 +21,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SkyAccent
@@ -38,6 +40,7 @@ fun FilterPill(
     val contentColor = if (selected) Color.White else SlateMuted
     Box(
         modifier = Modifier
+            .widthIn(max = 180.dp)
             .clip(shape)
             .background(if (selected) SkyAccent else Color.White)
             .border(1.dp, if (selected) SkyAccent else SlateBorder, shape)
@@ -58,6 +61,8 @@ fun FilterPill(
                 text = text,
                 fontSize = 14.sp,
                 fontWeight = FontWeight.SemiBold,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
                 color = contentColor,
             )
         }
