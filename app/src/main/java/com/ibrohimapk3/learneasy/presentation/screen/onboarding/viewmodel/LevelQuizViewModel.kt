@@ -30,7 +30,7 @@ class LevelQuizViewModel(
     private val _isPassed = MutableStateFlow(false)
     val isPassed = _isPassed.asStateFlow()
 
-    private val requiredAnswers = 2
+    private val requiredAnswers = 3
 
     init {
         loadData()
