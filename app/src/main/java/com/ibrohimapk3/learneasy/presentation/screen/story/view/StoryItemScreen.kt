@@ -29,16 +29,16 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.presentation.screen.story.viewmodel.StoryItemViewModel
 import com.ibrohimapk3.learneasy.presentation.ui.theme.BgCardBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.TextH4
 import org.koin.androidx.compose.koinViewModel
-import androidx.compose.ui.res.stringResource
-import com.ibrohimapk3.learneasy.R
 
 @Composable
 fun StoryItemScreen(
@@ -90,8 +90,6 @@ fun StoryItemScreen(
                     .padding(start = 16.dp, end = 16.dp, bottom = 24.dp),
                 verticalArrangement = Arrangement.spacedBy(16.dp)
             ) {
-                LevelBadge(level = item.level)
-
                 Text(
                     text = item.title,
                     fontSize = 28.sp,
