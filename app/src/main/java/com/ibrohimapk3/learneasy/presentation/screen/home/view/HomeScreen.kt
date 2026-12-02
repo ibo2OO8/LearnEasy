@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.AutoStories
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Rule
 import androidx.compose.material.icons.filled.SortByAlpha
 import androidx.compose.material.icons.filled.SportsEsports
@@ -47,12 +48,14 @@ fun HomeScreen(
     onGrammarClick: () -> Unit,
     onGamesClick: () -> Unit,
     onSettingsClick: () -> Unit,
+    onReviewClick: () -> Unit,
     modifier: Modifier = Modifier,
     vm: HomeScreenViewModel = koinViewModel(),
 ) {
     val level by vm.level.collectAsState()
     val userName by vm.userName.collectAsState()
     val streak by vm.streak.collectAsState()
+    val reviewCount by vm.reviewCount.collectAsState()
 
     Column(
         modifier = modifier
@@ -78,6 +81,20 @@ fun HomeScreen(
         }
 
         StreakCard(streak = streak)
+
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            MenuButtonCard(
+                label = stringResource(R.string.menu_review_count, reviewCount),
+                icon = Icons.Default.Refresh,
+                backgroundColor = SecondaryBlue,
+                contentColor = Color.White,
+                onClick = onReviewClick,
+                modifier = Modifier.weight(1f)
+            )
+        }
 
         Row(
             modifier = Modifier.fillMaxWidth(),

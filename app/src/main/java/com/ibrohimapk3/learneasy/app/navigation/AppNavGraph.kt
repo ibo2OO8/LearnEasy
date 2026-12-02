@@ -71,6 +71,8 @@ fun AppNavGraph(
                     navController.navigateReplacing("word_translation")
                 }, onStoriesClick = {
                     navController.navigateReplacing("stories")
+                }, onReviewClick = {
+                    navController.navigateReplacing("review")
                 }, modifier = modifier
             )
         }

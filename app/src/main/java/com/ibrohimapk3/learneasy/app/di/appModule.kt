@@ -68,7 +68,7 @@ val appModule = module {
     factory { IsCompletedUseCase(get()) }
     viewModel { MainActivityViewModel(get(), get(), get()) }
 
-    viewModel { HomeScreenViewModel(get(), get(), get(), get()) }
+    viewModel { HomeScreenViewModel(get(), get(), get(), get(), get(), get()) }
     single<VocabularyRepository> { VocabularyRepositoryImpl(androidContext(), get()) }
     factory { GetAllIVocabularyUseCase(get()) }
     viewModel { VocabularyViewModel(get(), get(), get()) }
