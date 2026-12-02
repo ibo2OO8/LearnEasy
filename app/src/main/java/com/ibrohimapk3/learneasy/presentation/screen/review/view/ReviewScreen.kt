@@ -13,12 +13,16 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -28,7 +32,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -36,7 +42,6 @@ import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.domain.entity.ReviewDirection
 import com.ibrohimapk3.learneasy.presentation.core.component.CustomIndicator
 import com.ibrohimapk3.learneasy.presentation.core.component.NavigationBtn
-import com.ibrohimapk3.learneasy.presentation.core.component.QuizOptionList
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.review.viewmodel.ReviewItem
 import com.ibrohimapk3.learneasy.presentation.screen.review.viewmodel.ReviewViewModel
@@ -90,13 +95,13 @@ fun ReviewScreen(
                 ReviewQuestion(
                     item = item,
                     direction = state.direction,
-                    selectedOption = state.selectedOption,
+                    input = state.input,
                     isChecked = state.isChecked,
                     isCorrect = state.isCorrect,
                     finished = state.finished,
                     total = state.total,
                     onSpeak = { speak(item.word.english) },
-                    onSelect = viewModel::select,
+                    onInputChange = viewModel::onInputChange,
                     onCheck = viewModel::check,
                     onNext = viewModel::next,
                 )
@@ -109,13 +114,13 @@ fun ReviewScreen(
 private fun ReviewQuestion(
     item: ReviewItem,
     direction: ReviewDirection,
-    selectedOption: String?,
+    input: String,
     isChecked: Boolean,
     isCorrect: Boolean,
     finished: Int,
     total: Int,
     onSpeak: () -> Unit,
-    onSelect: (String) -> Unit,
+    onInputChange: (String) -> Unit,
     onCheck: () -> Unit,
     onNext: () -> Unit,
 ) {
@@ -180,11 +185,23 @@ private fun ReviewQuestion(
 
         Spacer(Modifier.height(25.dp))
 
-        QuizOptionList(
-            options = item.options,
-            selectedOption = selectedOption,
-            onOptionSelected = onSelect,
+        OutlinedTextField(
+            value = input,
+            onValueChange = onInputChange,
+            modifier = Modifier.fillMaxWidth(),
             enabled = !isChecked,
+            singleLine = true,
+            label = { Text(stringResource(R.string.review_type_answer)) },
+            shape = RoundedCornerShape(14.dp),
+            textStyle = TextStyle(fontSize = 18.sp, color = TitleColor),
+            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
+            keyboardActions = KeyboardActions(onDone = { onCheck() }),
+            colors = OutlinedTextFieldDefaults.colors(
+                focusedBorderColor = PrimaryBlue,
+                focusedLabelColor = PrimaryBlue,
+                cursorColor = PrimaryBlue,
+                unfocusedBorderColor = PrimaryBlue.copy(alpha = 0.3f),
+            ),
         )
 
         Spacer(Modifier.height(16.dp))
@@ -194,7 +211,7 @@ private fun ReviewQuestion(
                 text = if (isCorrect) {
                     stringResource(R.string.review_correct)
                 } else {
-                    stringResource(R.string.review_wrong, item.correctOption)
+                    stringResource(R.string.review_wrong, item.correctAnswer)
                 },
                 fontSize = 18.sp,
                 fontWeight = FontWeight.Bold,

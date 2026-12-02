@@ -10,6 +10,7 @@ import com.ibrohimapk3.learneasy.domain.entity.favoriteKey
 import com.ibrohimapk3.learneasy.domain.repository.FavoritesRepository
 import com.ibrohimapk3.learneasy.domain.repository.ReviewSettingsRepository
 import com.ibrohimapk3.learneasy.domain.repository.VocabularyRepository
+import com.ibrohimapk3.learneasy.domain.review.AnswerChecker
 import com.ibrohimapk3.learneasy.domain.usecase.review.AnswerReviewCardUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.review.GetPracticeQueueUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.review.GetReviewQueueUseCase
@@ -20,22 +21,19 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 
-/**
- * Вопрос в сессии: слово, четыре варианта ответа и правильный.
- * Направление задаёт, что является ответом: перевод или английское слово.
- */
+/** Вопрос в сессии: слово и правильный ответ. Направление задаёт, что нужно написать. */
 data class ReviewItem(
     val card: ReviewCard,
     val word: VocabularyModel,
-    val options: List<String>,
-    val correctOption: String,
+    val correctAnswer: String,
 )
 
 data class ReviewUiState(
     val isLoading: Boolean = true,
     val current: ReviewItem? = null,
     val direction: ReviewDirection = ReviewDirection.EN_TO_RU,
-    val selectedOption: String? = null,
+    /** Что пользователь напечатал. */
+    val input: String = "",
     /** Ответ уже проверен, показываем результат и кнопку «Дальше». */
     val isChecked: Boolean = false,
     val isCorrect: Boolean = false,
@@ -118,49 +116,31 @@ class ReviewViewModel(
 
     private suspend fun toItems(cards: List<ReviewCard>, direction: ReviewDirection): List<ReviewItem> {
         // Ключ вида "A2:17": нужный уровень берём из ключа
-        val levelWords = cards
+        val words = cards
             .map { it.wordKey.substringBefore(':') }
             .distinct()
             .flatMap { vocabularyRepository.getAllItem(it) }
-        val words = levelWords.associateBy { it.favoriteKey }
+            .associateBy { it.favoriteKey }
 
         return cards.mapNotNull { card ->
             val word = words[card.wordKey] ?: return@mapNotNull null
-            val correct = answerOf(word, direction)
-            // Неверные варианты берём из других слов того же набора, без повторов
-            val distractors = levelWords
-                .asSequence()
-                .filter { it.favoriteKey != word.favoriteKey }
-                .map { answerOf(it, direction) }
-                .filter { it != correct }
-                .distinct()
-                .toList()
-                .shuffled()
-                .take(OPTIONS_COUNT - 1)
-
-            ReviewItem(
-                card = card,
-                word = word,
-                options = (distractors + correct).shuffled(),
-                correctOption = correct,
-            )
+            ReviewItem(card = card, word = word, correctAnswer = answerOf(word, direction))
         }
     }
 
-    fun select(option: String) {
+    fun onInputChange(text: String) {
         val state = _uiState.value
         if (state.isChecked) return
-        _uiState.value = state.copy(selectedOption = option)
+        _uiState.value = state.copy(input = text)
     }
 
-    /** Проверяет выбранный вариант и сохраняет оценку: верно → «Хорошо», неверно → «Снова». */
+    /** Проверяет ответ и сохраняет оценку: верно → «Хорошо», неверно → «Снова». */
     fun check() {
         val state = _uiState.value
         val item = queue.firstOrNull() ?: return
-        val selected = state.selectedOption ?: return
-        if (state.isChecked || isChecking) return
+        if (state.isChecked || isChecking || state.input.isBlank()) return
 
-        val correct = selected == item.correctOption
+        val correct = AnswerChecker.isCorrect(state.input, item.correctAnswer)
         isChecking = true
         viewModelScope.launch {
             try {
@@ -194,7 +174,7 @@ class ReviewViewModel(
 
         _uiState.value = state.copy(
             current = queue.firstOrNull(),
-            selectedOption = null,
+            input = "",
             isChecked = false,
             isCorrect = false,
             isSessionDone = queue.isEmpty(),
@@ -205,8 +185,4 @@ class ReviewViewModel(
         if (direction == ReviewDirection.EN_TO_RU) word.translation else word.english
 
     private fun today(): Long = LocalDate.now().toEpochDay()
-
-    private companion object {
-        const val OPTIONS_COUNT = 4
-    }
 }
