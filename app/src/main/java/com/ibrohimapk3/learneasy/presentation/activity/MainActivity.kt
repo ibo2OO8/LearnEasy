@@ -37,14 +37,12 @@ class MainActivity : ComponentActivity() {
                     val isCompleted by vm.isCompleted.collectAsStateWithLifecycle()
                     val isReady by vm.isReady.collectAsStateWithLifecycle()
 
-                    // Выбор языка показываем только при первом запуске, до онбординга
                     val needsLanguage = !isCompleted && language == null
 
                     Scaffold(
                         containerColor = Color.White
                     ) { innerPadding ->
                         if (!isReady) {
-
                             return@Scaffold
                         }
                         if (needsLanguage) {

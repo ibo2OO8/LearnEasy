@@ -11,6 +11,5 @@ data class VocabularyModel(
     val exampleTranslation: String = "",
 )
 
-/** Stable key for favorites: level + id, e.g. "A2:17". */
 val VocabularyModel.favoriteKey: String
     get() = "${level.uppercase()}:$id"

@@ -40,11 +40,8 @@ class VocabularyViewModel(
     )
 
     init {
-        // Список грузится при старте и заново при каждой смене языка — без перезапуска экрана
         viewModelScope.launch {
-            observeLanguageUseCase()
-                .distinctUntilChanged()
-                .collectLatest { loadData() }
+            observeLanguageUseCase().distinctUntilChanged().collectLatest { loadData() }
         }
     }
 
