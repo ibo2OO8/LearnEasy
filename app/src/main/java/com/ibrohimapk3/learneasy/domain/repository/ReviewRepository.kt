@@ -11,8 +11,5 @@ interface ReviewRepository {
      */
     suspend fun getQueue(favoriteKeys: Set<String>, today: Long, sessionSize: Int): List<ReviewCard>
 
-    /** Все карточки избранных слов, включая ещё не начатые, без фильтра по дате. */
-    suspend fun getAll(favoriteKeys: Set<String>): List<ReviewCard>
-
     suspend fun save(card: ReviewCard)
 }

@@ -181,8 +181,8 @@ fun SettingsScreen(
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(20.dp),
-                colors = CardDefaults.cardColors(containerColor = ThirdlyBlue),
-                border = BorderStroke(1.dp, PrimaryBlue.copy(alpha = 0.3f)),
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                border = BorderStroke(1.dp, BgCardBlue),
                 elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
             ) {
                 Column(

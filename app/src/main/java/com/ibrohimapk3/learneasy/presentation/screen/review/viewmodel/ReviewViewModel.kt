@@ -12,7 +12,6 @@ import com.ibrohimapk3.learneasy.domain.repository.ReviewSettingsRepository
 import com.ibrohimapk3.learneasy.domain.repository.VocabularyRepository
 import com.ibrohimapk3.learneasy.domain.review.AnswerChecker
 import com.ibrohimapk3.learneasy.domain.usecase.review.AnswerReviewCardUseCase
-import com.ibrohimapk3.learneasy.domain.usecase.review.GetPracticeQueueUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.review.GetReviewQueueUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -41,7 +40,6 @@ data class ReviewUiState(
     val total: Int = 0,
     /** Сколько слов уже отвечены правильно. */
     val finished: Int = 0,
-    val correct: Int = 0,
     val isSessionDone: Boolean = false,
     val hasFavorites: Boolean = false,
 )
@@ -49,7 +47,6 @@ data class ReviewUiState(
 class ReviewViewModel(
     private val getReviewQueue: GetReviewQueueUseCase,
     private val answerReviewCard: AnswerReviewCardUseCase,
-    private val getPracticeQueue: GetPracticeQueueUseCase,
     private val favoritesRepository: FavoritesRepository,
     private val vocabularyRepository: VocabularyRepository,
     private val settingsRepository: ReviewSettingsRepository,
@@ -59,9 +56,6 @@ class ReviewViewModel(
     val uiState: StateFlow<ReviewUiState> = _uiState.asStateFlow()
 
     private val queue = ArrayDeque<ReviewItem>()
-
-    /** В режиме практики расписание и счётчик новых слов не меняются. */
-    private var isPractice = false
 
     /** Карточка после сохранения оценки, нужна для повторного показа при ошибке. */
     private var pendingCard: ReviewCard? = null
@@ -76,23 +70,6 @@ class ReviewViewModel(
             val favorites = favoritesRepository.favoriteWordKeys.first()
             val direction = settingsRepository.getDirection()
             val cards = getReviewQueue(favorites, today())
-            isPractice = false
-            startSession(
-                items = toItems(cards, direction),
-                hasFavorites = favorites.isNotEmpty(),
-                direction = direction,
-            )
-        }
-    }
-
-    /** Дополнительная практика: все избранные слова, без расписания и лимита. */
-    fun startPractice() {
-        viewModelScope.launch {
-            val favorites = favoritesRepository.favoriteWordKeys.first()
-            val direction = settingsRepository.getDirection()
-            val size = settingsRepository.getSessionSize()
-            val cards = getPracticeQueue(favorites).shuffled().take(size)
-            isPractice = true
             startSession(
                 items = toItems(cards, direction),
                 hasFavorites = favorites.isNotEmpty(),
@@ -145,11 +122,7 @@ class ReviewViewModel(
         isChecking = true
         viewModelScope.launch {
             try {
-                pendingCard = if (isPractice) {
-                    item.card
-                } else {
-                    answerReviewCard(item.card, if (correct) Grade.GOOD else Grade.AGAIN, today())
-                }
+                pendingCard = answerReviewCard(item.card, if (correct) Grade.GOOD else Grade.AGAIN, today())
             } finally {
                 isChecking = false
             }
@@ -159,7 +132,6 @@ class ReviewViewModel(
                 isChecked = true,
                 isCorrect = correct,
                 finished = if (correct) now.finished + 1 else now.finished,
-                correct = if (correct) now.correct + 1 else now.correct,
             )
         }
     }

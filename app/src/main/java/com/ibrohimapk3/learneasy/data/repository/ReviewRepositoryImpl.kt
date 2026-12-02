@@ -35,13 +35,6 @@ class ReviewRepositoryImpl(private val dao: ReviewCardDao) : ReviewRepository {
         return due + newCards
     }
 
-    override suspend fun getAll(favoriteKeys: Set<String>): List<ReviewCard> {
-        val stored = dao.getAll()
-            .filter { it.wordKey in favoriteKeys }
-            .associateBy { it.wordKey }
-        return favoriteKeys.map { key -> stored[key]?.toDomain() ?: ReviewCard(wordKey = key) }
-    }
-
     override suspend fun save(card: ReviewCard) {
         dao.upsert(card.toEntity())
     }

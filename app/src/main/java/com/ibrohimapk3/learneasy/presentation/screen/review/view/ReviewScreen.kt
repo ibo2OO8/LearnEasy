@@ -15,16 +15,14 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.Icon
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
@@ -63,6 +61,11 @@ fun ReviewScreen(
     val state by viewModel.uiState.collectAsState()
     val speak = rememberTextToSpeech()
 
+    // После последнего слова сразу возвращаемся на главный экран
+    LaunchedEffect(state.isSessionDone, state.total) {
+        if (state.isSessionDone && state.total > 0) onBack()
+    }
+
     Column(
         modifier = modifier
             .fillMaxSize()
@@ -81,15 +84,10 @@ fun ReviewScreen(
             state.isSessionDone && state.total == 0 -> EmptyReview(
                 hasFavorites = state.hasFavorites,
                 onBack = onBack,
-                onPractice = viewModel::startPractice,
             )
 
-            state.isSessionDone -> ReviewSummary(
-                total = state.total,
-                correct = state.correct,
-                onBack = onBack,
-                onPractice = viewModel::startPractice,
-            )
+            // Сессия закончилась: LaunchedEffect уже вернул на главный экран
+            state.isSessionDone -> Unit
 
             else -> state.current?.let { item ->
                 ReviewQuestion(
@@ -265,97 +263,9 @@ private fun ReviewQuestion(
 }
 
 @Composable
-private fun ReviewSummary(
-    total: Int,
-    correct: Int,
-    onBack: () -> Unit,
-    onPractice: () -> Unit,
-) {
-    val percentage = if (total > 0) correct * 100 / total else 0
-
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(24.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center,
-    ) {
-        Icon(
-            imageVector = Icons.Default.EmojiEvents,
-            contentDescription = null,
-            tint = PrimaryBlue,
-            modifier = Modifier.size(100.dp),
-        )
-
-        Spacer(Modifier.height(25.dp))
-
-        Text(
-            text = stringResource(R.string.review_done_title),
-            fontSize = 28.sp,
-            fontWeight = FontWeight.Bold,
-            color = TitleColor,
-        )
-
-        Spacer(Modifier.height(35.dp))
-
-        Card(
-            modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(24.dp),
-            colors = CardDefaults.cardColors(containerColor = CardBlue),
-        ) {
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(25.dp),
-                horizontalAlignment = Alignment.CenterHorizontally,
-            ) {
-                Text(
-                    text = "$correct / $total",
-                    fontSize = 42.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = PrimaryBlue,
-                )
-                Text(
-                    text = stringResource(R.string.game_correct_answers),
-                    color = Color(0xFF334155),
-                )
-
-                Spacer(Modifier.height(20.dp))
-
-                Text(
-                    text = "$percentage%",
-                    fontSize = 30.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = PrimaryBlue,
-                )
-                Text(
-                    text = stringResource(R.string.game_your_result),
-                    color = Color.Gray,
-                )
-            }
-        }
-
-        Spacer(Modifier.height(30.dp))
-
-        NavigationBtn(
-            text = stringResource(R.string.review_practice),
-            click = onPractice,
-        )
-
-        Spacer(Modifier.height(12.dp))
-
-        NavigationBtn(
-            text = stringResource(R.string.review_back),
-            click = onBack,
-        )
-    }
-}
-
-@Composable
 private fun EmptyReview(
     hasFavorites: Boolean,
     onBack: () -> Unit,
-    onPractice: () -> Unit,
 ) {
     Column(
         modifier = Modifier
@@ -374,14 +284,6 @@ private fun EmptyReview(
         )
 
         Spacer(Modifier.height(24.dp))
-
-        if (hasFavorites) {
-            NavigationBtn(
-                text = stringResource(R.string.review_practice),
-                click = onPractice,
-            )
-            Spacer(Modifier.height(12.dp))
-        }
 
         NavigationBtn(
             text = stringResource(R.string.review_back),
