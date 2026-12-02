@@ -32,7 +32,14 @@ class ReviewRepositoryImpl(private val dao: ReviewCardDao) : ReviewRepository {
             .map { ReviewCard(wordKey = it) }
             .toList()
 
-        return due + newCards
+        val queue = due + newCards
+        if (queue.isNotEmpty()) return queue
+
+        // Всё на сегодня пройдено: можно повторять избранные слова снова, без ограничений
+        return favoriteKeys
+            .shuffled()
+            .take(sessionSize)
+            .map { key -> stored[key]?.toDomain() ?: ReviewCard(wordKey = key) }
     }
 
     override suspend fun save(card: ReviewCard) {

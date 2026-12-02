@@ -81,10 +81,7 @@ fun ReviewScreen(
                 CircularProgressIndicator(color = Color(0xFF2878E8))
             }
 
-            state.isSessionDone && state.total == 0 -> EmptyReview(
-                hasFavorites = state.hasFavorites,
-                onBack = onBack,
-            )
+            state.isSessionDone && state.total == 0 -> EmptyReview(onBack = onBack)
 
             // Сессия закончилась: LaunchedEffect уже вернул на главный экран
             state.isSessionDone -> Unit
@@ -263,10 +260,7 @@ private fun ReviewQuestion(
 }
 
 @Composable
-private fun EmptyReview(
-    hasFavorites: Boolean,
-    onBack: () -> Unit,
-) {
+private fun EmptyReview(onBack: () -> Unit) {
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -275,9 +269,7 @@ private fun EmptyReview(
         verticalArrangement = Arrangement.Center,
     ) {
         Text(
-            text = stringResource(
-                if (hasFavorites) R.string.review_empty_all else R.string.review_empty_no_favorites
-            ),
+            text = stringResource(R.string.review_empty_no_favorites),
             fontSize = 18.sp,
             color = TitleColor,
             textAlign = TextAlign.Center,

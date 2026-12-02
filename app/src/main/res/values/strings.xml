@@ -121,7 +121,6 @@
     <string name="review_progress">%1$d из %2$d</string>
     <string name="review_speak">Озвучить</string>
     <string name="review_back">Назад</string>
-    <string name="review_empty_all">На сегодня всё. Возвращайтесь завтра</string>
     <string name="review_empty_no_favorites">Добавьте слова в избранное в словаре, чтобы повторять их здесь</string>
     <string name="menu_review_count">Повторить сегодня: %1$d</string>
     <string name="review_settings_section">Повторение</string>
