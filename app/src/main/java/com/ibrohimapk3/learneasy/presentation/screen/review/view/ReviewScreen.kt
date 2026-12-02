@@ -29,6 +29,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.domain.entity.Grade
+import com.ibrohimapk3.learneasy.domain.entity.ReviewDirection
 import com.ibrohimapk3.learneasy.domain.entity.ReviewCard
 import com.ibrohimapk3.learneasy.domain.srs.Sm2Scheduler
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
@@ -69,8 +70,12 @@ fun ReviewScreen(
             )
 
             else -> state.current?.let { item ->
+                val front = if (state.direction == ReviewDirection.EN_TO_RU) item.word.english else item.word.translation
+                val back = if (state.direction == ReviewDirection.EN_TO_RU) item.word.translation else item.word.english
                 ReviewCardContent(
                     item = item,
+                    front = front,
+                    back = back,
                     revealed = state.revealed,
                     finished = state.finished,
                     total = state.total,
@@ -86,6 +91,8 @@ fun ReviewScreen(
 @Composable
 private fun ReviewCardContent(
     item: ReviewItem,
+    front: String,
+    back: String,
     revealed: Boolean,
     finished: Int,
     total: Int,
@@ -117,7 +124,7 @@ private fun ReviewCardContent(
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 Text(
-                    text = item.word.english,
+                    text = front,
                     style = MaterialTheme.typography.headlineMedium,
                     fontWeight = FontWeight.Bold,
                 )
@@ -131,7 +138,7 @@ private fun ReviewCardContent(
                 if (revealed) {
                     HorizontalDivider(modifier = Modifier.padding(vertical = 16.dp))
                     Text(
-                        text = item.word.translation,
+                        text = back,
                         style = MaterialTheme.typography.titleLarge,
                         textAlign = TextAlign.Center,
                     )

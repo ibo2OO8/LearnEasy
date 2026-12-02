@@ -3,12 +3,13 @@ package com.ibrohimapk3.learneasy.presentation.screen.review.viewmodel
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ibrohimapk3.learneasy.domain.entity.Grade
+import com.ibrohimapk3.learneasy.domain.entity.ReviewDirection
 import com.ibrohimapk3.learneasy.domain.entity.ReviewCard
 import com.ibrohimapk3.learneasy.domain.entity.VocabularyModel
 import com.ibrohimapk3.learneasy.domain.entity.favoriteKey
 import com.ibrohimapk3.learneasy.domain.repository.FavoritesRepository
 import com.ibrohimapk3.learneasy.domain.repository.VocabularyRepository
-import com.ibrohimapk3.learneasy.domain.srs.NEW_CARDS_PER_SESSION
+import com.ibrohimapk3.learneasy.domain.repository.ReviewSettingsRepository
 import com.ibrohimapk3.learneasy.domain.usecase.review.AnswerReviewCardUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.review.GetReviewQueueUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -32,6 +33,7 @@ data class ReviewUiState(
     val correct: Int = 0,
     val isSessionDone: Boolean = false,
     val hasFavorites: Boolean = false,
+    val direction: ReviewDirection = ReviewDirection.EN_TO_RU,
 )
 
 class ReviewViewModel(
@@ -39,6 +41,7 @@ class ReviewViewModel(
     private val answerReviewCard: AnswerReviewCardUseCase,
     private val favoritesRepository: FavoritesRepository,
     private val vocabularyRepository: VocabularyRepository,
+    private val settingsRepository: ReviewSettingsRepository,
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(ReviewUiState())
@@ -53,7 +56,7 @@ class ReviewViewModel(
     private fun load() {
         viewModelScope.launch {
             val favorites = favoritesRepository.favoriteWordKeys.first()
-            val cards = getReviewQueue(favorites, today(), NEW_CARDS_PER_SESSION)
+            val cards = getReviewQueue(favorites, today())
 
             // Ключ вида "A2:17": нужный уровень берём из ключа и грузим слова только этих уровней
             val words = cards
@@ -75,6 +78,7 @@ class ReviewViewModel(
                 total = items.size,
                 isSessionDone = items.isEmpty(),
                 hasFavorites = favorites.isNotEmpty(),
+                direction = settingsRepository.getDirection(),
             )
         }
     }

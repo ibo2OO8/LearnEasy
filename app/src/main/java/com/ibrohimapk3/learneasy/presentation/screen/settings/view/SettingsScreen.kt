@@ -48,6 +48,13 @@ import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.ThirdlyBlue
 import org.koin.compose.koinInject
+import androidx.compose.foundation.clickable
+import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.RadioButton
+import com.ibrohimapk3.learneasy.domain.entity.ReviewDirection
+import com.ibrohimapk3.learneasy.domain.repository.ReviewSettingsRepository
+import com.ibrohimapk3.learneasy.domain.srs.DEFAULT_NEW_CARDS_PER_DAY
 import kotlinx.coroutines.launch
 
 @Composable
@@ -65,6 +72,15 @@ fun SettingsScreen(
 
     LaunchedEffect(getNameUseCase) {
         name = getNameUseCase.getName().orEmpty().take(MAX_NAME_LENGTH)
+    }
+
+    val reviewSettings: ReviewSettingsRepository = koinInject()
+    var dailyLimit by remember { mutableStateOf(DEFAULT_NEW_CARDS_PER_DAY) }
+    var direction by remember { mutableStateOf(ReviewDirection.EN_TO_RU) }
+
+    LaunchedEffect(reviewSettings) {
+        dailyLimit = reviewSettings.getDailyNewLimit()
+        direction = reviewSettings.getDirection()
     }
 
     Column(
@@ -160,12 +176,69 @@ fun SettingsScreen(
                 }
             }
 
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(20.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White),
+                border = BorderStroke(1.dp, BgCardBlue),
+                elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(18.dp),
+                    verticalArrangement = Arrangement.spacedBy(14.dp),
+                ) {
+                    SectionTitle(
+                        icon = Icons.Default.Refresh,
+                        title = stringResource(R.string.review_settings_section),
+                    )
+
+                    Text(text = stringResource(R.string.review_daily_limit))
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        DAILY_LIMIT_OPTIONS.forEach { option ->
+                            FilterChip(
+                                selected = option == dailyLimit,
+                                onClick = {
+                                    dailyLimit = option
+                                    coroutineScope.launch { reviewSettings.saveDailyNewLimit(option) }
+                                },
+                                label = { Text(option.toString()) },
+                            )
+                        }
+                    }
+
+                    Text(text = stringResource(R.string.review_direction))
+                    ReviewDirection.entries.forEach { option ->
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .clickable {
+                                    direction = option
+                                    coroutineScope.launch { reviewSettings.saveDirection(option) }
+                                },
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            RadioButton(selected = option == direction, onClick = null)
+                            Text(
+                                text = stringResource(
+                                    if (option == ReviewDirection.EN_TO_RU) R.string.review_dir_en_ru
+                                    else R.string.review_dir_ru_en
+                                ),
+                            )
+                        }
+                    }
+                }
+            }
+
             Spacer(modifier = Modifier.height(4.dp))
         }
     }
 }
 
 private const val MAX_NAME_LENGTH = 13
+
+private val DAILY_LIMIT_OPTIONS = listOf(5, 10, 20, 30)
 
 @Composable
 private fun SectionTitle(

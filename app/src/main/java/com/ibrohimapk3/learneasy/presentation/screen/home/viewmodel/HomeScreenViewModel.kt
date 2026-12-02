@@ -14,7 +14,6 @@ import kotlin.coroutines.cancellation.CancellationException
 import com.ibrohimapk3.learneasy.domain.entity.StreakModel
 import com.ibrohimapk3.learneasy.domain.usecase.streak.GetStreakUseCase
 import com.ibrohimapk3.learneasy.domain.repository.FavoritesRepository
-import com.ibrohimapk3.learneasy.domain.srs.NEW_CARDS_PER_SESSION
 import com.ibrohimapk3.learneasy.domain.usecase.review.GetReviewQueueUseCase
 import kotlinx.coroutines.flow.first
 import java.time.LocalDate
@@ -57,7 +56,7 @@ class HomeScreenViewModel(
         viewModelScope.launch(Dispatchers.IO) {
             _reviewCount.value = try {
                 val favorites = favoritesRepository.favoriteWordKeys.first()
-                getReviewQueueUseCase(favorites, LocalDate.now().toEpochDay(), NEW_CARDS_PER_SESSION).size
+                getReviewQueueUseCase(favorites, LocalDate.now().toEpochDay()).size
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {

@@ -53,8 +53,10 @@ import com.ibrohimapk3.learneasy.domain.usecase.streak.GetStreakUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.streak.UpdateStreakUseCase
 import androidx.room.Room
 import com.ibrohimapk3.learneasy.data.database.AppDatabase
+import com.ibrohimapk3.learneasy.data.preferences.ReviewSettingsDataStore
 import com.ibrohimapk3.learneasy.data.repository.ReviewRepositoryImpl
 import com.ibrohimapk3.learneasy.domain.repository.ReviewRepository
+import com.ibrohimapk3.learneasy.domain.repository.ReviewSettingsRepository
 import com.ibrohimapk3.learneasy.domain.usecase.review.AnswerReviewCardUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.review.GetReviewQueueUseCase
 import com.ibrohimapk3.learneasy.presentation.screen.review.viewmodel.ReviewViewModel
@@ -105,11 +107,12 @@ val appModule = module {
     single { Room.databaseBuilder(androidContext(), AppDatabase::class.java, "learneasy.db").build() }
     single { get<AppDatabase>().reviewCardDao() }
     single<ReviewRepository> { ReviewRepositoryImpl(get()) }
-    factory { GetReviewQueueUseCase(get()) }
-    factory { AnswerReviewCardUseCase(get()) }
+    single<ReviewSettingsRepository> { ReviewSettingsDataStore(androidContext()) }
+    factory { GetReviewQueueUseCase(get(), get()) }
+    factory { AnswerReviewCardUseCase(get(), get()) }
 
     viewModel { WordTranslationViewModel(get(), get(), get()) }
-    viewModel { ReviewViewModel(get(), get(), get(), get()) }
+    viewModel { ReviewViewModel(get(), get(), get(), get(), get()) }
 
     single<StoryRepository> { StoryRepositoryImpl(androidContext()) }
     factory { GetStoryListUseCase(get()) }

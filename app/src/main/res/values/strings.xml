@@ -126,4 +126,9 @@
     <string name="review_empty_all">На сегодня всё. Возвращайтесь завтра</string>
     <string name="review_empty_no_favorites">Добавьте слова в избранное в словаре, чтобы повторять их здесь</string>
     <string name="menu_review_count">Повторить сегодня: %1$d</string>
+    <string name="review_settings_section">Повторение</string>
+    <string name="review_daily_limit">Новых слов в день</string>
+    <string name="review_direction">Направление</string>
+    <string name="review_dir_en_ru">Английский → русский</string>
+    <string name="review_dir_ru_en">Русский → английский</string>
 </resources>
