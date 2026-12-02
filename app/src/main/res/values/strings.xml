@@ -131,4 +131,5 @@
     <string name="review_direction">Направление</string>
     <string name="review_dir_en_ru">Английский → русский</string>
     <string name="review_dir_ru_en">Русский → английский</string>
+    <string name="review_practice">Повторить ещё</string>
 </resources>

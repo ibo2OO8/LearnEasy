@@ -61,12 +61,14 @@ fun ReviewScreen(
             state.isSessionDone && state.total == 0 -> EmptyReview(
                 hasFavorites = state.hasFavorites,
                 onBack = onBack,
+                onPractice = viewModel::startPractice,
             )
 
             state.isSessionDone -> ReviewSummary(
                 total = state.total,
                 correct = state.correct,
                 onBack = onBack,
+                onPractice = viewModel::startPractice,
             )
 
             else -> state.current?.let { item ->
@@ -198,7 +200,12 @@ private fun GradeButtons(card: ReviewCard, onAnswer: (Grade) -> Unit) {
 }
 
 @Composable
-private fun ReviewSummary(total: Int, correct: Int, onBack: () -> Unit) {
+private fun ReviewSummary(
+    total: Int,
+    correct: Int,
+    onBack: () -> Unit,
+    onPractice: () -> Unit,
+) {
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -216,14 +223,21 @@ private fun ReviewSummary(total: Int, correct: Int, onBack: () -> Unit) {
             style = MaterialTheme.typography.bodyLarge,
             modifier = Modifier.padding(top = 12.dp),
         )
-        Button(onClick = onBack, modifier = Modifier.padding(top = 24.dp)) {
+        Button(onClick = onPractice, modifier = Modifier.padding(top = 24.dp)) {
+            Text(stringResource(R.string.review_practice))
+        }
+        Button(onClick = onBack, modifier = Modifier.padding(top = 12.dp)) {
             Text(stringResource(R.string.review_back))
         }
     }
 }
 
 @Composable
-private fun EmptyReview(hasFavorites: Boolean, onBack: () -> Unit) {
+private fun EmptyReview(
+    hasFavorites: Boolean,
+    onBack: () -> Unit,
+    onPractice: () -> Unit,
+) {
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -237,7 +251,12 @@ private fun EmptyReview(hasFavorites: Boolean, onBack: () -> Unit) {
             ),
             style = MaterialTheme.typography.bodyLarge,
         )
-        Button(onClick = onBack, modifier = Modifier.padding(top = 24.dp)) {
+        if (hasFavorites) {
+            Button(onClick = onPractice, modifier = Modifier.padding(top = 24.dp)) {
+                Text(stringResource(R.string.review_practice))
+            }
+        }
+        Button(onClick = onBack, modifier = Modifier.padding(top = 12.dp)) {
             Text(stringResource(R.string.review_back))
         }
     }

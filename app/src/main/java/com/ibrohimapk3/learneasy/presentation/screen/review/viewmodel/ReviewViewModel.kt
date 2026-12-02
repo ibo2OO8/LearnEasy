@@ -3,14 +3,15 @@ package com.ibrohimapk3.learneasy.presentation.screen.review.viewmodel
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ibrohimapk3.learneasy.domain.entity.Grade
-import com.ibrohimapk3.learneasy.domain.entity.ReviewDirection
 import com.ibrohimapk3.learneasy.domain.entity.ReviewCard
+import com.ibrohimapk3.learneasy.domain.entity.ReviewDirection
 import com.ibrohimapk3.learneasy.domain.entity.VocabularyModel
 import com.ibrohimapk3.learneasy.domain.entity.favoriteKey
 import com.ibrohimapk3.learneasy.domain.repository.FavoritesRepository
-import com.ibrohimapk3.learneasy.domain.repository.VocabularyRepository
 import com.ibrohimapk3.learneasy.domain.repository.ReviewSettingsRepository
+import com.ibrohimapk3.learneasy.domain.repository.VocabularyRepository
 import com.ibrohimapk3.learneasy.domain.usecase.review.AnswerReviewCardUseCase
+import com.ibrohimapk3.learneasy.domain.usecase.review.GetPracticeQueueUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.review.GetReviewQueueUseCase
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -39,6 +40,7 @@ data class ReviewUiState(
 class ReviewViewModel(
     private val getReviewQueue: GetReviewQueueUseCase,
     private val answerReviewCard: AnswerReviewCardUseCase,
+    private val getPracticeQueue: GetPracticeQueueUseCase,
     private val favoritesRepository: FavoritesRepository,
     private val vocabularyRepository: VocabularyRepository,
     private val settingsRepository: ReviewSettingsRepository,
@@ -49,6 +51,9 @@ class ReviewViewModel(
 
     private val queue = ArrayDeque<ReviewItem>()
 
+    /** В режиме практики расписание и счётчик новых слов не меняются. */
+    private var isPractice = false
+
     init {
         load()
     }
@@ -57,29 +62,44 @@ class ReviewViewModel(
         viewModelScope.launch {
             val favorites = favoritesRepository.favoriteWordKeys.first()
             val cards = getReviewQueue(favorites, today())
+            isPractice = false
+            startSession(items = toItems(cards), hasFavorites = favorites.isNotEmpty())
+        }
+    }
 
-            // Ключ вида "A2:17": нужный уровень берём из ключа и грузим слова только этих уровней
-            val words = cards
-                .map { it.wordKey.substringBefore(':') }
-                .distinct()
-                .flatMap { vocabularyRepository.getAllItem(it) }
-                .associateBy { it.favoriteKey }
+    /** Дополнительная практика: все избранные слова, без расписания и лимита. */
+    fun startPractice() {
+        viewModelScope.launch {
+            val favorites = favoritesRepository.favoriteWordKeys.first()
+            val cards = getPracticeQueue(favorites).shuffled()
+            isPractice = true
+            startSession(items = toItems(cards), hasFavorites = favorites.isNotEmpty())
+        }
+    }
 
-            val items = cards.mapNotNull { card ->
-                words[card.wordKey]?.let { ReviewItem(card, it) }
-            }
+    private suspend fun startSession(items: List<ReviewItem>, hasFavorites: Boolean) {
+        queue.clear()
+        queue.addAll(items)
+        _uiState.value = ReviewUiState(
+            isLoading = false,
+            current = queue.firstOrNull(),
+            total = items.size,
+            isSessionDone = items.isEmpty(),
+            hasFavorites = hasFavorites,
+            direction = settingsRepository.getDirection(),
+        )
+    }
 
-            queue.clear()
-            queue.addAll(items)
+    private suspend fun toItems(cards: List<ReviewCard>): List<ReviewItem> {
+        // Ключ вида "A2:17": нужный уровень берём из ключа и грузим слова только этих уровней
+        val words = cards
+            .map { it.wordKey.substringBefore(':') }
+            .distinct()
+            .flatMap { vocabularyRepository.getAllItem(it) }
+            .associateBy { it.favoriteKey }
 
-            _uiState.value = ReviewUiState(
-                isLoading = false,
-                current = queue.firstOrNull(),
-                total = items.size,
-                isSessionDone = items.isEmpty(),
-                hasFavorites = favorites.isNotEmpty(),
-                direction = settingsRepository.getDirection(),
-            )
+        return cards.mapNotNull { card ->
+            words[card.wordKey]?.let { ReviewItem(card, it) }
         }
     }
 
@@ -90,8 +110,13 @@ class ReviewViewModel(
     fun answer(grade: Grade) {
         val item = queue.removeFirstOrNull() ?: return
         viewModelScope.launch {
-            val updated = answerReviewCard(item.card, grade, today())
-            // «Снова» возвращает карточку в конец этой же сессии, с новым состоянием
+            val updated = if (isPractice) {
+                item.card
+            } else {
+                answerReviewCard(item.card, grade, today())
+            }
+
+            // «Снова» возвращает карточку в конец этой же сессии
             if (grade == Grade.AGAIN) queue.addLast(item.copy(card = updated))
 
             val state = _uiState.value
@@ -109,5 +134,4 @@ class ReviewViewModel(
     }
 
     private fun today(): Long = LocalDate.now().toEpochDay()
-
 }
