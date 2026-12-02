@@ -132,4 +132,8 @@
     <string name="review_dir_en_ru">Английский → русский</string>
     <string name="review_dir_ru_en">Русский → английский</string>
     <string name="review_practice">Повторить ещё</string>
+    <string name="review_choose_translation">Выберите перевод</string>
+    <string name="review_next">Дальше</string>
+    <string name="review_correct">Верно!</string>
+    <string name="review_wrong">Неверно. Правильно: %1$s</string>
 </resources>

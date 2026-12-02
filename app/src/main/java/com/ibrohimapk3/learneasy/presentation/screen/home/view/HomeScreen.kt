@@ -26,6 +26,7 @@ import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.MenuBut
 import com.ibrohimapk3.learneasy.presentation.screen.home.viewmodel.HomeScreenViewModel
 import com.ibrohimapk3.learneasy.presentation.ui.theme.GrammarFon
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PlaysFon
+import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.VocabularyFon
 import org.koin.androidx.compose.koinViewModel
@@ -86,20 +87,6 @@ fun HomeScreen(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            MenuButtonCard(
-                label = stringResource(R.string.menu_review_count, reviewCount),
-                icon = Icons.Default.Refresh,
-                backgroundColor = SecondaryBlue,
-                contentColor = Color.White,
-                onClick = onReviewClick,
-                modifier = Modifier.weight(1f)
-            )
-        }
-
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(16.dp)
-        ) {
             when (level) {
                 null -> Spacer(modifier = Modifier.weight(1f))
 
@@ -149,6 +136,20 @@ fun HomeScreen(
                 backgroundColor = PlaysFon,
                 contentColor = Color(0xFFB03A48),
                 onClick = onGamesClick,
+                modifier = Modifier.weight(1f)
+            )
+        }
+
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            MenuButtonCard(
+                label = stringResource(R.string.menu_review_count, reviewCount),
+                icon = Icons.Default.Refresh,
+                backgroundColor = PrimaryBlue,
+                contentColor = Color.White,
+                onClick = onReviewClick,
                 modifier = Modifier.weight(1f)
             )
         }

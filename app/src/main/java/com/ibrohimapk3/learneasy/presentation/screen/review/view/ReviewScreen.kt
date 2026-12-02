@@ -1,42 +1,53 @@
 package com.ibrohimapk3.learneasy.presentation.screen.review.view
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.VolumeUp
-import androidx.compose.material3.Button
+import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.material3.LinearProgressIndicator
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.R
-import com.ibrohimapk3.learneasy.domain.entity.Grade
 import com.ibrohimapk3.learneasy.domain.entity.ReviewDirection
-import com.ibrohimapk3.learneasy.domain.entity.ReviewCard
-import com.ibrohimapk3.learneasy.domain.srs.Sm2Scheduler
+import com.ibrohimapk3.learneasy.presentation.core.component.CustomIndicator
+import com.ibrohimapk3.learneasy.presentation.core.component.NavigationBtn
+import com.ibrohimapk3.learneasy.presentation.core.component.QuizOptionList
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.review.viewmodel.ReviewItem
 import com.ibrohimapk3.learneasy.presentation.screen.review.viewmodel.ReviewViewModel
 import com.ibrohimapk3.learneasy.presentation.tts.rememberTextToSpeech
+import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import org.koin.androidx.compose.koinViewModel
+
+private val PageBackground = Color(0xFFF8FAFF)
+private val TitleColor = Color(0xFF172554)
+private val CardBlue = Color(0xFFDCE8FF)
+private val WrongColor = Color(0xFFB03A48)
 
 @Composable
 fun ReviewScreen(
@@ -47,7 +58,11 @@ fun ReviewScreen(
     val state by viewModel.uiState.collectAsState()
     val speak = rememberTextToSpeech()
 
-    Column(modifier = modifier.fillMaxSize()) {
+    Column(
+        modifier = modifier
+            .fillMaxSize()
+            .background(PageBackground),
+    ) {
         TopBar(onClick = onBack, text = stringResource(R.string.review_title))
 
         when {
@@ -55,7 +70,7 @@ fun ReviewScreen(
                 modifier = Modifier.fillMaxSize(),
                 contentAlignment = Alignment.Center,
             ) {
-                CircularProgressIndicator()
+                CircularProgressIndicator(color = Color(0xFF2878E8))
             }
 
             state.isSessionDone && state.total == 0 -> EmptyReview(
@@ -72,18 +87,18 @@ fun ReviewScreen(
             )
 
             else -> state.current?.let { item ->
-                val front = if (state.direction == ReviewDirection.EN_TO_RU) item.word.english else item.word.translation
-                val back = if (state.direction == ReviewDirection.EN_TO_RU) item.word.translation else item.word.english
-                ReviewCardContent(
+                ReviewQuestion(
                     item = item,
-                    front = front,
-                    back = back,
-                    revealed = state.revealed,
+                    direction = state.direction,
+                    selectedOption = state.selectedOption,
+                    isChecked = state.isChecked,
+                    isCorrect = state.isCorrect,
                     finished = state.finished,
                     total = state.total,
-                    onReveal = viewModel::reveal,
                     onSpeak = { speak(item.word.english) },
-                    onAnswer = viewModel::answer,
+                    onSelect = viewModel::select,
+                    onCheck = viewModel::check,
+                    onNext = viewModel::next,
                 )
             }
         }
@@ -91,111 +106,120 @@ fun ReviewScreen(
 }
 
 @Composable
-private fun ReviewCardContent(
+private fun ReviewQuestion(
     item: ReviewItem,
-    front: String,
-    back: String,
-    revealed: Boolean,
+    direction: ReviewDirection,
+    selectedOption: String?,
+    isChecked: Boolean,
+    isCorrect: Boolean,
     finished: Int,
     total: Int,
-    onReveal: () -> Unit,
     onSpeak: () -> Unit,
-    onAnswer: (Grade) -> Unit,
+    onSelect: (String) -> Unit,
+    onCheck: () -> Unit,
+    onNext: () -> Unit,
 ) {
+    val front = if (direction == ReviewDirection.EN_TO_RU) item.word.english else item.word.translation
+
     Column(
         modifier = Modifier
             .fillMaxSize()
             .padding(16.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        LinearProgressIndicator(
-            progress = { if (total == 0) 0f else finished.toFloat() / total },
-            modifier = Modifier.fillMaxWidth(),
-        )
+        Spacer(Modifier.height(5.dp))
+
+        CustomIndicator(if (total == 0) 0f else finished.toFloat() / total)
+
+        Spacer(Modifier.height(20.dp))
+
         Text(
-            text = stringResource(R.string.review_progress, finished, total),
-            style = MaterialTheme.typography.labelMedium,
+            text = stringResource(R.string.review_choose_translation),
+            fontSize = 24.sp,
+            fontWeight = FontWeight.Bold,
+            color = TitleColor,
         )
 
-        Card(modifier = Modifier.fillMaxWidth().weight(1f)) {
+        Spacer(Modifier.height(20.dp))
+
+        Card(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(150.dp),
+            shape = RoundedCornerShape(24.dp),
+            elevation = CardDefaults.cardElevation(defaultElevation = 5.dp),
+            colors = CardDefaults.cardColors(containerColor = Color.White),
+        ) {
             Column(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(24.dp),
-                verticalArrangement = Arrangement.Center,
+                modifier = Modifier.fillMaxSize(),
                 horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Center,
             ) {
+                Box(
+                    modifier = Modifier
+                        .size(45.dp)
+                        .clip(CircleShape)
+                        .background(CardBlue)
+                        .clickable(onClick = onSpeak),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text("🔊", fontSize = 22.sp)
+                }
+
+                Spacer(Modifier.height(12.dp))
+
                 Text(
                     text = front,
-                    style = MaterialTheme.typography.headlineMedium,
+                    fontSize = 24.sp,
                     fontWeight = FontWeight.Bold,
+                    color = TitleColor,
+                    textAlign = TextAlign.Center,
                 )
-                IconButton(onClick = onSpeak) {
-                    Icon(
-                        imageVector = Icons.Default.VolumeUp,
-                        contentDescription = stringResource(R.string.review_speak),
-                    )
-                }
-
-                if (revealed) {
-                    HorizontalDivider(modifier = Modifier.padding(vertical = 16.dp))
-                    Text(
-                        text = back,
-                        style = MaterialTheme.typography.titleLarge,
-                        textAlign = TextAlign.Center,
-                    )
-                    if (item.word.example.isNotBlank()) {
-                        Text(
-                            text = item.word.example,
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            textAlign = TextAlign.Center,
-                            modifier = Modifier.padding(top = 12.dp),
-                        )
-                    }
-                }
             }
         }
 
-        if (revealed) {
-            GradeButtons(card = item.card, onAnswer = onAnswer)
-        } else {
-            Button(onClick = onReveal, modifier = Modifier.fillMaxWidth()) {
-                Text(stringResource(R.string.review_show_answer))
+        Spacer(Modifier.height(25.dp))
+
+        QuizOptionList(
+            options = item.options,
+            selectedOption = selectedOption,
+            onOptionSelected = onSelect,
+            enabled = !isChecked,
+        )
+
+        Spacer(Modifier.height(16.dp))
+
+        if (isChecked) {
+            Text(
+                text = if (isCorrect) {
+                    stringResource(R.string.review_correct)
+                } else {
+                    stringResource(R.string.review_wrong, item.correctOption)
+                },
+                fontSize = 18.sp,
+                fontWeight = FontWeight.Bold,
+                color = if (isCorrect) PrimaryBlue else WrongColor,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth(),
+            )
+            if (item.word.example.isNotBlank()) {
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    text = item.word.example,
+                    fontSize = 15.sp,
+                    color = Color.Gray,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
             }
         }
-    }
-}
 
-@Composable
-private fun GradeButtons(card: ReviewCard, onAnswer: (Grade) -> Unit) {
-    val options = listOf(
-        Grade.AGAIN to R.string.review_again,
-        Grade.HARD to R.string.review_hard,
-        Grade.GOOD to R.string.review_good,
-        Grade.EASY to R.string.review_easy,
-    )
+        Spacer(Modifier.weight(1f))
 
-    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        options.chunked(2).forEach { row ->
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                row.forEach { (grade, labelRes) ->
-                    val days = Sm2Scheduler.previewIntervalDays(card, grade)
-                    Button(
-                        onClick = { onAnswer(grade) },
-                        modifier = Modifier.weight(1f),
-                    ) {
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text(stringResource(labelRes))
-                            Text(
-                                text = stringResource(R.string.review_interval, days),
-                                style = MaterialTheme.typography.labelSmall,
-                            )
-                        }
-                    }
-                }
-            }
-        }
+        NavigationBtn(
+            text = stringResource(if (isChecked) R.string.review_next else R.string.action_check),
+            click = if (isChecked) onNext else onCheck,
+        )
     }
 }
 
@@ -206,29 +230,83 @@ private fun ReviewSummary(
     onBack: () -> Unit,
     onPractice: () -> Unit,
 ) {
+    val percentage = if (total > 0) correct * 100 / total else 0
+
     Column(
         modifier = Modifier
             .fillMaxSize()
             .padding(24.dp),
-        verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
     ) {
+        Icon(
+            imageVector = Icons.Default.EmojiEvents,
+            contentDescription = null,
+            tint = PrimaryBlue,
+            modifier = Modifier.size(100.dp),
+        )
+
+        Spacer(Modifier.height(25.dp))
+
         Text(
             text = stringResource(R.string.review_done_title),
-            style = MaterialTheme.typography.headlineMedium,
+            fontSize = 28.sp,
             fontWeight = FontWeight.Bold,
+            color = TitleColor,
         )
-        Text(
-            text = stringResource(R.string.review_summary, total, correct),
-            style = MaterialTheme.typography.bodyLarge,
-            modifier = Modifier.padding(top = 12.dp),
+
+        Spacer(Modifier.height(35.dp))
+
+        Card(
+            modifier = Modifier.fillMaxWidth(),
+            shape = RoundedCornerShape(24.dp),
+            colors = CardDefaults.cardColors(containerColor = CardBlue),
+        ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(25.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
+                Text(
+                    text = "$correct / $total",
+                    fontSize = 42.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = PrimaryBlue,
+                )
+                Text(
+                    text = stringResource(R.string.game_correct_answers),
+                    color = Color(0xFF334155),
+                )
+
+                Spacer(Modifier.height(20.dp))
+
+                Text(
+                    text = "$percentage%",
+                    fontSize = 30.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = PrimaryBlue,
+                )
+                Text(
+                    text = stringResource(R.string.game_your_result),
+                    color = Color.Gray,
+                )
+            }
+        }
+
+        Spacer(Modifier.height(30.dp))
+
+        NavigationBtn(
+            text = stringResource(R.string.review_practice),
+            click = onPractice,
         )
-        Button(onClick = onPractice, modifier = Modifier.padding(top = 24.dp)) {
-            Text(stringResource(R.string.review_practice))
-        }
-        Button(onClick = onBack, modifier = Modifier.padding(top = 12.dp)) {
-            Text(stringResource(R.string.review_back))
-        }
+
+        Spacer(Modifier.height(12.dp))
+
+        NavigationBtn(
+            text = stringResource(R.string.review_back),
+            click = onBack,
+        )
     }
 }
 
@@ -242,22 +320,31 @@ private fun EmptyReview(
         modifier = Modifier
             .fillMaxSize()
             .padding(24.dp),
-        verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
     ) {
         Text(
             text = stringResource(
                 if (hasFavorites) R.string.review_empty_all else R.string.review_empty_no_favorites
             ),
-            style = MaterialTheme.typography.bodyLarge,
+            fontSize = 18.sp,
+            color = TitleColor,
+            textAlign = TextAlign.Center,
         )
+
+        Spacer(Modifier.height(24.dp))
+
         if (hasFavorites) {
-            Button(onClick = onPractice, modifier = Modifier.padding(top = 24.dp)) {
-                Text(stringResource(R.string.review_practice))
-            }
+            NavigationBtn(
+                text = stringResource(R.string.review_practice),
+                click = onPractice,
+            )
+            Spacer(Modifier.height(12.dp))
         }
-        Button(onClick = onBack, modifier = Modifier.padding(top = 12.dp)) {
-            Text(stringResource(R.string.review_back))
-        }
+
+        NavigationBtn(
+            text = stringResource(R.string.review_back),
+            click = onBack,
+        )
     }
 }

@@ -48,6 +48,8 @@ import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.ThirdlyBlue
 import org.koin.compose.koinInject
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.RadioButtonDefaults
 import androidx.compose.foundation.clickable
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material3.FilterChip
@@ -179,8 +181,8 @@ fun SettingsScreen(
             Card(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(20.dp),
-                colors = CardDefaults.cardColors(containerColor = Color.White),
-                border = BorderStroke(1.dp, BgCardBlue),
+                colors = CardDefaults.cardColors(containerColor = ThirdlyBlue),
+                border = BorderStroke(1.dp, PrimaryBlue.copy(alpha = 0.3f)),
                 elevation = CardDefaults.cardElevation(defaultElevation = 3.dp),
             ) {
                 Column(
@@ -194,7 +196,11 @@ fun SettingsScreen(
                         title = stringResource(R.string.review_settings_section),
                     )
 
-                    Text(text = stringResource(R.string.review_daily_limit))
+                    Text(
+                        text = stringResource(R.string.review_daily_limit),
+                        color = PrimaryBlue,
+                        fontWeight = FontWeight.Bold,
+                    )
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                         DAILY_LIMIT_OPTIONS.forEach { option ->
                             FilterChip(
@@ -204,11 +210,21 @@ fun SettingsScreen(
                                     coroutineScope.launch { reviewSettings.saveDailyNewLimit(option) }
                                 },
                                 label = { Text(option.toString()) },
+                                colors = FilterChipDefaults.filterChipColors(
+                                    containerColor = Color.White,
+                                    labelColor = PrimaryBlue,
+                                    selectedContainerColor = PrimaryBlue,
+                                    selectedLabelColor = Color.White,
+                                ),
                             )
                         }
                     }
 
-                    Text(text = stringResource(R.string.review_direction))
+                    Text(
+                        text = stringResource(R.string.review_direction),
+                        color = PrimaryBlue,
+                        fontWeight = FontWeight.Bold,
+                    )
                     ReviewDirection.entries.forEach { option ->
                         Row(
                             modifier = Modifier
@@ -219,12 +235,20 @@ fun SettingsScreen(
                                 },
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            RadioButton(selected = option == direction, onClick = null)
+                            RadioButton(
+                                selected = option == direction,
+                                onClick = null,
+                                colors = RadioButtonDefaults.colors(
+                                    selectedColor = PrimaryBlue,
+                                    unselectedColor = PrimaryBlue,
+                                ),
+                            )
                             Text(
                                 text = stringResource(
                                     if (option == ReviewDirection.EN_TO_RU) R.string.review_dir_en_ru
                                     else R.string.review_dir_ru_en
                                 ),
+                                color = PrimaryBlue,
                             )
                         }
                     }
