@@ -90,7 +90,8 @@ class ReviewViewModel(
         viewModelScope.launch {
             val favorites = favoritesRepository.favoriteWordKeys.first()
             val direction = settingsRepository.getDirection()
-            val cards = getPracticeQueue(favorites).shuffled()
+            val size = settingsRepository.getSessionSize()
+            val cards = getPracticeQueue(favorites).shuffled().take(size)
             isPractice = true
             startSession(
                 items = toItems(cards, direction),

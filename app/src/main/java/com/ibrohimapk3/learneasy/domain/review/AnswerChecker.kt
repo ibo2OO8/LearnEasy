@@ -4,15 +4,13 @@ package com.ibrohimapk3.learneasy.domain.review
 object AnswerChecker {
 
     /**
-     * Засчитывает ответ, если он совпадает с одним из допустимых вариантов.
-     * Для слов длиной от 5 букв допускается одна опечатка.
+     * Засчитывает ответ, только если он совпадает с одним из допустимых вариантов
+     * с точностью до регистра, лишних пробелов, знаков в конце и «ё»/«е».
      */
     fun isCorrect(input: String, correctAnswer: String): Boolean {
         val typed = normalize(input)
         if (typed.isEmpty()) return false
-        return acceptedAnswers(correctAnswer).any { accepted ->
-            typed == accepted || (accepted.length >= 5 && editDistance(typed, accepted) <= 1)
-        }
+        return acceptedAnswers(correctAnswer).any { it == typed }
     }
 
     /** Допустимые варианты: полный ответ и его части через запятую, точку с запятой или слэш. */
@@ -32,19 +30,4 @@ object AnswerChecker {
             .replace(Regex("\\s+"), " ")
             .trimEnd('.', '!', '?', ';', ',')
             .trim()
-
-    /** Расстояние Левенштейна: сколько правок нужно, чтобы превратить [a] в [b]. */
-    fun editDistance(a: String, b: String): Int {
-        var previous = IntArray(b.length + 1) { it }
-        for (i in 1..a.length) {
-            val current = IntArray(b.length + 1)
-            current[0] = i
-            for (j in 1..b.length) {
-                val cost = if (a[i - 1] == b[j - 1]) 0 else 1
-                current[j] = minOf(previous[j] + 1, current[j - 1] + 1, previous[j - 1] + cost)
-            }
-            previous = current
-        }
-        return previous[b.length]
-    }
 }

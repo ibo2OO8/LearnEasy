@@ -1,6 +1,5 @@
 package com.ibrohimapk3.learneasy.domain.review
 
-import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -29,12 +28,8 @@ class AnswerCheckerTest {
     }
 
     @Test
-    fun `allows one typo in long words`() {
-        assertTrue(AnswerChecker.isCorrect("hoose", "house"))
-    }
-
-    @Test
-    fun `does not allow typos in short words`() {
+    fun `rejects a word with one wrong letter`() {
+        assertFalse(AnswerChecker.isCorrect("hoose", "house"))
         assertFalse(AnswerChecker.isCorrect("ct", "cat"))
     }
 
@@ -46,12 +41,5 @@ class AnswerCheckerTest {
     @Test
     fun `ignores trailing punctuation`() {
         assertTrue(AnswerChecker.isCorrect("дом.", "дом"))
-    }
-
-    @Test
-    fun `edit distance is computed correctly`() {
-        assertEquals(1, AnswerChecker.editDistance("kitten", "sitten"))
-        assertEquals(3, AnswerChecker.editDistance("kitten", "sitting"))
-        assertEquals(0, AnswerChecker.editDistance("same", "same"))
     }
 }

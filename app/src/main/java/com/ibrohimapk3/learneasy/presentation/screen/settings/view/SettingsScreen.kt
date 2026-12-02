@@ -56,7 +56,7 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.RadioButton
 import com.ibrohimapk3.learneasy.domain.entity.ReviewDirection
 import com.ibrohimapk3.learneasy.domain.repository.ReviewSettingsRepository
-import com.ibrohimapk3.learneasy.domain.srs.DEFAULT_NEW_CARDS_PER_DAY
+import com.ibrohimapk3.learneasy.domain.srs.DEFAULT_SESSION_SIZE
 import kotlinx.coroutines.launch
 
 @Composable
@@ -77,11 +77,11 @@ fun SettingsScreen(
     }
 
     val reviewSettings: ReviewSettingsRepository = koinInject()
-    var dailyLimit by remember { mutableStateOf(DEFAULT_NEW_CARDS_PER_DAY) }
+    var sessionSize by remember { mutableStateOf(DEFAULT_SESSION_SIZE) }
     var direction by remember { mutableStateOf(ReviewDirection.EN_TO_RU) }
 
     LaunchedEffect(reviewSettings) {
-        dailyLimit = reviewSettings.getDailyNewLimit()
+        sessionSize = reviewSettings.getSessionSize()
         direction = reviewSettings.getDirection()
     }
 
@@ -202,12 +202,12 @@ fun SettingsScreen(
                         fontWeight = FontWeight.Bold,
                     )
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        DAILY_LIMIT_OPTIONS.forEach { option ->
+                        SESSION_SIZE_OPTIONS.forEach { option ->
                             FilterChip(
-                                selected = option == dailyLimit,
+                                selected = option == sessionSize,
                                 onClick = {
-                                    dailyLimit = option
-                                    coroutineScope.launch { reviewSettings.saveDailyNewLimit(option) }
+                                    sessionSize = option
+                                    coroutineScope.launch { reviewSettings.saveSessionSize(option) }
                                 },
                                 label = { Text(option.toString()) },
                                 colors = FilterChipDefaults.filterChipColors(
@@ -262,7 +262,7 @@ fun SettingsScreen(
 
 private const val MAX_NAME_LENGTH = 13
 
-private val DAILY_LIMIT_OPTIONS = listOf(5, 10, 20, 30)
+private val SESSION_SIZE_OPTIONS = listOf(5, 10, 20, 50)
 
 @Composable
 private fun SectionTitle(

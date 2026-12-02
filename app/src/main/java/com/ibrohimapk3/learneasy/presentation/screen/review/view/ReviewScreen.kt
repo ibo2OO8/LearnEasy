@@ -207,18 +207,42 @@ private fun ReviewQuestion(
         Spacer(Modifier.height(16.dp))
 
         if (isChecked) {
-            Text(
-                text = if (isCorrect) {
-                    stringResource(R.string.review_correct)
-                } else {
-                    stringResource(R.string.review_wrong, item.correctAnswer)
-                },
-                fontSize = 18.sp,
-                fontWeight = FontWeight.Bold,
-                color = if (isCorrect) PrimaryBlue else WrongColor,
-                textAlign = TextAlign.Center,
-                modifier = Modifier.fillMaxWidth(),
-            )
+            if (isCorrect) {
+                Text(
+                    text = stringResource(R.string.review_correct),
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = PrimaryBlue,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            } else {
+                Text(
+                    text = stringResource(R.string.review_wrong),
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = WrongColor,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    text = item.correctAnswer,
+                    fontSize = 28.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = TitleColor,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    text = stringResource(R.string.review_you_typed, input),
+                    fontSize = 15.sp,
+                    color = Color.Gray,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.fillMaxWidth(),
+                )
+            }
             if (item.word.example.isNotBlank()) {
                 Spacer(Modifier.height(8.dp))
                 Text(

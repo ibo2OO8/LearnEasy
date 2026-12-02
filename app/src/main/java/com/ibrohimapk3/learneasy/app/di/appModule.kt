@@ -110,7 +110,7 @@ val appModule = module {
     single<ReviewRepository> { ReviewRepositoryImpl(get()) }
     single<ReviewSettingsRepository> { ReviewSettingsDataStore(androidContext()) }
     factory { GetReviewQueueUseCase(get(), get()) }
-    factory { AnswerReviewCardUseCase(get(), get()) }
+    factory { AnswerReviewCardUseCase(get()) }
     factory { GetPracticeQueueUseCase(get()) }
 
     viewModel { WordTranslationViewModel(get(), get(), get()) }

@@ -8,9 +8,7 @@ class GetReviewQueueUseCase(
     private val repository: ReviewRepository,
     private val settings: ReviewSettingsRepository,
 ) {
-    /** Очередь на сегодня. Новых слов не больше того, что осталось от дневного лимита. */
-    suspend operator fun invoke(favoriteKeys: Set<String>, today: Long): List<ReviewCard> {
-        val newLimit = (settings.getDailyNewLimit() - settings.getIntroducedToday(today)).coerceAtLeast(0)
-        return repository.getQueue(favoriteKeys, today, newLimit)
-    }
+    /** Очередь сессии: не больше выбранного в настройках количества карточек. */
+    suspend operator fun invoke(favoriteKeys: Set<String>, today: Long): List<ReviewCard> =
+        repository.getQueue(favoriteKeys, today, settings.getSessionSize())
 }
