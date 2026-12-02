@@ -111,4 +111,18 @@
     <string name="streak_done_today">Сегодняшний день засчитан!</string>
     <string name="streak_keep_going">Сыграй сегодня, чтобы продлить серию</string>
     <string name="streak_start">Сыграй в игру, чтобы начать серию</string>
+    <string name="review_title">Повторение</string>
+    <string name="review_show_answer">Показать ответ</string>
+    <string name="review_again">Снова</string>
+    <string name="review_hard">Трудно</string>
+    <string name="review_good">Хорошо</string>
+    <string name="review_easy">Легко</string>
+    <string name="review_interval">через %1$d дн.</string>
+    <string name="review_progress">%1$d из %2$d</string>
+    <string name="review_speak">Озвучить</string>
+    <string name="review_done_title">Готово!</string>
+    <string name="review_summary">Повторено слов: %1$d, правильно: %2$d</string>
+    <string name="review_back">Назад</string>
+    <string name="review_empty_all">На сегодня всё. Возвращайтесь завтра</string>
+    <string name="review_empty_no_favorites">Добавьте слова в избранное в словаре, чтобы повторять их здесь</string>
 </resources>

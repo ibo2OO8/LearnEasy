@@ -16,6 +16,7 @@ import com.ibrohimapk3.learneasy.presentation.screen.onboarding.view.OnBoardingS
 import com.ibrohimapk3.learneasy.presentation.screen.settings.view.SettingsScreen
 import com.ibrohimapk3.learneasy.presentation.screen.story.view.StoryItemScreen
 import com.ibrohimapk3.learneasy.presentation.screen.story.view.StoryScreen
+import com.ibrohimapk3.learneasy.presentation.screen.review.view.ReviewScreen
 import com.ibrohimapk3.learneasy.presentation.screen.vocabulary.view.VocabularyListScreen
 import com.ibrohimapk3.learneasy.presentation.screen.settings.view.SettingsScreen
 import com.ibrohimapk3.learneasy.domain.entity.AppLanguage
@@ -130,6 +131,12 @@ fun AppNavGraph(
 
         composable("games") {
             GameScreen(modifier)
+        }
+
+        composable("review") {
+            ReviewScreen(modifier = modifier, onBack = {
+                navController.navigateReplacing("main")
+            })
         }
 
         composable("settings") {

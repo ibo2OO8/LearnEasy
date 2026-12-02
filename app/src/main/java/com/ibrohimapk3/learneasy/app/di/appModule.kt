@@ -57,6 +57,7 @@ import com.ibrohimapk3.learneasy.data.repository.ReviewRepositoryImpl
 import com.ibrohimapk3.learneasy.domain.repository.ReviewRepository
 import com.ibrohimapk3.learneasy.domain.usecase.review.AnswerReviewCardUseCase
 import com.ibrohimapk3.learneasy.domain.usecase.review.GetReviewQueueUseCase
+import com.ibrohimapk3.learneasy.presentation.screen.review.viewmodel.ReviewViewModel
 
 val appModule = module {
     single { AppPreferences(androidContext()) }
@@ -108,6 +109,7 @@ val appModule = module {
     factory { AnswerReviewCardUseCase(get()) }
 
     viewModel { WordTranslationViewModel(get(), get(), get()) }
+    viewModel { ReviewViewModel(get(), get(), get(), get()) }
 
     single<StoryRepository> { StoryRepositoryImpl(androidContext()) }
     factory { GetStoryListUseCase(get()) }
