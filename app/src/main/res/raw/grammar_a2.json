@@ -403,14 +403,14 @@
     ],
     "quiz": [
       {
-        "question": "She has ___ started her lunch; she is still eating.",
+        "question": "I haven't finished my homework ___",
         "options": [
           "just",
           "already",
           "yet",
           "ever"
         ],
-        "answer": "just"
+        "answer": "yet"
       },
       {
         "question": "We have ___ booked our tickets, so we are ready to go.",
