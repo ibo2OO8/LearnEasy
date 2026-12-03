@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.AutoStories
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Rule
 import androidx.compose.material.icons.filled.SortByAlpha
 import androidx.compose.material.icons.filled.SportsEsports
@@ -25,6 +26,7 @@ import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.MenuBut
 import com.ibrohimapk3.learneasy.presentation.screen.home.viewmodel.HomeScreenViewModel
 import com.ibrohimapk3.learneasy.presentation.ui.theme.GrammarFon
 import com.ibrohimapk3.learneasy.presentation.ui.theme.PlaysFon
+import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.SecondaryBlue
 import com.ibrohimapk3.learneasy.presentation.ui.theme.VocabularyFon
 import org.koin.androidx.compose.koinViewModel
@@ -47,12 +49,14 @@ fun HomeScreen(
     onGrammarClick: () -> Unit,
     onGamesClick: () -> Unit,
     onSettingsClick: () -> Unit,
+    onReviewClick: () -> Unit,
     modifier: Modifier = Modifier,
     vm: HomeScreenViewModel = koinViewModel(),
 ) {
     val level by vm.level.collectAsState()
     val userName by vm.userName.collectAsState()
     val streak by vm.streak.collectAsState()
+    val reviewCount by vm.reviewCount.collectAsState()
 
     Column(
         modifier = modifier
@@ -132,6 +136,20 @@ fun HomeScreen(
                 backgroundColor = PlaysFon,
                 contentColor = Color(0xFFB03A48),
                 onClick = onGamesClick,
+                modifier = Modifier.weight(1f)
+            )
+        }
+
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            MenuButtonCard(
+                label = stringResource(R.string.menu_review_count, reviewCount),
+                icon = Icons.Default.Refresh,
+                backgroundColor = PrimaryBlue,
+                contentColor = Color.White,
+                onClick = onReviewClick,
                 modifier = Modifier.weight(1f)
             )
         }

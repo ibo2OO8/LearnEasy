@@ -7,4 +7,11 @@ data class GrammarModel(
     val explanation: String,
     val formula: String?,
     var examples: List<String>,
+    val quiz: List<GrammarQuizQuestion> = emptyList(),
+)
+
+data class GrammarQuizQuestion(
+    val question: String,
+    val options: List<String>,
+    val answer: String,
 )

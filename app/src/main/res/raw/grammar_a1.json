@@ -10,6 +10,58 @@
       "She is 25 years old.",
       "They are from Spain.",
       "It is a big city."
+    ],
+    "quiz": [
+      {
+        "question": "I ___ a student.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "answer": "am"
+      },
+      {
+        "question": "They ___ from Spain.",
+        "options": [
+          "is",
+          "am",
+          "be",
+          "are"
+        ],
+        "answer": "are"
+      },
+      {
+        "question": "The cat ___ black.",
+        "options": [
+          "are",
+          "be",
+          "am",
+          "is"
+        ],
+        "answer": "is"
+      },
+      {
+        "question": "We ___ happy today.",
+        "options": [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        "answer": "are"
+      },
+      {
+        "question": "My name ___ Ali.",
+        "options": [
+          "am",
+          "are",
+          "be",
+          "is"
+        ],
+        "answer": "is"
+      }
     ]
   },
   {
@@ -23,6 +75,58 @@
       "We aren't tired.",
       "Are you a teacher?",
       "Is she your sister? — Yes, she is."
+    ],
+    "quiz": [
+      {
+        "question": "He ___ at home. (negative)",
+        "options": [
+          "isn't",
+          "aren't",
+          "don't",
+          "not is"
+        ],
+        "answer": "isn't"
+      },
+      {
+        "question": "___ they your friends?",
+        "options": [
+          "Is",
+          "Am",
+          "Are",
+          "Do"
+        ],
+        "answer": "Are"
+      },
+      {
+        "question": "We ___ ready yet. (negative)",
+        "options": [
+          "isn't",
+          "aren't",
+          "not are",
+          "doesn't"
+        ],
+        "answer": "aren't"
+      },
+      {
+        "question": "___ she a doctor?",
+        "options": [
+          "Are",
+          "Do",
+          "Is",
+          "Does"
+        ],
+        "answer": "Is"
+      },
+      {
+        "question": "You ___ late. (negative)",
+        "options": [
+          "isn't",
+          "aren't",
+          "am not",
+          "don't"
+        ],
+        "answer": "aren't"
+      }
     ]
   },
   {
@@ -36,6 +140,58 @@
       "He is my brother.",
       "It is a nice day.",
       "We are friends."
+    ],
+    "quiz": [
+      {
+        "question": "Maria is my sister. ___ is kind.",
+        "options": [
+          "He",
+          "She",
+          "It",
+          "They"
+        ],
+        "answer": "She"
+      },
+      {
+        "question": "Tom and I are friends. ___ study together.",
+        "options": [
+          "We",
+          "They",
+          "You",
+          "He"
+        ],
+        "answer": "We"
+      },
+      {
+        "question": "The dog is small. ___ is brown.",
+        "options": [
+          "He",
+          "She",
+          "It",
+          "They"
+        ],
+        "answer": "It"
+      },
+      {
+        "question": "My parents are at work. ___ are busy.",
+        "options": [
+          "We",
+          "They",
+          "It",
+          "He"
+        ],
+        "answer": "They"
+      },
+      {
+        "question": "Ali is from Tajikistan. ___ speaks Tajik.",
+        "options": [
+          "She",
+          "He",
+          "It",
+          "We"
+        ],
+        "answer": "He"
+      }
     ]
   },
   {
@@ -49,6 +205,58 @@
       "She eats an apple every day.",
       "The dog is very big.",
       "The sun is hot."
+    ],
+    "quiz": [
+      {
+        "question": "I have ___ apple.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "She is ___ teacher.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "answer": "a"
+      },
+      {
+        "question": "Please close ___ door. (the door is known)",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "answer": "the"
+      },
+      {
+        "question": "He eats ___ orange every day.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "___ sun is very bright today.",
+        "options": [
+          "A",
+          "An",
+          "The",
+          "—"
+        ],
+        "answer": "The"
+      }
     ]
   },
   {
@@ -62,6 +270,58 @@
       "There are three boxes on the table.",
       "The children are in the garden.",
       "Many people live in this city."
+    ],
+    "quiz": [
+      {
+        "question": "One book, two ___.",
+        "options": [
+          "book",
+          "books",
+          "bookes",
+          "bookies"
+        ],
+        "answer": "books"
+      },
+      {
+        "question": "One box, three ___.",
+        "options": [
+          "boxs",
+          "boxes",
+          "boxies",
+          "box"
+        ],
+        "answer": "boxes"
+      },
+      {
+        "question": "One city, two ___.",
+        "options": [
+          "citys",
+          "cities",
+          "cityes",
+          "city"
+        ],
+        "answer": "cities"
+      },
+      {
+        "question": "One child, two ___.",
+        "options": [
+          "childs",
+          "childes",
+          "children",
+          "child"
+        ],
+        "answer": "children"
+      },
+      {
+        "question": "There are five ___ in the room.",
+        "options": [
+          "person",
+          "persons",
+          "people",
+          "peoples"
+        ],
+        "answer": "people"
+      }
     ]
   },
   {
@@ -75,6 +335,58 @@
       "That is a beautiful car.",
       "These are my friends.",
       "Those books are very old."
+    ],
+    "quiz": [
+      {
+        "question": "___ is my book here in my hand.",
+        "options": [
+          "This",
+          "That",
+          "These",
+          "Those"
+        ],
+        "answer": "This"
+      },
+      {
+        "question": "___ are my shoes here beside me.",
+        "options": [
+          "This",
+          "That",
+          "These",
+          "Those"
+        ],
+        "answer": "These"
+      },
+      {
+        "question": "___ is your house over there.",
+        "options": [
+          "This",
+          "That",
+          "These",
+          "Those"
+        ],
+        "answer": "That"
+      },
+      {
+        "question": "___ birds are far away.",
+        "options": [
+          "This",
+          "That",
+          "These",
+          "Those"
+        ],
+        "answer": "Those"
+      },
+      {
+        "question": "This ___ my friend.",
+        "options": [
+          "are",
+          "am",
+          "is",
+          "be"
+        ],
+        "answer": "is"
+      }
     ]
   },
   {
@@ -88,6 +400,58 @@
       "Her name is Anna.",
       "We love our teacher.",
       "Their house is very big."
+    ],
+    "quiz": [
+      {
+        "question": "I have a sister. ___ name is Anna.",
+        "options": [
+          "My",
+          "Your",
+          "Her",
+          "Their"
+        ],
+        "answer": "Her"
+      },
+      {
+        "question": "You have a book. Is this ___ book?",
+        "options": [
+          "my",
+          "your",
+          "his",
+          "our"
+        ],
+        "answer": "your"
+      },
+      {
+        "question": "He has a car. ___ car is blue.",
+        "options": [
+          "Her",
+          "His",
+          "Its",
+          "Their"
+        ],
+        "answer": "His"
+      },
+      {
+        "question": "We live here. This is ___ home.",
+        "options": [
+          "our",
+          "their",
+          "your",
+          "his"
+        ],
+        "answer": "our"
+      },
+      {
+        "question": "The dog is eating ___ food.",
+        "options": [
+          "his",
+          "her",
+          "its",
+          "our"
+        ],
+        "answer": "its"
+      }
     ]
   },
   {
@@ -101,6 +465,58 @@
       "My mother's name is Elena.",
       "The girl's bag is red.",
       "Where is your sister's phone?"
+    ],
+    "quiz": [
+      {
+        "question": "This is ___ book. (the book belongs to Ali)",
+        "options": [
+          "Ali",
+          "Alis",
+          "Ali's",
+          "Alis'"
+        ],
+        "answer": "Ali's"
+      },
+      {
+        "question": "___ bike is new. (the bike belongs to my brother)",
+        "options": [
+          "My brother",
+          "My brothers",
+          "My brother's",
+          "My brothers's"
+        ],
+        "answer": "My brother's"
+      },
+      {
+        "question": "The ___ toys are in the box. (the toys belong to the girls)",
+        "options": [
+          "girls",
+          "girl's",
+          "girls'",
+          "girls's"
+        ],
+        "answer": "girls'"
+      },
+      {
+        "question": "That is ___ house. (the house belongs to Sam)",
+        "options": [
+          "Sam",
+          "Sams",
+          "Sam's",
+          "Sams'"
+        ],
+        "answer": "Sam's"
+      },
+      {
+        "question": "The ___ room is clean. (the room belongs to the children)",
+        "options": [
+          "children's",
+          "childrens",
+          "children",
+          "child's"
+        ],
+        "answer": "children's"
+      }
     ]
   },
   {
@@ -114,6 +530,58 @@
       "She has got two sisters.",
       "We haven't got a car.",
       "Has he got a dog?"
+    ],
+    "quiz": [
+      {
+        "question": "I ___ a new phone.",
+        "options": [
+          "has got",
+          "have got",
+          "got has",
+          "am got"
+        ],
+        "answer": "have got"
+      },
+      {
+        "question": "She ___ two brothers.",
+        "options": [
+          "have got",
+          "has got",
+          "is got",
+          "got have"
+        ],
+        "answer": "has got"
+      },
+      {
+        "question": "They ___ a big garden.",
+        "options": [
+          "has got",
+          "have got",
+          "are got",
+          "got has"
+        ],
+        "answer": "have got"
+      },
+      {
+        "question": "___ he got a bicycle?",
+        "options": [
+          "Have",
+          "Has",
+          "Is",
+          "Does"
+        ],
+        "answer": "Has"
+      },
+      {
+        "question": "We ___ any milk.",
+        "options": [
+          "hasn't got",
+          "haven't got",
+          "isn't got",
+          "don't got"
+        ],
+        "answer": "haven't got"
+      }
     ]
   },
   {
@@ -127,6 +595,58 @@
       "She works at a school.",
       "They live in London.",
       "He studies English on Mondays."
+    ],
+    "quiz": [
+      {
+        "question": "She ___ to school every day.",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "is go"
+        ],
+        "answer": "goes"
+      },
+      {
+        "question": "I ___ coffee in the morning.",
+        "options": [
+          "drinks",
+          "drink",
+          "drinking",
+          "am drink"
+        ],
+        "answer": "drink"
+      },
+      {
+        "question": "They ___ football on Saturdays.",
+        "options": [
+          "plays",
+          "play",
+          "playing",
+          "are play"
+        ],
+        "answer": "play"
+      },
+      {
+        "question": "My father ___ in a bank.",
+        "options": [
+          "work",
+          "works",
+          "working",
+          "is work"
+        ],
+        "answer": "works"
+      },
+      {
+        "question": "We ___ English at school.",
+        "options": [
+          "studies",
+          "study",
+          "studying",
+          "are study"
+        ],
+        "answer": "study"
+      }
     ]
   },
   {
@@ -140,6 +660,58 @@
       "He doesn't work on Sundays.",
       "We don't have a car.",
       "She doesn't speak French."
+    ],
+    "quiz": [
+      {
+        "question": "I ___ like tea.",
+        "options": [
+          "doesn't",
+          "don't",
+          "am not",
+          "not"
+        ],
+        "answer": "don't"
+      },
+      {
+        "question": "He ___ play tennis.",
+        "options": [
+          "don't",
+          "isn't",
+          "doesn't",
+          "not"
+        ],
+        "answer": "doesn't"
+      },
+      {
+        "question": "They ___ live in London.",
+        "options": [
+          "doesn't",
+          "don't",
+          "aren't",
+          "not"
+        ],
+        "answer": "don't"
+      },
+      {
+        "question": "Sara ___ eat meat.",
+        "options": [
+          "don't",
+          "isn't",
+          "doesn't",
+          "not"
+        ],
+        "answer": "doesn't"
+      },
+      {
+        "question": "We ___ watch TV every evening.",
+        "options": [
+          "doesn't",
+          "don't",
+          "aren't",
+          "not"
+        ],
+        "answer": "don't"
+      }
     ]
   },
   {
@@ -153,6 +725,58 @@
       "Does she live in Paris?",
       "Where do they work?",
       "Do you speak English? — Yes, I do."
+    ],
+    "quiz": [
+      {
+        "question": "___ you speak English?",
+        "options": [
+          "Does",
+          "Do",
+          "Are",
+          "Is"
+        ],
+        "answer": "Do"
+      },
+      {
+        "question": "___ he work here?",
+        "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Has"
+        ],
+        "answer": "Does"
+      },
+      {
+        "question": "Where ___ they live?",
+        "options": [
+          "does",
+          "do",
+          "are",
+          "is"
+        ],
+        "answer": "do"
+      },
+      {
+        "question": "What time ___ your sister get up?",
+        "options": [
+          "do",
+          "is",
+          "does",
+          "are"
+        ],
+        "answer": "does"
+      },
+      {
+        "question": "___ we need a ticket?",
+        "options": [
+          "Does",
+          "Do",
+          "Are",
+          "Is"
+        ],
+        "answer": "Do"
+      }
     ]
   },
   {
@@ -166,6 +790,58 @@
       "He usually goes to bed at 11.",
       "She is never late.",
       "We sometimes eat out."
+    ],
+    "quiz": [
+      {
+        "question": "I ___ get up at seven. (every day)",
+        "options": [
+          "never",
+          "usually",
+          "rarely",
+          "hardly"
+        ],
+        "answer": "usually"
+      },
+      {
+        "question": "She is ___ late. (0% of the time)",
+        "options": [
+          "always",
+          "often",
+          "sometimes",
+          "never"
+        ],
+        "answer": "never"
+      },
+      {
+        "question": "They ___ play tennis on Sundays. (every Sunday)",
+        "options": [
+          "always",
+          "never",
+          "rarely",
+          "sometimes"
+        ],
+        "answer": "always"
+      },
+      {
+        "question": "He ___ is tired after work.",
+        "options": [
+          "often",
+          "is often",
+          "often is",
+          "does often"
+        ],
+        "answer": "is often"
+      },
+      {
+        "question": "We ___ go to the cinema, maybe once a month.",
+        "options": [
+          "always",
+          "usually",
+          "sometimes",
+          "never"
+        ],
+        "answer": "sometimes"
+      }
     ]
   },
   {
@@ -179,6 +855,58 @@
       "There are three chairs in the room.",
       "There isn't a bank near here.",
       "Are there any shops in your street?"
+    ],
+    "quiz": [
+      {
+        "question": "___ a book on the table.",
+        "options": [
+          "There are",
+          "There is",
+          "They are",
+          "It are"
+        ],
+        "answer": "There is"
+      },
+      {
+        "question": "___ three apples in the bag.",
+        "options": [
+          "There is",
+          "There are",
+          "It is",
+          "They is"
+        ],
+        "answer": "There are"
+      },
+      {
+        "question": "___ any milk in the fridge?",
+        "options": [
+          "Are there",
+          "Is there",
+          "There are",
+          "There is"
+        ],
+        "answer": "Is there"
+      },
+      {
+        "question": "There ___ two chairs in the room.",
+        "options": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "answer": "are"
+      },
+      {
+        "question": "There ___ a park near my house.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "be"
+        ],
+        "answer": "is"
+      }
     ]
   },
   {
@@ -192,6 +920,58 @@
       "She can't drive a car.",
       "Can you help me, please?",
       "He can speak three languages."
+    ],
+    "quiz": [
+      {
+        "question": "Birds ___ fly.",
+        "options": [
+          "can",
+          "cans",
+          "are can",
+          "can to"
+        ],
+        "answer": "can"
+      },
+      {
+        "question": "I ___ swim, so I stay on the beach.",
+        "options": [
+          "can",
+          "can't",
+          "don't can",
+          "am not"
+        ],
+        "answer": "can't"
+      },
+      {
+        "question": "___ you help me, please?",
+        "options": [
+          "Are",
+          "Do",
+          "Can",
+          "Have"
+        ],
+        "answer": "Can"
+      },
+      {
+        "question": "He can ___ very fast.",
+        "options": [
+          "runs",
+          "running",
+          "run",
+          "to run"
+        ],
+        "answer": "run"
+      },
+      {
+        "question": "She ___ speak French. (negative)",
+        "options": [
+          "can not to",
+          "doesn't can",
+          "can't",
+          "isn't can"
+        ],
+        "answer": "can't"
+      }
     ]
   },
   {
@@ -205,6 +985,58 @@
       "Don't touch it!",
       "Sit down and listen.",
       "Let's play football."
+    ],
+    "quiz": [
+      {
+        "question": "___ the door, please.",
+        "options": [
+          "Opens",
+          "Opening",
+          "Open",
+          "To open"
+        ],
+        "answer": "Open"
+      },
+      {
+        "question": "___ touch that hot pan!",
+        "options": [
+          "No",
+          "Don't",
+          "Doesn't",
+          "Not"
+        ],
+        "answer": "Don't"
+      },
+      {
+        "question": "___ go to the park.",
+        "options": [
+          "Let's",
+          "Let",
+          "We let's",
+          "Lets to"
+        ],
+        "answer": "Let's"
+      },
+      {
+        "question": "___ your name here.",
+        "options": [
+          "Writes",
+          "Write",
+          "Writing",
+          "To write"
+        ],
+        "answer": "Write"
+      },
+      {
+        "question": "___ run in the classroom.",
+        "options": [
+          "Doesn't",
+          "Not",
+          "Don't",
+          "Aren't"
+        ],
+        "answer": "Don't"
+      }
     ]
   },
   {
@@ -218,6 +1050,58 @@
       "My keys are in my bag.",
       "The ball is under the table.",
       "The bank is next to the school."
+    ],
+    "quiz": [
+      {
+        "question": "The keys are ___ the bag.",
+        "options": [
+          "in",
+          "on",
+          "under",
+          "between"
+        ],
+        "answer": "in"
+      },
+      {
+        "question": "The cup is ___ the table.",
+        "options": [
+          "in",
+          "on",
+          "under",
+          "behind"
+        ],
+        "answer": "on"
+      },
+      {
+        "question": "The cat is sleeping ___ the chair.",
+        "options": [
+          "in",
+          "on",
+          "under",
+          "between"
+        ],
+        "answer": "under"
+      },
+      {
+        "question": "The picture is ___ the wall.",
+        "options": [
+          "in",
+          "on",
+          "under",
+          "between"
+        ],
+        "answer": "on"
+      },
+      {
+        "question": "My shoes are ___ the bed.",
+        "options": [
+          "in",
+          "on",
+          "under",
+          "between"
+        ],
+        "answer": "under"
+      }
     ]
   },
   {
@@ -231,6 +1115,58 @@
       "We have English on Monday.",
       "She was born in 1998.",
       "It is cold in winter."
+    ],
+    "quiz": [
+      {
+        "question": "The lesson starts ___ 9 o'clock.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "answer": "at"
+      },
+      {
+        "question": "We visit our grandparents ___ Sunday.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "answer": "on"
+      },
+      {
+        "question": "My birthday is ___ July.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "answer": "in"
+      },
+      {
+        "question": "It is cold ___ winter.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "answer": "in"
+      },
+      {
+        "question": "The meeting is ___ Monday morning.",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ],
+        "answer": "on"
+      }
     ]
   },
   {
@@ -244,6 +1180,58 @@
       "She is cooking dinner.",
       "They aren't watching TV.",
       "Are you listening to me?"
+    ],
+    "quiz": [
+      {
+        "question": "I ___ dinner right now.",
+        "options": [
+          "cook",
+          "cooks",
+          "am cooking",
+          "cooking"
+        ],
+        "answer": "am cooking"
+      },
+      {
+        "question": "She ___ a book at the moment.",
+        "options": [
+          "read",
+          "reads",
+          "is reading",
+          "are reading"
+        ],
+        "answer": "is reading"
+      },
+      {
+        "question": "They ___ football now.",
+        "options": [
+          "play",
+          "are playing",
+          "is playing",
+          "plays"
+        ],
+        "answer": "are playing"
+      },
+      {
+        "question": "We ___ TV right now.",
+        "options": [
+          "aren't watching",
+          "don't watching",
+          "isn't watching",
+          "not watch"
+        ],
+        "answer": "aren't watching"
+      },
+      {
+        "question": "___ he sleeping now?",
+        "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+        ],
+        "answer": "Is"
+      }
     ]
   },
   {
@@ -257,6 +1245,58 @@
       "Where do you live?",
       "Why are you late?",
       "How old is she?"
+    ],
+    "quiz": [
+      {
+        "question": "___ is your name?",
+        "options": [
+          "Who",
+          "What",
+          "Where",
+          "When"
+        ],
+        "answer": "What"
+      },
+      {
+        "question": "___ do you live? — In Dushanbe.",
+        "options": [
+          "When",
+          "Who",
+          "Where",
+          "Why"
+        ],
+        "answer": "Where"
+      },
+      {
+        "question": "___ is your birthday? — In May.",
+        "options": [
+          "When",
+          "What",
+          "Where",
+          "Who"
+        ],
+        "answer": "When"
+      },
+      {
+        "question": "___ are you happy? — Because I passed the test.",
+        "options": [
+          "Who",
+          "Where",
+          "Why",
+          "What"
+        ],
+        "answer": "Why"
+      },
+      {
+        "question": "___ is that man? — He is my teacher.",
+        "options": [
+          "When",
+          "Who",
+          "Where",
+          "How many"
+        ],
+        "answer": "Who"
+      }
     ]
   },
   {
@@ -270,6 +1310,58 @@
       "There isn't any milk in the fridge.",
       "Do you have any brothers?",
       "Would you like some water?"
+    ],
+    "quiz": [
+      {
+        "question": "There are ___ eggs in the fridge.",
+        "options": [
+          "some",
+          "any",
+          "much",
+          "a"
+        ],
+        "answer": "some"
+      },
+      {
+        "question": "We haven't got ___ bread.",
+        "options": [
+          "some",
+          "any",
+          "many",
+          "an"
+        ],
+        "answer": "any"
+      },
+      {
+        "question": "Would you like ___ tea?",
+        "options": [
+          "any",
+          "some",
+          "many",
+          "a"
+        ],
+        "answer": "some"
+      },
+      {
+        "question": "Are there ___ oranges on the table?",
+        "options": [
+          "some",
+          "any",
+          "much",
+          "an"
+        ],
+        "answer": "any"
+      },
+      {
+        "question": "I need ___ water, please.",
+        "options": [
+          "some",
+          "any",
+          "many",
+          "a"
+        ],
+        "answer": "some"
+      }
     ]
   },
   {
@@ -283,6 +1375,58 @@
       "How much sugar do you need?",
       "How much is this T-shirt?",
       "I have a lot of friends."
+    ],
+    "quiz": [
+      {
+        "question": "How ___ apples do you need?",
+        "options": [
+          "much",
+          "many",
+          "some",
+          "any"
+        ],
+        "answer": "many"
+      },
+      {
+        "question": "How ___ water is in the bottle?",
+        "options": [
+          "much",
+          "many",
+          "few",
+          "several"
+        ],
+        "answer": "much"
+      },
+      {
+        "question": "How ___ students are in your class?",
+        "options": [
+          "much",
+          "many",
+          "any",
+          "some"
+        ],
+        "answer": "many"
+      },
+      {
+        "question": "How ___ sugar do you want?",
+        "options": [
+          "many",
+          "much",
+          "few",
+          "several"
+        ],
+        "answer": "much"
+      },
+      {
+        "question": "How ___ chairs are there?",
+        "options": [
+          "much",
+          "many",
+          "little",
+          "any"
+        ],
+        "answer": "many"
+      }
     ]
   },
   {
@@ -296,6 +1440,58 @@
       "I can see him.",
       "Please help us.",
       "Give it to them."
+    ],
+    "quiz": [
+      {
+        "question": "I know Tom. I see ___ every day.",
+        "options": [
+          "he",
+          "him",
+          "his",
+          "they"
+        ],
+        "answer": "him"
+      },
+      {
+        "question": "This is Anna. Do you know ___?",
+        "options": [
+          "she",
+          "her",
+          "hers",
+          "they"
+        ],
+        "answer": "her"
+      },
+      {
+        "question": "We are here. Can you help ___?",
+        "options": [
+          "we",
+          "our",
+          "us",
+          "they"
+        ],
+        "answer": "us"
+      },
+      {
+        "question": "I like these flowers. I bought ___ yesterday.",
+        "options": [
+          "they",
+          "them",
+          "their",
+          "it"
+        ],
+        "answer": "them"
+      },
+      {
+        "question": "The dog is hungry. Please feed ___.",
+        "options": [
+          "it",
+          "its",
+          "he",
+          "they"
+        ],
+        "answer": "it"
+      }
     ]
   },
   {
@@ -309,6 +1505,58 @@
       "They were tired after the trip.",
       "She wasn't happy.",
       "Were you in London last year?"
+    ],
+    "quiz": [
+      {
+        "question": "I ___ at home yesterday.",
+        "options": [
+          "was",
+          "were",
+          "am",
+          "be"
+        ],
+        "answer": "was"
+      },
+      {
+        "question": "They ___ tired after the trip.",
+        "options": [
+          "was",
+          "were",
+          "are",
+          "is"
+        ],
+        "answer": "were"
+      },
+      {
+        "question": "She ___ happy last night.",
+        "options": [
+          "were",
+          "was",
+          "is",
+          "be"
+        ],
+        "answer": "was"
+      },
+      {
+        "question": "___ you at school yesterday?",
+        "options": [
+          "Was",
+          "Were",
+          "Are",
+          "Did"
+        ],
+        "answer": "Were"
+      },
+      {
+        "question": "We ___ not late for the lesson.",
+        "options": [
+          "was",
+          "were",
+          "are",
+          "is"
+        ],
+        "answer": "were"
+      }
     ]
   },
   {
@@ -322,6 +1570,58 @@
       "She studied English last year.",
       "We didn't play football.",
       "Did they visit you?"
+    ],
+    "quiz": [
+      {
+        "question": "We ___ the museum yesterday.",
+        "options": [
+          "visit",
+          "visited",
+          "visiting",
+          "visits"
+        ],
+        "answer": "visited"
+      },
+      {
+        "question": "She ___ TV last night.",
+        "options": [
+          "watch",
+          "watched",
+          "watches",
+          "watching"
+        ],
+        "answer": "watched"
+      },
+      {
+        "question": "They ___ to the music yesterday.",
+        "options": [
+          "listen",
+          "listened",
+          "listens",
+          "listening"
+        ],
+        "answer": "listened"
+      },
+      {
+        "question": "He didn't ___ the window.",
+        "options": [
+          "opened",
+          "opens",
+          "open",
+          "opening"
+        ],
+        "answer": "open"
+      },
+      {
+        "question": "___ you clean your room yesterday?",
+        "options": [
+          "Do",
+          "Did",
+          "Were",
+          "Are"
+        ],
+        "answer": "Did"
+      }
     ]
   },
   {
@@ -335,6 +1635,58 @@
       "She loves reading books.",
       "We hate waking up early.",
       "He doesn't like cooking."
+    ],
+    "quiz": [
+      {
+        "question": "I like ___ books in the evening.",
+        "options": [
+          "read",
+          "reads",
+          "reading",
+          "to reading"
+        ],
+        "answer": "reading"
+      },
+      {
+        "question": "She loves ___ to music.",
+        "options": [
+          "listen",
+          "listening",
+          "listens",
+          "to listening"
+        ],
+        "answer": "listening"
+      },
+      {
+        "question": "They hate ___ early on Sundays.",
+        "options": [
+          "get up",
+          "getting up",
+          "gets up",
+          "to getting up"
+        ],
+        "answer": "getting up"
+      },
+      {
+        "question": "He likes ___ football with his friends.",
+        "options": [
+          "playing",
+          "play",
+          "plays",
+          "to playing"
+        ],
+        "answer": "playing"
+      },
+      {
+        "question": "We love ___ new places.",
+        "options": [
+          "visit",
+          "visiting",
+          "visits",
+          "to visiting"
+        ],
+        "answer": "visiting"
+      }
     ]
   }
 ]
