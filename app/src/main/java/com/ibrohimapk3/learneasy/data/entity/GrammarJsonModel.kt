@@ -10,4 +10,12 @@ data class GrammarJsonModel(
     val explanation: String,
     val formula: String?,
     var examples: List<String>,
+    val quiz: List<GrammarQuizQuestionJsonModel> = emptyList(),
+)
+
+@Serializable
+data class GrammarQuizQuestionJsonModel(
+    val question: String,
+    val options: List<String>,
+    val answer: String,
 )

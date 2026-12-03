@@ -15,7 +15,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.ibrohimapk3.learneasy.presentation.ui.theme.BgCardBlue
 
-/** Белая карточка раздела настроек с единым стилем. */
 @Composable
 fun SettingsCard(content: @Composable ColumnScope.() -> Unit) {
     Card(
