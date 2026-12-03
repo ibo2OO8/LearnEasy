@@ -5,7 +5,6 @@ import com.ibrohimapk3.learneasy.data.entity.LevelQuizJsonModel
 import com.ibrohimapk3.learneasy.data.entity.StoryJsonModel
 import com.ibrohimapk3.learneasy.data.entity.VocabularyJsonModel
 import com.ibrohimapk3.learneasy.domain.entity.GrammarModel
-import com.ibrohimapk3.learneasy.domain.entity.GrammarQuizQuestion
 import com.ibrohimapk3.learneasy.domain.entity.LevelQuizModel
 import com.ibrohimapk3.learneasy.domain.entity.StoryModel
 import com.ibrohimapk3.learneasy.domain.entity.VocabularyModel
@@ -32,7 +31,6 @@ fun GrammarJsonModel.toDomain() = GrammarModel(
     explanation = explanation,
     formula = formula,
     examples = examples,
-    quiz = quiz.map { GrammarQuizQuestion(it.question, it.options, it.answer) },
 )
 
 fun LevelQuizJsonModel.toDomain() = LevelQuizModel(
