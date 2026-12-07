@@ -104,4 +104,40 @@
     <string name="vocabulary_search_empty">Чизе ёфт нашуд</string>
     <string name="vocabulary_category_title">Категория</string>
     <string name="vocabulary_category_all">Ҳама категорияҳо</string>
+
+    <!-- Такрор -->
+    <string name="menu_review_count">Имрӯз такрор: %1$d</string>
+    <string name="review_title">Такрор</string>
+    <string name="review_show_answer">Ҷавобро нишон деҳ</string>
+    <string name="review_again">Аз нав</string>
+    <string name="review_hard">Душвор</string>
+    <string name="review_good">Хуб</string>
+    <string name="review_easy">Осон</string>
+    <string name="review_interval">пас аз %1$d рӯз</string>
+    <string name="review_progress">%1$d аз %2$d</string>
+    <string name="review_speak">Талаффуз кардан</string>
+    <string name="review_back">Бозгашт</string>
+    <string name="review_empty_no_favorites">Барои такрор кардани калимаҳо, онҳоро дар луғат ба интихобшуда илова кунед</string>
+    <string name="review_settings_section">Такрор</string>
+    <string name="review_daily_limit">Калимаҳо дар як сессия</string>
+    <string name="review_direction">Самт</string>
+    <string name="review_dir_en_ru">Англисӣ → Тоҷикӣ</string>
+    <string name="review_dir_ru_en">Тоҷикӣ → Англисӣ</string>
+    <string name="review_choose_translation">Тарҷумаро нависед</string>
+    <string name="review_type_answer">Ҷавоби шумо</string>
+    <string name="review_next">Минбаъд</string>
+    <string name="review_correct">Дуруст!</string>
+    <string name="review_wrong">Нодуруст. Ҷавоби дуруст:</string>
+    <string name="review_you_typed">Шумо навиштед: %1$s</string>
+
+    <!-- Тест по грамматике -->
+    <string name="grammar_take_quiz">Тестро супоред →</string>
+    <string name="grammar_quiz_title">Тест</string>
+    <string name="grammar_quiz_empty">Барои ин мавзӯъ ҳанӯз тест нест</string>
+    <string name="grammar_quiz_counter">Савол %1$d аз %2$d</string>
+    <string name="grammar_quiz_all_correct">Ҳамаи ҷавобҳо дуруст! 🎉</string>
+    <string name="grammar_quiz_mistakes_title">Таҳлили хатогиҳо</string>
+    <string name="grammar_quiz_your_answer">Ҷавоби шумо: %1$s</string>
+    <string name="grammar_quiz_correct_answer">Дуруст: %1$s</string>
+    <string name="grammar_quiz_back_to_topic">Ба мавзӯъ</string>
 </resources>
