@@ -1,6 +1,5 @@
 package com.ibrohimapk3.learneasy.presentation.screen.game.viewmodel
 
-import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.ibrohimapk3.learneasy.domain.entity.VocabularyModel
@@ -42,7 +41,6 @@ class WordTranslationViewModel(
                 level = getLevelUseCase.getLevel()
             } catch (e: Exception) {
             }
-            Log.d("log123", level.toString())
             val vocabulary = getAllVocabularyUseCase.invoke(level.toString())
 
             _list.value = vocabulary

@@ -54,7 +54,7 @@ fun GrammarScreen(
                 }
                 items(vmList.value, key = { it.id }) { topic ->
                     ContentCard(
-                        description = topic.examples[0],
+                        description = topic.examples.firstOrNull().orEmpty(),
                         title = topic.title,
                         onClick = {
                             if (isEnabled) {

@@ -35,7 +35,7 @@
 
     <!-- Алфавит, словарь, грамматика, истории -->
     <string name="alphabet_header">Давайте выучим английский алфавит!</string>
-    <string name="vocabulary_level_header">200 Слов на Уровень %1$s</string>
+    <string name="vocabulary_level_header">Слова на уровень %1$s</string>
     <string name="vocabulary_filter_all">Все</string>
     <string name="vocabulary_filter_favorites">Избранное</string>
     <string name="vocabulary_favorites_empty">Пока нет избранных слов</string>

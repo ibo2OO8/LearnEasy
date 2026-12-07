@@ -26,7 +26,7 @@
 
     <!-- Алифбо, луғат, грамматика, ҳикояҳо -->
     <string name="alphabet_header">Биёед алифбои англисиро ёд гирем!</string>
-    <string name="vocabulary_level_header">200 калима барои сатҳи %1$s</string>
+    <string name="vocabulary_level_header">Калимаҳо барои сатҳи %1$s</string>
     <string name="grammar_choose_topic">Мавзӯъро интихоб кунед, то малакаҳои худро такмил диҳед</string>
     <string name="grammar_examples">Мисолҳо:</string>
     <string name="stories_title">Рӯйхати ҳикояҳо</string>

@@ -27,15 +27,9 @@ class VocabularyRepositoryImpl(
         return Json { ignoreUnknownKeys = true }.decodeFromString(text)
     }
 
-
-
     override suspend fun getAllItem(level : String): List<VocabularyModel> {
         val language = languageRepository.getLanguage()
         val list = loadItems(context, level).map { it.toDomain(language) }
         return list
-    }
-
-    override fun getVocabularyExample(id: String): String {
-        TODO("Not yet implemented")
     }
 }

@@ -60,7 +60,7 @@ fun GrammarItemScreen(
         ) {
             Text(
                 modifier = Modifier.padding(top = 10.dp),
-                text = item?.title ?: "error",
+                text = item?.title.orEmpty(),
                 fontSize = 22.sp,
                 fontWeight = FontWeight.Bold,
                 color = Color.Black,
