@@ -10,6 +10,58 @@
       "She would have passed if she had studied more.",
       "If we had left earlier, we might have caught the train.",
       "What would you have done if you had lost your job?"
+    ],
+    "quiz": [
+      {
+        "question": "If I ___ earlier, I would have caught the train.",
+        "options": [
+          "left",
+          "had left",
+          "would leave",
+          "have left"
+        ],
+        "answer": "had left"
+      },
+      {
+        "question": "She would have called you if she ___ your number.",
+        "options": [
+          "had had",
+          "would have",
+          "has had",
+          "would have had"
+        ],
+        "answer": "had had"
+      },
+      {
+        "question": "If they had booked in advance, they ___ a cheaper room.",
+        "options": [
+          "would find",
+          "would have found",
+          "had found",
+          "will find"
+        ],
+        "answer": "would have found"
+      },
+      {
+        "question": "We ___ the match if our best player hadn't been injured.",
+        "options": [
+          "might have won",
+          "might win",
+          "had won",
+          "will have won"
+        ],
+        "answer": "might have won"
+      },
+      {
+        "question": "If he ___ the warning, he wouldn't have made that mistake.",
+        "options": [
+          "noticed",
+          "had noticed",
+          "would notice",
+          "has noticed"
+        ],
+        "answer": "had noticed"
+      }
     ]
   },
   {
@@ -23,6 +75,58 @@
       "If she were more careful, she wouldn't have broken the vase.",
       "If they had booked earlier, they would be on holiday now.",
       "If I weren't afraid of flying, I would have gone to Japan."
+    ],
+    "quiz": [
+      {
+        "question": "He isn't a doctor now because he didn't study medicine. If he ___ medicine, he would be a doctor now.",
+        "options": [
+          "studied",
+          "had studied",
+          "would study",
+          "has studied"
+        ],
+        "answer": "had studied"
+      },
+      {
+        "question": "She missed the deadline yesterday because she is disorganized. If she ___ more organized, she wouldn't have missed it.",
+        "options": [
+          "were",
+          "had been",
+          "would be",
+          "is"
+        ],
+        "answer": "were"
+      },
+      {
+        "question": "I didn't bring an umbrella, so I'm wet now. If I ___ an umbrella, I wouldn't be wet.",
+        "options": [
+          "brought",
+          "had brought",
+          "would bring",
+          "have brought"
+        ],
+        "answer": "had brought"
+      },
+      {
+        "question": "He is tired now because he went to bed late. If he ___ to bed earlier, he wouldn't be so tired.",
+        "options": [
+          "went",
+          "had gone",
+          "would go",
+          "has gone"
+        ],
+        "answer": "had gone"
+      },
+      {
+        "question": "They don't live near us, so they didn't come to dinner. If they ___ closer, they would have come.",
+        "options": [
+          "lived",
+          "had lived",
+          "would live",
+          "live"
+        ],
+        "answer": "lived"
+      }
     ]
   },
   {
@@ -36,6 +140,58 @@
       "She wishes she had told him the truth.",
       "If only it would stop raining!",
       "I wish you wouldn't leave your shoes there."
+    ],
+    "quiz": [
+      {
+        "question": "I wish I ___ speak Japanese; it would be useful for my job.",
+        "options": [
+          "can",
+          "could",
+          "will",
+          "have"
+        ],
+        "answer": "could"
+      },
+      {
+        "question": "If only we ___ that hotel; the service was terrible.",
+        "options": [
+          "didn't choose",
+          "hadn't chosen",
+          "wouldn't choose",
+          "haven't chosen"
+        ],
+        "answer": "hadn't chosen"
+      },
+      {
+        "question": "I wish you ___ making so much noise; I'm trying to work.",
+        "options": [
+          "stop",
+          "would stop",
+          "will stop",
+          "stopped yesterday"
+        ],
+        "answer": "would stop"
+      },
+      {
+        "question": "If only she ___ closer to her family now.",
+        "options": [
+          "lived",
+          "had lived",
+          "would live",
+          "lives"
+        ],
+        "answer": "lived"
+      },
+      {
+        "question": "He wishes he ___ the secret at the party last night.",
+        "options": [
+          "didn't tell",
+          "wouldn't tell",
+          "hadn't told",
+          "hasn't told"
+        ],
+        "answer": "hadn't told"
+      }
     ]
   },
   {
@@ -49,6 +205,58 @@
       "I was tired because I had been running.",
       "How long had they been waiting before the bus came?",
       "The ground was wet; it had been raining all night."
+    ],
+    "quiz": [
+      {
+        "question": "By the time the bus arrived, we ___ for an hour.",
+        "options": [
+          "waited",
+          "had been waiting",
+          "have been waiting",
+          "were waited"
+        ],
+        "answer": "had been waiting"
+      },
+      {
+        "question": "Her eyes were red because she ___.",
+        "options": [
+          "had been crying",
+          "has cried",
+          "was cried",
+          "is crying"
+        ],
+        "answer": "had been crying"
+      },
+      {
+        "question": "How long ___ you ___ before you took a break?",
+        "options": [
+          "had / been studying",
+          "have / studied",
+          "were / study",
+          "did / been studying"
+        ],
+        "answer": "had / been studying"
+      },
+      {
+        "question": "The ground was wet because it ___ all night.",
+        "options": [
+          "had been raining",
+          "has been raining",
+          "was rain",
+          "rained tomorrow"
+        ],
+        "answer": "had been raining"
+      },
+      {
+        "question": "They ___ for the company for ten years before it closed.",
+        "options": [
+          "had been working",
+          "have been working",
+          "were work",
+          "are working"
+        ],
+        "answer": "had been working"
+      }
     ]
   },
   {
@@ -62,6 +270,58 @@
       "She will be working late tonight.",
       "Will you be using your laptop this evening?",
       "They will be waiting for us at the station."
+    ],
+    "quiz": [
+      {
+        "question": "This time tomorrow, I ___ over the Atlantic.",
+        "options": [
+          "will fly",
+          "will be flying",
+          "am fly",
+          "will have fly"
+        ],
+        "answer": "will be flying"
+      },
+      {
+        "question": "At 9 p.m. tonight, we ___ dinner with the clients.",
+        "options": [
+          "will have",
+          "will be having",
+          "are have",
+          "will have had"
+        ],
+        "answer": "will be having"
+      },
+      {
+        "question": "___ you ___ the car at 6 p.m.? I need to borrow it.",
+        "options": [
+          "Will / use",
+          "Will / be using",
+          "Are / used",
+          "Have / use"
+        ],
+        "answer": "Will / be using"
+      },
+      {
+        "question": "Next week, she ___ at a conference in Berlin.",
+        "options": [
+          "will speak",
+          "will be speaking",
+          "speaks yesterday",
+          "will have spoke"
+        ],
+        "answer": "will be speaking"
+      },
+      {
+        "question": "Don't call at noon; they ___ an important meeting then.",
+        "options": [
+          "will have",
+          "will be having",
+          "are had",
+          "have had"
+        ],
+        "answer": "will be having"
+      }
     ]
   },
   {
@@ -75,6 +335,58 @@
       "She will have left by the time you arrive.",
       "By 2030 they will have built a new bridge.",
       "In May we will have been married for ten years."
+    ],
+    "quiz": [
+      {
+        "question": "By the end of this month, she ___ the course.",
+        "options": [
+          "will complete",
+          "will have completed",
+          "will be complete",
+          "has completed"
+        ],
+        "answer": "will have completed"
+      },
+      {
+        "question": "By 2030, they ___ in this house for twenty years.",
+        "options": [
+          "will live",
+          "will have been living",
+          "will be live",
+          "have lived"
+        ],
+        "answer": "will have been living"
+      },
+      {
+        "question": "The guests ___ by the time we get home.",
+        "options": [
+          "will arrive",
+          "will have arrived",
+          "will be arrive",
+          "are arriving yesterday"
+        ],
+        "answer": "will have arrived"
+      },
+      {
+        "question": "By 6 p.m., I ___ for eight hours, so I'll be tired.",
+        "options": [
+          "will have been driving",
+          "will drive",
+          "will be driven",
+          "have driven"
+        ],
+        "answer": "will have been driving"
+      },
+      {
+        "question": "How many pages ___ you ___ by tomorrow morning?",
+        "options": [
+          "will / read",
+          "will / have read",
+          "are / reading",
+          "have / read"
+        ],
+        "answer": "will / have read"
+      }
     ]
   },
   {
@@ -88,6 +400,58 @@
       "A new hospital will be built next year.",
       "This problem must be solved immediately.",
       "The house is being repainted at the moment."
+    ],
+    "quiz": [
+      {
+        "question": "The new bridge ___ by the end of next year.",
+        "options": [
+          "will complete",
+          "will be completed",
+          "will have completed",
+          "is completing"
+        ],
+        "answer": "will be completed"
+      },
+      {
+        "question": "The documents ___ right now, so please wait.",
+        "options": [
+          "are being checked",
+          "are checked yesterday",
+          "have checking",
+          "were checked now"
+        ],
+        "answer": "are being checked"
+      },
+      {
+        "question": "All the tickets ___ before we arrived.",
+        "options": [
+          "had been sold",
+          "have been selling",
+          "were sell",
+          "are sold tomorrow"
+        ],
+        "answer": "had been sold"
+      },
+      {
+        "question": "The safety instructions must ___ before takeoff.",
+        "options": [
+          "be followed",
+          "follow",
+          "have followed",
+          "be following"
+        ],
+        "answer": "be followed"
+      },
+      {
+        "question": "The report ___ by the manager every Monday.",
+        "options": [
+          "reviews",
+          "is reviewed",
+          "was reviewing",
+          "has review"
+        ],
+        "answer": "is reviewed"
+      }
     ]
   },
   {
@@ -101,6 +465,58 @@
       "She is getting her hair cut tomorrow.",
       "We need to have the windows cleaned.",
       "He had his wallet stolen on the train."
+    ],
+    "quiz": [
+      {
+        "question": "I ___ my eyes tested last week.",
+        "options": [
+          "did",
+          "had",
+          "made",
+          "got to"
+        ],
+        "answer": "had"
+      },
+      {
+        "question": "She is going to ___ her kitchen painted.",
+        "options": [
+          "have",
+          "make",
+          "do",
+          "let"
+        ],
+        "answer": "have"
+      },
+      {
+        "question": "We ___ our roof repaired after the storm.",
+        "options": [
+          "got",
+          "made",
+          "did",
+          "had to"
+        ],
+        "answer": "got"
+      },
+      {
+        "question": "He has ___ his suit cleaned before the interview.",
+        "options": [
+          "had",
+          "made",
+          "done",
+          "got to"
+        ],
+        "answer": "had"
+      },
+      {
+        "question": "They are ___ a new extension built onto their house.",
+        "options": [
+          "having",
+          "making",
+          "doing",
+          "letting"
+        ],
+        "answer": "having"
+      }
     ]
   },
   {
@@ -114,6 +530,58 @@
       "He asked if I wanted some coffee.",
       "The teacher told us to open our books.",
       "She asked him not to be late."
+    ],
+    "quiz": [
+      {
+        "question": "Direct question: “Where do you work?” She asked me where I ___.",
+        "options": [
+          "worked",
+          "did I work",
+          "work",
+          "was work"
+        ],
+        "answer": "worked"
+      },
+      {
+        "question": "Direct question: “Are you coming?” He asked me ___ I was coming.",
+        "options": [
+          "that",
+          "what",
+          "if",
+          "to"
+        ],
+        "answer": "if"
+      },
+      {
+        "question": "Direct command: “Please wait here.” The officer told us ___ there.",
+        "options": [
+          "wait",
+          "to wait",
+          "waiting",
+          "that wait"
+        ],
+        "answer": "to wait"
+      },
+      {
+        "question": "Direct command: “Don't touch the equipment.” The guide told us ___ the equipment.",
+        "options": [
+          "not touch",
+          "to not touching",
+          "not to touch",
+          "don't touch"
+        ],
+        "answer": "not to touch"
+      },
+      {
+        "question": "Direct question: “What time does the train leave?” He asked what time the train ___.",
+        "options": [
+          "leaves",
+          "did leave",
+          "left",
+          "does leave"
+        ],
+        "answer": "left"
+      }
     ]
   },
   {
@@ -127,6 +595,58 @@
       "She denied taking the money.",
       "They suggested going to the beach.",
       "The doctor advised him to rest."
+    ],
+    "quiz": [
+      {
+        "question": "She promised ___ me as soon as she arrived.",
+        "options": [
+          "calling",
+          "to call",
+          "call",
+          "called"
+        ],
+        "answer": "to call"
+      },
+      {
+        "question": "He admitted ___ the confidential file.",
+        "options": [
+          "to copy",
+          "copy",
+          "copying",
+          "copied"
+        ],
+        "answer": "copying"
+      },
+      {
+        "question": "They suggested ___ the meeting until Friday.",
+        "options": [
+          "to postpone",
+          "postpone",
+          "postponing",
+          "postponed"
+        ],
+        "answer": "postponing"
+      },
+      {
+        "question": "The doctor advised him ___ more water.",
+        "options": [
+          "drink",
+          "drinking",
+          "to drink",
+          "drank"
+        ],
+        "answer": "to drink"
+      },
+      {
+        "question": "I refused ___ the document without reading it.",
+        "options": [
+          "signing",
+          "to sign",
+          "sign",
+          "signed"
+        ],
+        "answer": "to sign"
+      }
     ]
   },
   {
@@ -140,6 +660,58 @@
       "He can't have forgotten about the meeting.",
       "They might have missed the train.",
       "It must have rained last night; the street is wet."
+    ],
+    "quiz": [
+      {
+        "question": "The lights are on, so someone ___ be at home.",
+        "options": [
+          "must",
+          "can't",
+          "might not to",
+          "should have"
+        ],
+        "answer": "must"
+      },
+      {
+        "question": "She ___ be the new manager; I just saw her name on the office door.",
+        "options": [
+          "must",
+          "can't",
+          "couldn't have",
+          "must have"
+        ],
+        "answer": "must"
+      },
+      {
+        "question": "He ___ have taken the wrong train; he hasn't arrived yet.",
+        "options": [
+          "might",
+          "mustn't",
+          "can't to",
+          "should"
+        ],
+        "answer": "might"
+      },
+      {
+        "question": "You ___ be serious! That explanation makes no sense.",
+        "options": [
+          "can't",
+          "must",
+          "might have",
+          "could to"
+        ],
+        "answer": "can't"
+      },
+      {
+        "question": "The ground is wet. It ___ have rained during the night.",
+        "options": [
+          "must",
+          "can't",
+          "must to",
+          "can"
+        ],
+        "answer": "must"
+      }
     ]
   },
   {
@@ -153,6 +725,58 @@
       "She could have won if she had tried harder.",
       "I needn't have hurried; the train was late.",
       "We shouldn't have stayed so long."
+    ],
+    "quiz": [
+      {
+        "question": "You ___ me about the change; I waited at the old address.",
+        "options": [
+          "should have told",
+          "needn't have told",
+          "could tell",
+          "should tell"
+        ],
+        "answer": "should have told"
+      },
+      {
+        "question": "We ___ a taxi; the station was only a five-minute walk away.",
+        "options": [
+          "needn't have taken",
+          "should have taken",
+          "could take",
+          "must take"
+        ],
+        "answer": "needn't have taken"
+      },
+      {
+        "question": "She ___ the competition if she had entered.",
+        "options": [
+          "could have won",
+          "should win",
+          "needn't have won",
+          "could win yesterday"
+        ],
+        "answer": "could have won"
+      },
+      {
+        "question": "He ___ so rudely to the staff. It was unacceptable.",
+        "options": [
+          "shouldn't have spoken",
+          "needn't have spoken",
+          "could speak",
+          "shouldn't speak yesterday"
+        ],
+        "answer": "shouldn't have spoken"
+      },
+      {
+        "question": "I ___ you with the bags, but I didn't know you needed help.",
+        "options": [
+          "could have helped",
+          "should have help",
+          "needn't help",
+          "could helped"
+        ],
+        "answer": "could have helped"
+      }
     ]
   },
   {
@@ -166,6 +790,58 @@
       "Paris, which is the capital of France, is beautiful.",
       "She missed the bus, which made her late.",
       "Mr Brown, whose son is my friend, called me."
+    ],
+    "quiz": [
+      {
+        "question": "My sister, ___ lives in Toronto, is visiting next week.",
+        "options": [
+          "who",
+          "that",
+          "where",
+          "which"
+        ],
+        "answer": "who"
+      },
+      {
+        "question": "The old library, ___ was built in 1890, is being restored.",
+        "options": [
+          "who",
+          "which",
+          "that",
+          "whose"
+        ],
+        "answer": "which"
+      },
+      {
+        "question": "Mr Patel, ___ daughter is in my class, owns the bookshop.",
+        "options": [
+          "who",
+          "which",
+          "whose",
+          "where"
+        ],
+        "answer": "whose"
+      },
+      {
+        "question": "Dushanbe, ___ my grandparents were born, has changed a lot.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "answer": "where"
+      },
+      {
+        "question": "My laptop, ___ I bought last year, is already broken.",
+        "options": [
+          "that",
+          "who",
+          "which",
+          "whose"
+        ],
+        "answer": "which"
+      }
     ]
   },
   {
@@ -179,6 +855,58 @@
       "Tired after work, he fell asleep on the sofa.",
       "Having finished the task, she went out.",
       "Built in 1900, the house is still strong."
+    ],
+    "quiz": [
+      {
+        "question": "___ through the old town, we found a quiet café.",
+        "options": [
+          "Walking",
+          "Walked",
+          "Having walk",
+          "To walking"
+        ],
+        "answer": "Walking"
+      },
+      {
+        "question": "___ the report, Maya sent it to her manager.",
+        "options": [
+          "Having finished",
+          "Finishing having",
+          "Finished",
+          "To finish"
+        ],
+        "answer": "Having finished"
+      },
+      {
+        "question": "___ in the 18th century, the building is now a museum.",
+        "options": [
+          "Building",
+          "Built",
+          "Having build",
+          "To built"
+        ],
+        "answer": "Built"
+      },
+      {
+        "question": "___ the instructions carefully, he assembled the desk correctly.",
+        "options": [
+          "Reading",
+          "Having read",
+          "Readed",
+          "To have read"
+        ],
+        "answer": "Having read"
+      },
+      {
+        "question": "___ by the sudden noise, the birds flew away.",
+        "options": [
+          "Startling",
+          "Startled",
+          "Having startle",
+          "To startling"
+        ],
+        "answer": "Startled"
+      }
     ]
   },
   {
@@ -192,6 +920,58 @@
       "Hardly had she arrived when the phone rang.",
       "No sooner had we sat down than it began to rain.",
       "Not only did he lie, but he also stole the money."
+    ],
+    "quiz": [
+      {
+        "question": "Never ___ such a beautiful coastline.",
+        "options": [
+          "I have seen",
+          "have I seen",
+          "I saw",
+          "did I have seen"
+        ],
+        "answer": "have I seen"
+      },
+      {
+        "question": "Rarely ___ this restaurant so crowded.",
+        "options": [
+          "we have seen",
+          "have we seen",
+          "we saw",
+          "did we have seen"
+        ],
+        "answer": "have we seen"
+      },
+      {
+        "question": "Not only ___ the deadline, but she also improved the design.",
+        "options": [
+          "she met",
+          "did she meet",
+          "she did met",
+          "has she meet"
+        ],
+        "answer": "did she meet"
+      },
+      {
+        "question": "Under no circumstances ___ this door unlocked.",
+        "options": [
+          "you should leave",
+          "should you leave",
+          "you leave",
+          "do you should leave"
+        ],
+        "answer": "should you leave"
+      },
+      {
+        "question": "No sooner ___ the station than the train departed.",
+        "options": [
+          "we had reached",
+          "had we reached",
+          "we reached",
+          "did we reached"
+        ],
+        "answer": "had we reached"
+      }
     ]
   },
   {
@@ -205,6 +985,58 @@
       "It is in the morning that I feel most creative.",
       "What I need is a long holiday.",
       "What she did was call the police."
+    ],
+    "quiz": [
+      {
+        "question": "___ surprised everyone was the final result.",
+        "options": [
+          "That",
+          "What",
+          "Which",
+          "It"
+        ],
+        "answer": "What"
+      },
+      {
+        "question": "It was Lena ___ found the missing keys.",
+        "options": [
+          "which",
+          "where",
+          "who",
+          "whose"
+        ],
+        "answer": "who"
+      },
+      {
+        "question": "It was the last chapter ___ made the story confusing.",
+        "options": [
+          "who",
+          "that",
+          "where",
+          "whose"
+        ],
+        "answer": "that"
+      },
+      {
+        "question": "___ I need is a few minutes to think.",
+        "options": [
+          "What",
+          "That",
+          "Which",
+          "It"
+        ],
+        "answer": "What"
+      },
+      {
+        "question": "It was yesterday ___ we received the final decision.",
+        "options": [
+          "who",
+          "where",
+          "that",
+          "whose"
+        ],
+        "answer": "that"
+      }
     ]
   },
   {
@@ -218,6 +1050,58 @@
       "I suggest that she should see a doctor.",
       "It's time we went home.",
       "I'd rather you didn't smoke here."
+    ],
+    "quiz": [
+      {
+        "question": "The committee suggested that he ___ present at the meeting.",
+        "options": [
+          "is",
+          "be",
+          "was",
+          "will be"
+        ],
+        "answer": "be"
+      },
+      {
+        "question": "The residents demanded that the company ___ the damage.",
+        "options": [
+          "pays",
+          "pay",
+          "paid",
+          "will pay"
+        ],
+        "answer": "pay"
+      },
+      {
+        "question": "It's time we ___ the issue seriously.",
+        "options": [
+          "discuss",
+          "discussed",
+          "will discuss",
+          "have discussed"
+        ],
+        "answer": "discussed"
+      },
+      {
+        "question": "I'd rather you ___ my laptop without asking.",
+        "options": [
+          "don't use",
+          "didn't use",
+          "won't use",
+          "not use"
+        ],
+        "answer": "didn't use"
+      },
+      {
+        "question": "I suggest ___ a taxi to the airport.",
+        "options": [
+          "to take",
+          "taking",
+          "take",
+          "took"
+        ],
+        "answer": "taking"
+      }
     ]
   },
   {
@@ -231,6 +1115,58 @@
       "Remember to lock the door.",
       "He stopped smoking last year.",
       "She stopped to buy some water."
+    ],
+    "quiz": [
+      {
+        "question": "Please remember ___ the door before you leave.",
+        "options": [
+          "locking",
+          "to lock",
+          "lock",
+          "locked"
+        ],
+        "answer": "to lock"
+      },
+      {
+        "question": "I remember ___ him at a conference many years ago.",
+        "options": [
+          "to meet",
+          "meeting",
+          "meet",
+          "met"
+        ],
+        "answer": "meeting"
+      },
+      {
+        "question": "He stopped ___ last year; he no longer smokes.",
+        "options": [
+          "to smoke",
+          "smoking",
+          "smoke",
+          "smoked"
+        ],
+        "answer": "smoking"
+      },
+      {
+        "question": "We regret ___ you that the flight has been cancelled.",
+        "options": [
+          "informing",
+          "to inform",
+          "inform",
+          "informed"
+        ],
+        "answer": "to inform"
+      },
+      {
+        "question": "Try ___ the computer; it may fix the problem.",
+        "options": [
+          "restarting",
+          "to restarting",
+          "restarted",
+          "restarts"
+        ],
+        "answer": "restarting"
+      }
     ]
   },
   {
@@ -244,6 +1180,58 @@
       "This test was far easier than the last one.",
       "She is not as tall as her sister.",
       "The weather is getting warmer and warmer."
+    ],
+    "quiz": [
+      {
+        "question": "___ you practise, the more confident you become.",
+        "options": [
+          "More",
+          "The more",
+          "The most",
+          "As much"
+        ],
+        "answer": "The more"
+      },
+      {
+        "question": "This version is ___ more reliable than the old one.",
+        "options": [
+          "much",
+          "very",
+          "so",
+          "such"
+        ],
+        "answer": "much"
+      },
+      {
+        "question": "Her new apartment is twice ___ as her old one.",
+        "options": [
+          "large",
+          "as large",
+          "larger",
+          "the largest"
+        ],
+        "answer": "as large"
+      },
+      {
+        "question": "The second exam was not nearly ___ the first one.",
+        "options": [
+          "as difficult as",
+          "more difficult",
+          "so difficult than",
+          "the most difficult"
+        ],
+        "answer": "as difficult as"
+      },
+      {
+        "question": "The sooner we leave, ___ we will arrive.",
+        "options": [
+          "the early",
+          "the earlier",
+          "earlier",
+          "the earliest"
+        ],
+        "answer": "the earlier"
+      }
     ]
   },
   {
@@ -257,6 +1245,58 @@
       "Despite feeling ill, she went to work.",
       "He likes tea, whereas his wife prefers coffee.",
       "The plan was risky; nevertheless, they accepted it."
+    ],
+    "quiz": [
+      {
+        "question": "___ she was exhausted, she finished the report.",
+        "options": [
+          "Despite",
+          "Although",
+          "However",
+          "In spite"
+        ],
+        "answer": "Although"
+      },
+      {
+        "question": "___ the heavy traffic, we arrived on time.",
+        "options": [
+          "Although",
+          "Despite",
+          "However",
+          "Even"
+        ],
+        "answer": "Despite"
+      },
+      {
+        "question": "He continued working ___ he had a bad headache.",
+        "options": [
+          "although",
+          "despite",
+          "however",
+          "in spite"
+        ],
+        "answer": "although"
+      },
+      {
+        "question": "The hotel was expensive. ___, the service was excellent.",
+        "options": [
+          "Although",
+          "Despite",
+          "However",
+          "In spite"
+        ],
+        "answer": "However"
+      },
+      {
+        "question": "___ feeling nervous, she gave a confident presentation.",
+        "options": [
+          "Although",
+          "Despite",
+          "However",
+          "Even"
+        ],
+        "answer": "Despite"
+      }
     ]
   },
   {
@@ -270,6 +1310,58 @@
       "It's a fairly difficult exam.",
       "She bought a beautiful old Italian leather bag.",
       "He lives in a small white wooden house."
+    ],
+    "quiz": [
+      {
+        "question": "The result was ___ impossible to predict.",
+        "options": [
+          "absolutely",
+          "very",
+          "slightly",
+          "fairly"
+        ],
+        "answer": "absolutely"
+      },
+      {
+        "question": "The instructions were ___ clear; everyone understood them immediately.",
+        "options": [
+          "perfectly",
+          "nearly",
+          "barely",
+          "slightly"
+        ],
+        "answer": "perfectly"
+      },
+      {
+        "question": "They bought a ___ table. (correct adjective order)",
+        "options": [
+          "large beautiful round wooden",
+          "beautiful large round wooden",
+          "round wooden beautiful large",
+          "wooden round large beautiful"
+        ],
+        "answer": "beautiful large round wooden"
+      },
+      {
+        "question": "The water was ___ freezing, so nobody went swimming.",
+        "options": [
+          "absolutely",
+          "very",
+          "fairly",
+          "slightly"
+        ],
+        "answer": "absolutely"
+      },
+      {
+        "question": "She felt ___ exhausted after working a double shift.",
+        "options": [
+          "absolutely",
+          "slightly",
+          "fairly",
+          "a bit"
+        ],
+        "answer": "absolutely"
+      }
     ]
   },
   {
@@ -283,6 +1375,58 @@
       "She is used to getting up early.",
       "He is getting used to the cold weather.",
       "We aren't used to driving on the left."
+    ],
+    "quiz": [
+      {
+        "question": "I ___ have long hair, but I cut it short last year.",
+        "options": [
+          "used to",
+          "am used to",
+          "get used to",
+          "would to"
+        ],
+        "answer": "used to"
+      },
+      {
+        "question": "After years abroad, she is used to ___ in English every day.",
+        "options": [
+          "work",
+          "working",
+          "worked",
+          "to work"
+        ],
+        "answer": "working"
+      },
+      {
+        "question": "It took him a month to get used to ___ up so early.",
+        "options": [
+          "get",
+          "getting",
+          "got",
+          "to get"
+        ],
+        "answer": "getting"
+      },
+      {
+        "question": "They ___ live near the airport, but they moved away.",
+        "options": [
+          "used to",
+          "are used to",
+          "get used to",
+          "use"
+        ],
+        "answer": "used to"
+      },
+      {
+        "question": "I'm not used to ___ in such a noisy office.",
+        "options": [
+          "work",
+          "working",
+          "worked",
+          "to work"
+        ],
+        "answer": "working"
+      }
     ]
   },
   {
@@ -296,6 +1440,58 @@
       "He spoke quietly so as not to wake the baby.",
       "I left early so that I could catch the train.",
       "The traffic was bad; as a result, we were late."
+    ],
+    "quiz": [
+      {
+        "question": "She left early ___ catch the first train.",
+        "options": [
+          "so that",
+          "in order to",
+          "because",
+          "although"
+        ],
+        "answer": "in order to"
+      },
+      {
+        "question": "He whispered ___ he wouldn't wake the baby.",
+        "options": [
+          "so that",
+          "in order to",
+          "despite",
+          "because of"
+        ],
+        "answer": "so that"
+      },
+      {
+        "question": "We took a map ___ get lost.",
+        "options": [
+          "so that",
+          "so as not to",
+          "because",
+          "in order that"
+        ],
+        "answer": "so as not to"
+      },
+      {
+        "question": "The suitcase was ___ heavy that I couldn't lift it.",
+        "options": [
+          "so",
+          "such",
+          "so a",
+          "such a"
+        ],
+        "answer": "so"
+      },
+      {
+        "question": "They saved money ___ they could buy a house.",
+        "options": [
+          "so that",
+          "in order to",
+          "so as to",
+          "despite"
+        ],
+        "answer": "so that"
+      }
     ]
   },
   {
@@ -309,6 +1505,58 @@
       "She picked it up from the floor.",
       "I can't put up with this noise.",
       "He came across an old photo."
+    ],
+    "quiz": [
+      {
+        "question": "Please turn ___ before you leave the room. (the lights)",
+        "options": [
+          "off them",
+          "them off",
+          "off they",
+          "them out"
+        ],
+        "answer": "them off"
+      },
+      {
+        "question": "I need to look ___ my niece this weekend.",
+        "options": [
+          "after",
+          "my niece after",
+          "up my niece",
+          "my niece up"
+        ],
+        "answer": "after"
+      },
+      {
+        "question": "She picked ___ from the floor. (the papers)",
+        "options": [
+          "up them",
+          "them up",
+          "them on",
+          "up they"
+        ],
+        "answer": "them up"
+      },
+      {
+        "question": "We ran ___ coffee, so I went to the shop.",
+        "options": [
+          "out of",
+          "out coffee of",
+          "off",
+          "after"
+        ],
+        "answer": "out of"
+      },
+      {
+        "question": "Could you turn ___? (the television)",
+        "options": [
+          "down it",
+          "it down",
+          "down",
+          "it off of"
+        ],
+        "answer": "it down"
+      }
     ]
   },
   {
@@ -322,6 +1570,58 @@
       "She asked me to leave, and I did so.",
       "I lost my pen, so I bought a new one.",
       "He wanted to come, but she didn't want to."
+    ],
+    "quiz": [
+      {
+        "question": "“Will the team win?” “I think ___.”",
+        "options": [
+          "so",
+          "not",
+          "do so",
+          "one"
+        ],
+        "answer": "so"
+      },
+      {
+        "question": "“Is the restaurant open?” “I hope ___.” (I hope it is not.)",
+        "options": [
+          "so",
+          "not",
+          "do so",
+          "one"
+        ],
+        "answer": "not"
+      },
+      {
+        "question": "She said she would email me and she ___.",
+        "options": [
+          "did so",
+          "so did",
+          "did one",
+          "made so"
+        ],
+        "answer": "did so"
+      },
+      {
+        "question": "I don't like this shirt. Do you have a blue ___?",
+        "options": [
+          "one",
+          "ones",
+          "so",
+          "do"
+        ],
+        "answer": "one"
+      },
+      {
+        "question": "The first chairs were uncomfortable, so we chose the wooden ___.",
+        "options": [
+          "one",
+          "ones",
+          "so",
+          "do so"
+        ],
+        "answer": "ones"
+      }
     ]
   }
 ]

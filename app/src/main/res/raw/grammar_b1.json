@@ -10,6 +10,58 @@
       "She has just finished her homework.",
       "Have you ever tried sushi?",
       "We have lived here since 2020."
+    ],
+    "quiz": [
+      {
+        "question": "She ___ already ___ her report.",
+        "options": [
+          "has / finished",
+          "have / finished",
+          "did / finish",
+          "is / finishing"
+        ],
+        "answer": "has / finished"
+      },
+      {
+        "question": "We ___ never ___ to Scotland.",
+        "options": [
+          "have / been",
+          "has / went",
+          "did / been",
+          "are / going"
+        ],
+        "answer": "have / been"
+      },
+      {
+        "question": "___ you ever ___ a famous person?",
+        "options": [
+          "Did / meet",
+          "Have / met",
+          "Has / meet",
+          "Are / meeting"
+        ],
+        "answer": "Have / met"
+      },
+      {
+        "question": "My brother ___ his keys, so he can't get inside.",
+        "options": [
+          "has lost",
+          "have lost",
+          "lost yesterday",
+          "is lose"
+        ],
+        "answer": "has lost"
+      },
+      {
+        "question": "I ___ this book twice.",
+        "options": [
+          "have read",
+          "has read",
+          "am read",
+          "did reading"
+        ],
+        "answer": "have read"
+      }
     ]
   },
   {
@@ -23,6 +75,58 @@
       "I have seen that film three times.",
       "When did you move to Berlin?",
       "He has already left the office."
+    ],
+    "quiz": [
+      {
+        "question": "We ___ that museum last Saturday.",
+        "options": [
+          "have visited",
+          "visited",
+          "has visited",
+          "visit"
+        ],
+        "answer": "visited"
+      },
+      {
+        "question": "She ___ in this town since 2020.",
+        "options": [
+          "lived",
+          "has lived",
+          "lives yesterday",
+          "was live"
+        ],
+        "answer": "has lived"
+      },
+      {
+        "question": "___ you ___ your homework yet?",
+        "options": [
+          "Did / finish",
+          "Have / finished",
+          "Has / finish",
+          "Were / finishing"
+        ],
+        "answer": "Have / finished"
+      },
+      {
+        "question": "They ___ the match two days ago.",
+        "options": [
+          "have won",
+          "won",
+          "has won",
+          "win"
+        ],
+        "answer": "won"
+      },
+      {
+        "question": "I ___ never ___ Indian food before.",
+        "options": [
+          "did / try",
+          "have / tried",
+          "has / try",
+          "was / trying"
+        ],
+        "answer": "have / tried"
+      }
     ]
   },
   {
@@ -36,6 +140,58 @@
       "She has been waiting since 9 o'clock.",
       "How long have you been working here?",
       "It has been raining all day."
+    ],
+    "quiz": [
+      {
+        "question": "I ___ English for three years.",
+        "options": [
+          "study",
+          "have been studying",
+          "am study",
+          "was studied"
+        ],
+        "answer": "have been studying"
+      },
+      {
+        "question": "How long ___ she ___ for the bus?",
+        "options": [
+          "has / been waiting",
+          "have / waited",
+          "is / waiting",
+          "did / been waiting"
+        ],
+        "answer": "has / been waiting"
+      },
+      {
+        "question": "They ___ football since 4 o'clock.",
+        "options": [
+          "have been playing",
+          "has been playing",
+          "are played",
+          "played since"
+        ],
+        "answer": "have been playing"
+      },
+      {
+        "question": "It ___ all morning, and the streets are wet.",
+        "options": [
+          "has been raining",
+          "have rained",
+          "is rain",
+          "was rain"
+        ],
+        "answer": "has been raining"
+      },
+      {
+        "question": "He is tired because he ___ all day.",
+        "options": [
+          "has been working",
+          "have been working",
+          "is worked",
+          "worked tomorrow"
+        ],
+        "answer": "has been working"
+      }
     ]
   },
   {
@@ -49,6 +205,58 @@
       "She was sleeping when the phone rang.",
       "They were talking while he was driving.",
       "What were you doing yesterday evening?"
+    ],
+    "quiz": [
+      {
+        "question": "At 9 last night, we ___ a film.",
+        "options": [
+          "watched",
+          "were watching",
+          "are watching",
+          "have watched"
+        ],
+        "answer": "were watching"
+      },
+      {
+        "question": "I ___ home when I saw the accident.",
+        "options": [
+          "was walking",
+          "walked",
+          "am walking",
+          "have walked"
+        ],
+        "answer": "was walking"
+      },
+      {
+        "question": "What ___ they ___ when you called?",
+        "options": [
+          "were / doing",
+          "was / doing",
+          "did / doing",
+          "are / do"
+        ],
+        "answer": "were / doing"
+      },
+      {
+        "question": "She ___ dinner while her children were doing their homework.",
+        "options": [
+          "cooked",
+          "was cooking",
+          "is cooking",
+          "has cooked"
+        ],
+        "answer": "was cooking"
+      },
+      {
+        "question": "The sun ___ when we left the hotel.",
+        "options": [
+          "was shining",
+          "were shining",
+          "shone now",
+          "has shine"
+        ],
+        "answer": "was shining"
+      }
     ]
   },
   {
@@ -62,6 +270,58 @@
       "She had finished her work before he called.",
       "I didn't go because I had seen it before.",
       "By the time we got there, they had left."
+    ],
+    "quiz": [
+      {
+        "question": "By the time we arrived, the film ___.",
+        "options": [
+          "started",
+          "had started",
+          "has started",
+          "was start"
+        ],
+        "answer": "had started"
+      },
+      {
+        "question": "She was nervous because she ___ on a plane before.",
+        "options": [
+          "never flew",
+          "had never flown",
+          "has never fly",
+          "was never flying"
+        ],
+        "answer": "had never flown"
+      },
+      {
+        "question": "They ___ dinner before their guests arrived.",
+        "options": [
+          "had cooked",
+          "have cooked",
+          "were cook",
+          "cooked tomorrow"
+        ],
+        "answer": "had cooked"
+      },
+      {
+        "question": "After he ___ the email, he turned off his computer.",
+        "options": [
+          "had sent",
+          "has sent",
+          "was sending tomorrow",
+          "send"
+        ],
+        "answer": "had sent"
+      },
+      {
+        "question": "I couldn't open the door because I ___ my key at home.",
+        "options": [
+          "left",
+          "had left",
+          "have leave",
+          "was leave"
+        ],
+        "answer": "had left"
+      }
     ]
   },
   {
@@ -75,6 +335,58 @@
       "We are going to buy a new car next month.",
       "Be careful! You are going to fall.",
       "I think she will pass the exam."
+    ],
+    "quiz": [
+      {
+        "question": "Look at those clouds! It ___ rain soon.",
+        "options": [
+          "will",
+          "is going to",
+          "was going to",
+          "is rain"
+        ],
+        "answer": "is going to"
+      },
+      {
+        "question": "I think people ___ live longer in the future.",
+        "options": [
+          "are going",
+          "will",
+          "are",
+          "would"
+        ],
+        "answer": "will"
+      },
+      {
+        "question": "The phone is ringing. I ___ answer it.",
+        "options": [
+          "am going to",
+          "will",
+          "was going to",
+          "answering"
+        ],
+        "answer": "will"
+      },
+      {
+        "question": "We have decided: we ___ paint the kitchen this weekend.",
+        "options": [
+          "will to",
+          "are going to",
+          "going",
+          "were"
+        ],
+        "answer": "are going to"
+      },
+      {
+        "question": "Don't worry, I ___ help you with your bags.",
+        "options": [
+          "will",
+          "am going",
+          "was",
+          "helping"
+        ],
+        "answer": "will"
+      }
     ]
   },
   {
@@ -88,6 +400,58 @@
       "They are flying to Rome on Friday.",
       "We are having dinner with friends tonight.",
       "Are you coming to the party on Saturday?"
+    ],
+    "quiz": [
+      {
+        "question": "I ___ my dentist at 3 p.m. tomorrow; the appointment is booked.",
+        "options": [
+          "am seeing",
+          "see yesterday",
+          "will seeing",
+          "is seeing"
+        ],
+        "answer": "am seeing"
+      },
+      {
+        "question": "They ___ their friends for dinner on Friday.",
+        "options": [
+          "are meeting",
+          "meets",
+          "is meeting",
+          "met tomorrow"
+        ],
+        "answer": "are meeting"
+      },
+      {
+        "question": "What time ___ you ___ Sam tonight?",
+        "options": [
+          "are / meeting",
+          "is / meeting",
+          "do / met",
+          "will / meeting"
+        ],
+        "answer": "are / meeting"
+      },
+      {
+        "question": "She ___ to Berlin next Monday; her flight is booked.",
+        "options": [
+          "is flying",
+          "are flying",
+          "flew tomorrow",
+          "will flying"
+        ],
+        "answer": "is flying"
+      },
+      {
+        "question": "We ___ the manager after lunch tomorrow.",
+        "options": [
+          "are speaking to",
+          "speaks to",
+          "is speaking to",
+          "spoke to"
+        ],
+        "answer": "are speaking to"
+      }
     ]
   },
   {
@@ -101,6 +465,58 @@
       "She will be late if she misses the bus.",
       "If you study hard, you will pass the test.",
       "What will you do if you lose your job?"
+    ],
+    "quiz": [
+      {
+        "question": "If it ___ tomorrow, we will cancel the picnic.",
+        "options": [
+          "will rain",
+          "rains",
+          "rained",
+          "is rain"
+        ],
+        "answer": "rains"
+      },
+      {
+        "question": "If you leave now, you ___ the train.",
+        "options": [
+          "catch",
+          "will catch",
+          "caught",
+          "are catch"
+        ],
+        "answer": "will catch"
+      },
+      {
+        "question": "She will be happy if you ___ her.",
+        "options": [
+          "will call",
+          "called",
+          "call",
+          "are call"
+        ],
+        "answer": "call"
+      },
+      {
+        "question": "If they ___ hard, they will pass the exam.",
+        "options": [
+          "study",
+          "will study",
+          "studied",
+          "are study"
+        ],
+        "answer": "study"
+      },
+      {
+        "question": "I ___ you if I have any news.",
+        "options": [
+          "call",
+          "will call",
+          "called",
+          "am call"
+        ],
+        "answer": "will call"
+      }
     ]
   },
   {
@@ -114,6 +530,58 @@
       "She would buy a house if she had more money.",
       "If I were you, I would talk to him.",
       "What would you do if you could fly?"
+    ],
+    "quiz": [
+      {
+        "question": "If I ___ more free time, I would learn Italian.",
+        "options": [
+          "have",
+          "had",
+          "will have",
+          "am having"
+        ],
+        "answer": "had"
+      },
+      {
+        "question": "If she lived near the sea, she ___ swimming every day.",
+        "options": [
+          "goes",
+          "will go",
+          "would go",
+          "went"
+        ],
+        "answer": "would go"
+      },
+      {
+        "question": "If I ___ you, I would talk to the teacher.",
+        "options": [
+          "am",
+          "was",
+          "were",
+          "will be"
+        ],
+        "answer": "were"
+      },
+      {
+        "question": "They would buy a bigger house if they ___ more money.",
+        "options": [
+          "have",
+          "had",
+          "will have",
+          "would have"
+        ],
+        "answer": "had"
+      },
+      {
+        "question": "Where ___ you travel if you won a free holiday?",
+        "options": [
+          "will",
+          "would",
+          "did",
+          "are"
+        ],
+        "answer": "would"
+      }
     ]
   },
   {
@@ -127,6 +595,58 @@
       "I have to get up early on weekdays.",
       "You should see a doctor.",
       "You don't have to come if you're busy."
+    ],
+    "quiz": [
+      {
+        "question": "You ___ wear a seat belt; it is the law.",
+        "options": [
+          "have to",
+          "mustn't",
+          "shouldn't",
+          "don't have to"
+        ],
+        "answer": "have to"
+      },
+      {
+        "question": "You ___ use your phone during the exam. It is forbidden.",
+        "options": [
+          "must",
+          "mustn't",
+          "have to",
+          "should"
+        ],
+        "answer": "mustn't"
+      },
+      {
+        "question": "I ___ get up early tomorrow because my train leaves at six.",
+        "options": [
+          "has to",
+          "have to",
+          "mustn't",
+          "doesn't have to"
+        ],
+        "answer": "have to"
+      },
+      {
+        "question": "You look ill. You ___ see a doctor.",
+        "options": [
+          "should",
+          "mustn't",
+          "don't have to",
+          "has to"
+        ],
+        "answer": "should"
+      },
+      {
+        "question": "She ___ wear a uniform at work; it is a company rule.",
+        "options": [
+          "have to",
+          "has to",
+          "mustn't",
+          "shouldn't"
+        ],
+        "answer": "has to"
+      }
     ]
   },
   {
@@ -140,6 +660,58 @@
       "She may be at home now.",
       "We could go to the cinema or to the park.",
       "He might not know about the meeting."
+    ],
+    "quiz": [
+      {
+        "question": "He may ___ at the office now.",
+        "options": [
+          "be",
+          "is",
+          "being",
+          "to be"
+        ],
+        "answer": "be"
+      },
+      {
+        "question": "We might ___ the train if we don't hurry.",
+        "options": [
+          "miss",
+          "misses",
+          "missed",
+          "missing"
+        ],
+        "answer": "miss"
+      },
+      {
+        "question": "It could ___ later, so take an umbrella.",
+        "options": [
+          "rains",
+          "rain",
+          "raining",
+          "to rain"
+        ],
+        "answer": "rain"
+      },
+      {
+        "question": "She may not ___ the answer.",
+        "options": [
+          "knows",
+          "know",
+          "knowing",
+          "to know"
+        ],
+        "answer": "know"
+      },
+      {
+        "question": "They might ___ us this evening.",
+        "options": [
+          "visit",
+          "visits",
+          "visited",
+          "visiting"
+        ],
+        "answer": "visit"
+      }
     ]
   },
   {
@@ -153,6 +725,58 @@
       "She used to have long hair.",
       "When I was a child, we would visit my grandma every summer.",
       "Did you use to live here?"
+    ],
+    "quiz": [
+      {
+        "question": "I ___ live in a small village, but now I live in a city.",
+        "options": [
+          "used to",
+          "use to",
+          "would to",
+          "was use to"
+        ],
+        "answer": "used to"
+      },
+      {
+        "question": "When we were children, we ___ play outside every evening.",
+        "options": [
+          "would",
+          "would to",
+          "will",
+          "are used to"
+        ],
+        "answer": "would"
+      },
+      {
+        "question": "My aunt ___ have long hair when she was young.",
+        "options": [
+          "used to",
+          "use to",
+          "would to",
+          "is used"
+        ],
+        "answer": "used to"
+      },
+      {
+        "question": "Every summer, our family ___ visit our grandparents.",
+        "options": [
+          "would",
+          "would to",
+          "was",
+          "is"
+        ],
+        "answer": "would"
+      },
+      {
+        "question": "He ___ like coffee, but now he drinks it every day.",
+        "options": [
+          "didn't use to",
+          "didn't used to",
+          "wasn't use to",
+          "not used"
+        ],
+        "answer": "didn't use to"
+      }
     ]
   },
   {
@@ -166,6 +790,58 @@
       "This book is more interesting than that one.",
       "It is the best restaurant in town.",
       "She is the most talented student in the class."
+    ],
+    "quiz": [
+      {
+        "question": "This test is ___ than the one we did yesterday.",
+        "options": [
+          "easy",
+          "easier",
+          "easiest",
+          "the easiest"
+        ],
+        "answer": "easier"
+      },
+      {
+        "question": "That is ___ restaurant in our town.",
+        "options": [
+          "more popular",
+          "the most popular",
+          "popularer",
+          "most popular than"
+        ],
+        "answer": "the most popular"
+      },
+      {
+        "question": "My new phone is ___ than my old one.",
+        "options": [
+          "expensiver",
+          "more expensive",
+          "most expensive",
+          "the more expensive"
+        ],
+        "answer": "more expensive"
+      },
+      {
+        "question": "Mount Elbrus is ___ than Mount Fuji.",
+        "options": [
+          "high",
+          "higher",
+          "the highest",
+          "more high"
+        ],
+        "answer": "higher"
+      },
+      {
+        "question": "This is ___ book I have ever read.",
+        "options": [
+          "more interesting",
+          "the most interesting",
+          "interestinger",
+          "most interesting than"
+        ],
+        "answer": "the most interesting"
+      }
     ]
   },
   {
@@ -179,6 +855,58 @@
       "The window was broken yesterday.",
       "These cars are made in Germany.",
       "The book was written by a famous author."
+    ],
+    "quiz": [
+      {
+        "question": "English ___ in many countries.",
+        "options": [
+          "speaks",
+          "is spoken",
+          "spoke",
+          "is speaking"
+        ],
+        "answer": "is spoken"
+      },
+      {
+        "question": "The bridge ___ in 1998.",
+        "options": [
+          "built",
+          "was built",
+          "is built",
+          "has build"
+        ],
+        "answer": "was built"
+      },
+      {
+        "question": "These letters ___ every morning.",
+        "options": [
+          "deliver",
+          "are delivered",
+          "was delivered",
+          "is delivering"
+        ],
+        "answer": "are delivered"
+      },
+      {
+        "question": "The window ___ by the storm last night.",
+        "options": [
+          "broke",
+          "was broken",
+          "is breaking",
+          "were broken"
+        ],
+        "answer": "was broken"
+      },
+      {
+        "question": "This restaurant ___ by a local family.",
+        "options": [
+          "owns",
+          "is owned",
+          "was own",
+          "is owning"
+        ],
+        "answer": "is owned"
+      }
     ]
   },
   {
@@ -192,6 +920,58 @@
       "He told me he would call later.",
       "They said they had finished the project.",
       "Tom said he lived in Madrid."
+    ],
+    "quiz": [
+      {
+        "question": "Direct speech: Tom said, “I am tired.” Reported speech: Tom said that he ___ tired.",
+        "options": [
+          "is",
+          "was",
+          "has been",
+          "will be"
+        ],
+        "answer": "was"
+      },
+      {
+        "question": "Direct speech: Mia said, “I like this song.” Reported speech: Mia said that she ___ that song.",
+        "options": [
+          "liked",
+          "likes",
+          "will like",
+          "is liking"
+        ],
+        "answer": "liked"
+      },
+      {
+        "question": "Direct speech: “We are busy,” they said. They said that they ___ busy.",
+        "options": [
+          "are",
+          "were",
+          "will be",
+          "have been"
+        ],
+        "answer": "were"
+      },
+      {
+        "question": "Direct speech: Ben said, “I can swim.” Ben said that he ___ swim.",
+        "options": [
+          "can",
+          "could",
+          "will",
+          "is able"
+        ],
+        "answer": "could"
+      },
+      {
+        "question": "Direct speech: “I have finished,” Sara said. Sara said that she ___ finished.",
+        "options": [
+          "has",
+          "had",
+          "have",
+          "was"
+        ],
+        "answer": "had"
+      }
     ]
   },
   {
@@ -205,6 +985,58 @@
       "This is the book that I told you about.",
       "She works in a company which makes toys.",
       "That is the girl whose brother plays football."
+    ],
+    "quiz": [
+      {
+        "question": "A pilot is a person ___ flies an aircraft.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "answer": "who"
+      },
+      {
+        "question": "This is the phone ___ I bought yesterday.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "answer": "which"
+      },
+      {
+        "question": "That is the village ___ my grandmother was born.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "answer": "where"
+      },
+      {
+        "question": "The woman ___ car was stolen called the police.",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "answer": "whose"
+      },
+      {
+        "question": "The film ___ we watched last night was funny.",
+        "options": [
+          "who",
+          "where",
+          "that",
+          "whose"
+        ],
+        "answer": "that"
+      }
     ]
   },
   {
@@ -218,6 +1050,58 @@
       "She decided to learn French.",
       "He avoids eating sugar.",
       "We hope to see you soon."
+    ],
+    "quiz": [
+      {
+        "question": "I enjoy ___ books before bed.",
+        "options": [
+          "read",
+          "reading",
+          "to read",
+          "reads"
+        ],
+        "answer": "reading"
+      },
+      {
+        "question": "They decided ___ a taxi to the airport.",
+        "options": [
+          "taking",
+          "take",
+          "to take",
+          "takes"
+        ],
+        "answer": "to take"
+      },
+      {
+        "question": "He finished ___ the kitchen at 6 p.m.",
+        "options": [
+          "clean",
+          "cleaning",
+          "to clean",
+          "cleans"
+        ],
+        "answer": "cleaning"
+      },
+      {
+        "question": "We hope ___ you again soon.",
+        "options": [
+          "seeing",
+          "see",
+          "to see",
+          "saw"
+        ],
+        "answer": "to see"
+      },
+      {
+        "question": "She avoids ___ late for work.",
+        "options": [
+          "being",
+          "to be",
+          "be",
+          "is"
+        ],
+        "answer": "being"
+      }
     ]
   },
   {
@@ -231,6 +1115,58 @@
       "She doesn't like coffee, does she?",
       "They went home, didn't they?",
       "I am right, aren't I?"
+    ],
+    "quiz": [
+      {
+        "question": "You are from Spain, ___?",
+        "options": [
+          "are you",
+          "aren't you",
+          "do you",
+          "don't you"
+        ],
+        "answer": "aren't you"
+      },
+      {
+        "question": "He can drive, ___?",
+        "options": [
+          "can he",
+          "does he",
+          "can't he",
+          "isn't he"
+        ],
+        "answer": "can't he"
+      },
+      {
+        "question": "They didn't call, ___?",
+        "options": [
+          "did they",
+          "didn't they",
+          "do they",
+          "were they"
+        ],
+        "answer": "did they"
+      },
+      {
+        "question": "Maya is working today, ___?",
+        "options": [
+          "is she",
+          "does she",
+          "isn't she",
+          "doesn't she"
+        ],
+        "answer": "isn't she"
+      },
+      {
+        "question": "We should leave now, ___?",
+        "options": [
+          "should we",
+          "shouldn't we",
+          "do we",
+          "don't we"
+        ],
+        "answer": "shouldn't we"
+      }
     ]
   },
   {
@@ -244,6 +1180,58 @@
       "She is an engineer.",
       "The moon is bright tonight.",
       "I love music and I speak Spanish."
+    ],
+    "quiz": [
+      {
+        "question": "I saw ___ elephant at the zoo.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "She is ___ engineer.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "We usually have ___ breakfast at home.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "answer": "—"
+      },
+      {
+        "question": "Could you close ___ window, please? (the specific open window)",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "answer": "the"
+      },
+      {
+        "question": "My brother plays ___ guitar.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "—"
+        ],
+        "answer": "the"
+      }
     ]
   },
   {
@@ -257,6 +1245,58 @@
       "I don't have much time.",
       "She has a few good friends.",
       "There is little milk left in the fridge."
+    ],
+    "quiz": [
+      {
+        "question": "How ___ books did you borrow?",
+        "options": [
+          "much",
+          "many",
+          "little",
+          "a little"
+        ],
+        "answer": "many"
+      },
+      {
+        "question": "There isn't ___ milk left.",
+        "options": [
+          "many",
+          "much",
+          "few",
+          "a few"
+        ],
+        "answer": "much"
+      },
+      {
+        "question": "We have ___ apples, so everyone can have one.",
+        "options": [
+          "a little",
+          "a few",
+          "much",
+          "little"
+        ],
+        "answer": "a few"
+      },
+      {
+        "question": "There is ___ sugar in my tea; it tastes sweet.",
+        "options": [
+          "a few",
+          "many",
+          "a little",
+          "few"
+        ],
+        "answer": "a little"
+      },
+      {
+        "question": "She has ___ free time this week, so she can help us.",
+        "options": [
+          "a lot of",
+          "many",
+          "a few",
+          "few"
+        ],
+        "answer": "a lot of"
+      }
     ]
   },
   {
@@ -270,6 +1310,58 @@
       "She looks after her little brother.",
       "I gave up smoking last year.",
       "We ran out of milk this morning."
+    ],
+    "quiz": [
+      {
+        "question": "Can you ___ my dog while I'm away?",
+        "options": [
+          "look after",
+          "give up",
+          "turn off",
+          "find out"
+        ],
+        "answer": "look after"
+      },
+      {
+        "question": "He decided to ___ smoking for his health.",
+        "options": [
+          "look after",
+          "give up",
+          "put on",
+          "take off"
+        ],
+        "answer": "give up"
+      },
+      {
+        "question": "Please ___ the lights before you leave.",
+        "options": [
+          "turn off",
+          "look for",
+          "get on",
+          "take after"
+        ],
+        "answer": "turn off"
+      },
+      {
+        "question": "We have ___ milk, so I need to buy some.",
+        "options": [
+          "run out of",
+          "look after",
+          "give up",
+          "turn on"
+        ],
+        "answer": "run out of"
+      },
+      {
+        "question": "I need to ___ what time the train leaves.",
+        "options": [
+          "find out",
+          "put on",
+          "look after",
+          "give up"
+        ],
+        "answer": "find out"
+      }
     ]
   },
   {
@@ -283,6 +1375,58 @@
       "She is old enough to drive.",
       "We don't have enough chairs.",
       "He was too tired to continue."
+    ],
+    "quiz": [
+      {
+        "question": "The soup is ___ hot to eat right now.",
+        "options": [
+          "too",
+          "enough",
+          "so enough",
+          "many"
+        ],
+        "answer": "too"
+      },
+      {
+        "question": "She is old ___ to travel alone.",
+        "options": [
+          "too",
+          "enough",
+          "too enough",
+          "many"
+        ],
+        "answer": "enough"
+      },
+      {
+        "question": "We have ___ chairs for all the guests.",
+        "options": [
+          "too",
+          "enough",
+          "enough many",
+          "much enough"
+        ],
+        "answer": "enough"
+      },
+      {
+        "question": "This box is ___ heavy for me to carry.",
+        "options": [
+          "enough",
+          "too",
+          "too much",
+          "many"
+        ],
+        "answer": "too"
+      },
+      {
+        "question": "The water isn't warm ___ to swim in.",
+        "options": [
+          "too",
+          "enough",
+          "many",
+          "so"
+        ],
+        "answer": "enough"
+      }
     ]
   },
   {
@@ -296,6 +1440,58 @@
       "She is such a kind person.",
       "He speaks so fast that I can't understand him.",
       "It was such a hot day that we stayed inside."
+    ],
+    "quiz": [
+      {
+        "question": "The coffee is ___ hot that I can't drink it.",
+        "options": [
+          "so",
+          "such",
+          "such a",
+          "too much"
+        ],
+        "answer": "so"
+      },
+      {
+        "question": "It was ___ interesting book that I read it twice.",
+        "options": [
+          "so",
+          "such",
+          "such an",
+          "so an"
+        ],
+        "answer": "such an"
+      },
+      {
+        "question": "They had ___ good weather during their holiday.",
+        "options": [
+          "so",
+          "such",
+          "such a",
+          "so a"
+        ],
+        "answer": "such"
+      },
+      {
+        "question": "The film was ___ boring that we left early.",
+        "options": [
+          "so",
+          "such",
+          "such a",
+          "such an"
+        ],
+        "answer": "so"
+      },
+      {
+        "question": "It was ___ beautiful day that we went for a walk.",
+        "options": [
+          "so",
+          "such",
+          "such a",
+          "so a"
+        ],
+        "answer": "such a"
+      }
     ]
   },
   {
@@ -309,6 +1505,58 @@
       "Do you know what time the shop opens?",
       "I wonder if she is at home.",
       "He asked me where I lived."
+    ],
+    "quiz": [
+      {
+        "question": "Direct question: “Where is the station?” Indirect question: Could you tell me where the station ___?",
+        "options": [
+          "is",
+          "is it",
+          "does it",
+          "was it"
+        ],
+        "answer": "is"
+      },
+      {
+        "question": "Do you know what time the shop ___?",
+        "options": [
+          "does open",
+          "opens",
+          "does it open",
+          "open"
+        ],
+        "answer": "opens"
+      },
+      {
+        "question": "Could you tell me where ___?",
+        "options": [
+          "is the nearest bank",
+          "the nearest bank is",
+          "does the nearest bank",
+          "the nearest bank"
+        ],
+        "answer": "the nearest bank is"
+      },
+      {
+        "question": "Do you know why ___ late?",
+        "options": [
+          "is he",
+          "he is",
+          "does he",
+          "he does"
+        ],
+        "answer": "he is"
+      },
+      {
+        "question": "Can you tell me how much this ticket ___?",
+        "options": [
+          "costs",
+          "does it cost",
+          "cost it",
+          "is cost"
+        ],
+        "answer": "costs"
+      }
     ]
   },
   {
@@ -322,6 +1570,58 @@
       "Water boils when it reaches 100 degrees.",
       "I will call you as soon as I arrive.",
       "We will leave when the rain stops."
+    ],
+    "quiz": [
+      {
+        "question": "If you ___ ice, it melts.",
+        "options": [
+          "heat",
+          "will heat",
+          "heated",
+          "are heating"
+        ],
+        "answer": "heat"
+      },
+      {
+        "question": "When water reaches 100°C, it ___.",
+        "options": [
+          "boiled",
+          "boils",
+          "will boil",
+          "is boiling tomorrow"
+        ],
+        "answer": "boils"
+      },
+      {
+        "question": "I'll call you as soon as I ___ home.",
+        "options": [
+          "will get",
+          "get",
+          "got",
+          "am get"
+        ],
+        "answer": "get"
+      },
+      {
+        "question": "We will start dinner when Dad ___.",
+        "options": [
+          "will arrive",
+          "arrives",
+          "arrive",
+          "arrived"
+        ],
+        "answer": "arrives"
+      },
+      {
+        "question": "If plants ___ enough light, they grow well.",
+        "options": [
+          "get",
+          "will get",
+          "got",
+          "are getting tomorrow"
+        ],
+        "answer": "get"
+      }
     ]
   }
 ]
