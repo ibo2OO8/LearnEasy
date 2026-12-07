@@ -1,5 +1,6 @@
 package com.ibrohimapk3.learneasy.presentation.screen.grammar.view
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -18,7 +19,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import com.ibrohimapk3.learneasy.presentation.ui.theme.PrimaryBlue
 import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.component.FormulaCard
@@ -34,6 +37,7 @@ import com.ibrohimapk3.learneasy.R
 fun GrammarItemScreen(
     modifier: Modifier = Modifier,
     onBack: () -> Unit,
+    onQuizClick: () -> Unit,
     id: Int,
     viewModel: GrammarItemViewModel = koinViewModel()
 ) {
@@ -87,6 +91,20 @@ fun GrammarItemScreen(
                 ) {
                     Text(text = text , modifier = Modifier.padding(10.dp))
                 }
+            }
+
+            if (item?.quiz?.isNotEmpty() == true) {
+                Text(
+                    text = stringResource(R.string.grammar_take_quiz),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(vertical = 24.dp)
+                        .clickable(onClick = onQuizClick),
+                    textAlign = TextAlign.Center,
+                    color = PrimaryBlue,
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.Bold,
+                )
             }
         }
     }

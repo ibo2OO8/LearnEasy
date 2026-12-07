@@ -45,6 +45,15 @@
     <string name="vocabulary_category_all">Все категории</string>
     <string name="grammar_choose_topic">Выберите тему чтобы отточить свои навыки</string>
     <string name="grammar_examples">Примеры:</string>
+    <string name="grammar_take_quiz">Пройти тест →</string>
+    <string name="grammar_quiz_title">Тест</string>
+    <string name="grammar_quiz_empty">Для этой темы пока нет теста</string>
+    <string name="grammar_quiz_counter">Вопрос %1$d из %2$d</string>
+    <string name="grammar_quiz_all_correct">Все ответы правильные! 🎉</string>
+    <string name="grammar_quiz_mistakes_title">Разбор ошибок</string>
+    <string name="grammar_quiz_your_answer">Ваш ответ: %1$s</string>
+    <string name="grammar_quiz_correct_answer">Правильно: %1$s</string>
+    <string name="grammar_quiz_back_to_topic">К теме</string>
     <string name="stories_title">Список рассказов</string>
 
     <!-- Игры -->

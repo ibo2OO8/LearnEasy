@@ -32,6 +32,7 @@ import com.ibrohimapk3.learneasy.domain.usecase.vocabulary.GetAllIVocabularyUseC
 import com.ibrohimapk3.learneasy.presentation.activity.MainActivityViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.game.viewmodel.WordTranslationViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.viewmodel.GrammarItemViewModel
+import com.ibrohimapk3.learneasy.presentation.screen.grammar.viewmodel.GrammarQuizViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.viewmodel.GrammarViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.home.viewmodel.HomeScreenViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.onboarding.viewmodel.ChooseLevelViewModel
@@ -82,6 +83,7 @@ val appModule = module {
 
     factory { GetItemByIdUseCase(get()) }
     viewModel { GrammarItemViewModel(get(), get()) }
+    viewModel { GrammarQuizViewModel(get(), get()) }
 
     single<LevelQuizRepository> { LevelQuizRepositoryImpl(androidContext()) }
     factory { LevelQuizUseCase(get()) }

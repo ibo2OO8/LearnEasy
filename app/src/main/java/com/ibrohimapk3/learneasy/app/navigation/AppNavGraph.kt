@@ -10,6 +10,7 @@ import com.ibrohimapk3.learneasy.presentation.screen.alphabet.AlphabetScreen
 import com.ibrohimapk3.learneasy.presentation.screen.game.view.GameScreen
 import com.ibrohimapk3.learneasy.presentation.screen.game.view.word_translation.WordTranslationScreen
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.GrammarItemScreen
+import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.GrammarQuizScreen
 import com.ibrohimapk3.learneasy.presentation.screen.grammar.view.GrammarScreen
 import com.ibrohimapk3.learneasy.presentation.screen.home.view.HomeScreen
 import com.ibrohimapk3.learneasy.presentation.screen.onboarding.view.OnBoardingScreen
@@ -127,6 +128,22 @@ fun AppNavGraph(
                 GrammarItemScreen(
                     modifier = modifier, id = id, onBack = {
                         navController.navigateReplacing("grammar")
+                    }, onQuizClick = {
+                        // Обычный navigate: «назад» из теста вернёт на тему
+                        navController.navigate("grammar_quiz/$id") {
+                            launchSingleTop = true
+                        }
+                    })
+            }
+        }
+
+        composable("grammar_quiz/{id}") { backStackEntry ->
+            val id = backStackEntry.arguments?.getString("id")?.toIntOrNull()
+
+            if (id != null) {
+                GrammarQuizScreen(
+                    modifier = modifier, id = id, onBack = {
+                        navController.popBackStack()
                     })
             }
         }
