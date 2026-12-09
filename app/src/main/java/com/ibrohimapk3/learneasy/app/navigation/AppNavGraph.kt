@@ -1,6 +1,7 @@
 package com.ibrohimapk3.learneasy.app.navigation
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -26,6 +27,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
@@ -34,6 +36,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.ibrohimapk3.learneasy.presentation.core.component.BottomBarHeight
+import com.ibrohimapk3.learneasy.presentation.core.component.BottomBarMargin
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -212,12 +215,16 @@ private fun ProfileBottomNavigation(
     onHomeClick: () -> Unit,
     onProfileClick: () -> Unit,
 ) {
-    // Компактная панель (60dp вместо 80dp у стандартного NavigationBar)
+    // Плавающая панель-«капсула»: полностью скруглённая, с отступами от краёв экрана
+    val shape = RoundedCornerShape(50)
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(topStart = 34.dp, topEnd = 34.dp))
-            .background(Color.Black)
+            .padding(horizontal = 40.dp, vertical = BottomBarMargin)
+            .shadow(elevation = 14.dp, shape = shape)
+            .clip(shape)
+            .background(Color.Black.copy(alpha = 0.94f))
+            .border(width = 1.dp, color = Color.White.copy(alpha = 0.14f), shape = shape)
             .height(BottomBarHeight)
             .selectableGroup(),
         verticalAlignment = Alignment.CenterVertically,
