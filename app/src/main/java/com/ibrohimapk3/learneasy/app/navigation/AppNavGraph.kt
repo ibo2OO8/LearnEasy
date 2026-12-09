@@ -1,24 +1,39 @@
 package com.ibrohimapk3.learneasy.app.navigation
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Person
 import androidx.compose.material3.Icon
-import androidx.compose.material3.NavigationBar
-import androidx.compose.material3.NavigationBarItem
-import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.ibrohimapk3.learneasy.presentation.core.component.BottomBarHeight
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -197,35 +212,74 @@ private fun ProfileBottomNavigation(
     onHomeClick: () -> Unit,
     onProfileClick: () -> Unit,
 ) {
-    NavigationBar(
-        modifier = modifier.clip(RoundedCornerShape(topStart = 34.dp, topEnd = 34.dp)),
-        containerColor = Color.Black,
+    // Компактная панель (60dp вместо 80dp у стандартного NavigationBar)
+    Row(
+        modifier = modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(topStart = 34.dp, topEnd = 34.dp))
+            .background(Color.Black)
+            .height(BottomBarHeight)
+            .selectableGroup(),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
-        NavigationBarItem(
+        BottomBarItem(
+            modifier = Modifier.weight(1f),
             selected = selectedRoute == "main",
+            icon = Icons.Default.Home,
+            label = stringResource(R.string.nav_home),
             onClick = onHomeClick,
-            icon = { Icon(Icons.Default.Home, contentDescription = null) },
-            label = { Text(stringResource(R.string.nav_home)) },
-            colors = NavigationBarItemDefaults.colors(
-                selectedIconColor = Color(0xFF2878E8),
-                selectedTextColor = Color(0xFF2878E8),
-                indicatorColor = Color(0xFFE4F0FF),
-                unselectedIconColor = Color(0xFF8290A8),
-                unselectedTextColor = Color(0xFF8290A8),
-            ),
         )
-        NavigationBarItem(
+        BottomBarItem(
+            modifier = Modifier.weight(1f),
             selected = selectedRoute == "profile",
+            icon = Icons.Default.Person,
+            label = stringResource(R.string.nav_profile),
             onClick = onProfileClick,
-            icon = { Icon(Icons.Default.Person, contentDescription = null) },
-            label = { Text(stringResource(R.string.nav_profile)) },
-            colors = NavigationBarItemDefaults.colors(
-                selectedIconColor = Color(0xFF2878E8),
-                selectedTextColor = Color(0xFF2878E8),
-                indicatorColor = Color(0xFFE4F0FF),
-                unselectedIconColor = Color(0xFF8290A8),
-                unselectedTextColor = Color(0xFF8290A8),
+        )
+    }
+}
+
+@Composable
+private fun BottomBarItem(
+    modifier: Modifier = Modifier,
+    selected: Boolean,
+    icon: ImageVector,
+    label: String,
+    onClick: () -> Unit,
+) {
+    val tint = if (selected) Color(0xFF2878E8) else Color(0xFF8290A8)
+
+    Column(
+        modifier = modifier
+            .fillMaxHeight()
+            .selectable(
+                selected = selected,
+                onClick = onClick,
+                role = Role.Tab,
+                interactionSource = remember { MutableInteractionSource() },
+                indication = null,
             ),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
+    ) {
+        Box(
+            modifier = Modifier
+                .clip(RoundedCornerShape(50))
+                .background(if (selected) Color(0xFFE4F0FF) else Color.Transparent)
+                .padding(horizontal = 20.dp, vertical = 3.dp),
+        ) {
+            Icon(
+                imageVector = icon,
+                contentDescription = null,
+                tint = tint,
+                modifier = Modifier.size(22.dp),
+            )
+        }
+        Text(
+            text = label,
+            color = tint,
+            fontSize = 11.sp,
+            fontWeight = FontWeight.Bold,
         )
     }
 }
