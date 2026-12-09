@@ -217,7 +217,7 @@ private fun ProfileBottomNavigation(
         modifier = modifier
             .fillMaxWidth()
             .clip(RoundedCornerShape(topStart = 34.dp, topEnd = 34.dp))
-            .background(Color.White)
+            .background(Color.Black)
             .height(BottomBarHeight)
             .selectableGroup(),
         verticalAlignment = Alignment.CenterVertically,
