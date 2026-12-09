@@ -54,6 +54,7 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.ibrohimapk3.learneasy.R
 import com.ibrohimapk3.learneasy.domain.entity.AppLanguage
+import com.ibrohimapk3.learneasy.presentation.core.component.BottomBarSpacer
 import com.ibrohimapk3.learneasy.presentation.core.component.TopBar
 import com.ibrohimapk3.learneasy.presentation.screen.profile.viewmodel.ProfileViewModel
 import com.ibrohimapk3.learneasy.presentation.screen.settings.view.component.LanguageSettingsCard
@@ -138,6 +139,8 @@ fun ProfileScreen(
                 NameSettingsCard(onNameSaved = viewModel::onNameSaved)
                 LanguageSettingsCard(onLanguageChanged = onLanguageChanged)
                 ReviewSettingsCard()
+
+                BottomBarSpacer()
             }
         }
     }

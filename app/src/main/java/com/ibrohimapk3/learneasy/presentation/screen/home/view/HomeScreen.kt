@@ -35,6 +35,7 @@ import com.ibrohimapk3.learneasy.R
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.rememberScrollState
+import com.ibrohimapk3.learneasy.presentation.core.component.BottomBarSpacer
 import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.StreakCard
 
 @Composable
@@ -136,5 +137,7 @@ fun HomeScreen(
                 modifier = Modifier.weight(1f)
             )
         }
+
+        BottomBarSpacer()
     }
 }

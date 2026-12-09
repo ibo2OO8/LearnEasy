@@ -1,6 +1,6 @@
 package com.ibrohimapk3.learneasy.app.navigation
 
-import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -13,6 +13,7 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -60,11 +61,13 @@ fun AppNavGraph(
     val currentRoute = backStackEntry?.destination?.route
     val startDestination = if (isCompleted) "main" else "onBoarding"
 
-    Column(modifier = modifier.fillMaxSize()) {
+    // Панель лежит поверх экрана, а не под ним: за скруглёнными углами панели
+    // виден сам экран, а не фон Scaffold.
+    Box(modifier = modifier.fillMaxSize()) {
         NavHost(
             navController = navController,
             startDestination = startDestination,
-            modifier = Modifier.weight(1f),
+            modifier = Modifier.fillMaxSize(),
         ) {
             composable("onBoarding") {
                 OnBoardingScreen(
@@ -178,6 +181,7 @@ fun AppNavGraph(
 
         if (currentRoute == "main" || currentRoute == "profile") {
             ProfileBottomNavigation(
+                modifier = Modifier.align(Alignment.BottomCenter),
                 selectedRoute = currentRoute,
                 onHomeClick = { navController.navigateReplacing("main") },
                 onProfileClick = { navController.navigateReplacing("profile") },
@@ -188,12 +192,13 @@ fun AppNavGraph(
 
 @Composable
 private fun ProfileBottomNavigation(
+    modifier: Modifier = Modifier,
     selectedRoute: String,
     onHomeClick: () -> Unit,
     onProfileClick: () -> Unit,
 ) {
     NavigationBar(
-        modifier = Modifier.clip(RoundedCornerShape(topStart = 34.dp, topEnd = 34.dp)),
+        modifier = modifier.clip(RoundedCornerShape(topStart = 34.dp, topEnd = 34.dp)),
         containerColor = Color.Black,
     ) {
         NavigationBarItem(
