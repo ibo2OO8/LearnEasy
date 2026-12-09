@@ -29,6 +29,16 @@
 
     <!-- Настройки -->
     <string name="settings_title">Настройки</string>
+    <string name="profile_title">Профиль</string>
+    <string name="profile_subtitle">Изучай английский вместе с LearnEasy!</string>
+    <string name="profile_settings_title">Настройки профиля</string>
+    <string name="profile_favorite_words">Избранных слов</string>
+    <string name="profile_streak">Дней подряд</string>
+    <string name="profile_level">Текущий уровень</string>
+    <string name="profile_photo_description">Фото профиля</string>
+    <string name="profile_change_photo">Изменить фото профиля</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_profile">Профиль</string>
     <string name="settings_name">Имя пользователя</string>
     <string name="action_save">Сохранить</string>
     <string name="settings_language">Язык приложения</string>

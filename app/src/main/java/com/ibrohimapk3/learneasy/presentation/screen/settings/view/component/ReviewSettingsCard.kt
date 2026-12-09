@@ -54,7 +54,7 @@ fun ReviewSettingsCard() {
 
         Text(
             text = stringResource(R.string.review_daily_limit),
-            color = PrimaryBlue,
+            color = Color.Black,
             fontWeight = FontWeight.Bold,
         )
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -78,7 +78,7 @@ fun ReviewSettingsCard() {
 
         Text(
             text = stringResource(R.string.review_direction),
-            color = PrimaryBlue,
+            color = Color.Black,
             fontWeight = FontWeight.Bold,
         )
         ReviewDirection.entries.forEach { option ->
@@ -104,7 +104,7 @@ fun ReviewSettingsCard() {
                         if (option == ReviewDirection.EN_TO_RU) R.string.review_dir_en_ru
                         else R.string.review_dir_ru_en
                     ),
-                    color = PrimaryBlue,
+                    color = Color.Black,
                 )
             }
         }

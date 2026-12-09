@@ -29,8 +29,6 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             val language by vm.language.collectAsStateWithLifecycle()
-
-
             ProvideAppLanguage(language) {
                 LearnEasyTheme {
 

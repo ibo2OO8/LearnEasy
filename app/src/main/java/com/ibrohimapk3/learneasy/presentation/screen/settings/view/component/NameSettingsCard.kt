@@ -29,7 +29,7 @@ import org.koin.compose.koinInject
 private const val MAX_NAME_LENGTH = 13
 
 @Composable
-fun NameSettingsCard() {
+fun NameSettingsCard(onNameSaved: (String) -> Unit = {}) {
     val getNameUseCase: GetNameUseCase = koinInject()
     val saveNameUseCase: SaveNameUseCase = koinInject()
     var name by remember { mutableStateOf("") }
@@ -66,7 +66,9 @@ fun NameSettingsCard() {
             click = {
                 if (name.isNotBlank()) {
                     coroutineScope.launch {
-                        saveNameUseCase.saveName(name.take(MAX_NAME_LENGTH))
+                        val savedName = name.take(MAX_NAME_LENGTH)
+                        saveNameUseCase.saveName(savedName)
+                        onNameSaved(savedName)
                     }
                 }
             },

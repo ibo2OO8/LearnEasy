@@ -44,6 +44,14 @@ class AppPreferences(context: Context) {
 
     suspend fun getName(): String? = dataStore.data.first()[USER_NAME]
 
+    suspend fun saveProfilePhotoUri(uri: String?) {
+        dataStore.edit {
+            if (uri == null) it.remove(PROFILE_PHOTO_URI) else it[PROFILE_PHOTO_URI] = uri
+        }
+    }
+
+    suspend fun getProfilePhotoUri(): String? = dataStore.data.first()[PROFILE_PHOTO_URI]
+
     suspend fun saveLanguage(code: String) {
         dataStore.edit { it[APP_LANGUAGE] = code }
     }
@@ -68,6 +76,7 @@ class AppPreferences(context: Context) {
         val ONBOARDING_COMPLETED = booleanPreferencesKey("onBoarding_completed")
         val LEVEL = stringPreferencesKey("level")
         val USER_NAME = stringPreferencesKey("user_name")
+        val PROFILE_PHOTO_URI = stringPreferencesKey("profile_photo_uri")
         val APP_LANGUAGE = stringPreferencesKey("app_language")
         val STREAK_COUNT = intPreferencesKey("streak_count")
         val STREAK_LAST_DATE = stringPreferencesKey("streak_last_date")

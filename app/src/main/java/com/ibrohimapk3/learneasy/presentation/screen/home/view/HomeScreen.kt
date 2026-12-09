@@ -33,10 +33,6 @@ import org.koin.androidx.compose.koinViewModel
 import androidx.compose.ui.res.stringResource
 import com.ibrohimapk3.learneasy.R
 import androidx.compose.foundation.layout.Box
-import androidx.compose.ui.Alignment
-import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
-import androidx.compose.material.icons.filled.Settings
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.rememberScrollState
 import com.ibrohimapk3.learneasy.presentation.screen.home.view.component.StreakCard
@@ -48,7 +44,6 @@ fun HomeScreen(
     onVocabularyClick: () -> Unit,
     onGrammarClick: () -> Unit,
     onGamesClick: () -> Unit,
-    onSettingsClick: () -> Unit,
     onReviewClick: () -> Unit,
     modifier: Modifier = Modifier,
     vm: HomeScreenViewModel = koinViewModel(),
@@ -67,19 +62,7 @@ fun HomeScreen(
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
 
-        Box(modifier = Modifier.fillMaxWidth()) {
-            GreetingHeader(userName = userName ?: stringResource(R.string.home_default_name))
-            IconButton(
-                onClick = onSettingsClick,
-                modifier = Modifier.align(Alignment.TopEnd),
-            ) {
-                Icon(
-                    imageVector = Icons.Default.Settings,
-                    contentDescription = stringResource(R.string.settings_title),
-                    tint = Color(0xFF6B6B6B),
-                )
-            }
-        }
+        GreetingHeader(userName = userName ?: stringResource(R.string.home_default_name))
 
         StreakCard(streak = streak)
 
