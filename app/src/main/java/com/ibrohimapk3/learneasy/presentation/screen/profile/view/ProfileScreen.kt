@@ -98,7 +98,10 @@ fun ProfileScreen(
             .fillMaxSize()
             .background(ThirdlyBlue),
     ) {
-        TopBar(onClick = onBack, text = stringResource(R.string.profile_title))
+        // TopBar прозрачный и берёт цвет родителя, а фон профиля голубой, поэтому подложка белая
+        Box(modifier = Modifier.fillMaxWidth().background(Color.White)) {
+            TopBar(onClick = onBack, text = stringResource(R.string.profile_title))
+        }
 
         if (state.isLoading) {
             Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
